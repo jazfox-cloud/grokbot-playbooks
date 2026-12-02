@@ -1,0 +1,46 @@
+{
+  "slug": "x-bookmarks-folders",
+  "publishedAt": "2026-12-02",
+  "order": 47,
+  "tags": [
+    "prompt",
+    "productivity",
+    "x-bookmarks"
+  ],
+  "connectors": [],
+  "en": {
+    "title": "The author says Grok Bot sorted his X bookmarks into topic folders, after showing a folder plan he could approve first",
+    "category": "Productivity",
+    "summary": "The source post is a complete, copyable prompt plus the author's account of his own run. He says he pointed Grok Bot at his X bookmarks, that it showed him the plan first, then “sorted everything into clean folders” and “organized it perfectly.” Those sentences are the author's self-report, not a site test or a product guarantee that someone else's bookmarks will be sorted the same way. The prompt tells the bot to organize all X bookmarks into topic folders, first pull everything and show the proposed folder structure with post counts before moving anything, and not to move or delete any bookmarks until he approves the plan. An X connection is required for the bot to read bookmarks and create folders, as the author's published chat states. He also published two images: a plan-first chat, and a ten-row Folder / Posts list that adds up to 100 in the published list (Neoclouds 18, AI Agents & Tools 14, Investing Philosophy 13, Power & Data Centers 10, Fed & Macro 8, NVDA & Semis 7, Space (RKLB) 5, AI Labs & IPOs 5, Portfolio Updates 2, Other 18). Those images are the author's published figures. This review did not rerun the sort and cannot independently confirm whether the count list is the proposed plan or the folders after a move. The chat screenshot shows the plan-first step, not bookmarks already filed, and must not be captioned as a site test. This review did not connect X or move or delete any bookmarks.",
+    "whyItWorks": "The reusable artifact is the copyable prompt, which requires a proposed folder structure with post counts before any move, and forbids moving or deleting bookmarks until the plan is approved. The author's published chat is consistent with that gate: the bot says it will show a proposed folder plan before moving anything, and a choice chip reads “Show me a proposed plan first.” The two images are evidence the author published, not measurements this review took. The Chinese card does not translate the English prompt. No publicTemplate field is used.",
+    "workflowSteps": [
+      "Intended output, as described by the author: a topic-folder plan for his X bookmarks, shown with post counts before anything is moved, and then — only after he approved the plan — bookmarks filed into folders. “Sorted everything into clean folders” and “organized it perfectly” are the author's account of his run, not a site test or a product guarantee. The two attached images are author-published figures: a plan-first chat, and a ten-row Folder / Posts list totaling 100 in the published list. This review cannot independently confirm whether that list is the proposed plan or the folders after a move, and the chat screenshot is not proof that bookmarks were already filed. This review did not rerun the sort.",
+      "An X connection is required for the bot to read bookmarks, create folders, and file posts, as the author's published chat states. This review did not connect X. Paste the author's English prompt into Grok Bot. Keep the English prompt unchanged; the Chinese card does not translate it. As written, the bot must first pull everything and show the proposed folder structure with post counts, and must not move or delete any bookmarks until you approve the plan.",
+      "Review the proposed folders and counts, then approve or adjust the plan before any bookmarks are moved. The prompt asks the bot to group bookmarks by themes that make sense from the content (examples in the prompt include specific stocks or sectors, investing philosophy, macro, and tools) and to keep the structure clean and useful. The published chat also mentions example themes such as $NVDA and semis, neoclouds, power and data centers, Fed and macro, and IPOs; those are examples from the author's chat, not a required folder list for every user.",
+      "Do not treat the published folder-and-count list as an independently verified post-move result or as a product guarantee. This review did not connect X, and did not read, move, or delete any bookmarks."
+    ],
+    "promptTemplate": "Organize all my X bookmarks into folders by topic. First pull everything and show me the proposed folder structure with post counts before moving anything. Do not move or delete any bookmarks until I approve the plan. Group them by themes that make sense from the content (examples: specific stocks/sectors, investing philosophy, macro, tools, etc.). Keep it clean and useful.",
+    "connectorsAndRoutines": "An X connection is required for the bot to read bookmarks and create folders, as the author's published chat states. The prompt does not create a routine. This review did not connect X or create a routine."
+  },
+  "zh": {
+    "title": "作者说 Grok Bot 先出示可批准的文件夹方案，再把他的 X 书签按主题归入文件夹",
+    "category": "效率",
+    "summary": "源帖是一段完整、可复制的提示词，加上作者对自己那次运行的陈述。他说他把 Grok Bot 指向自己的 X 书签，对方先出示方案，然后“整理进了干净的文件夹”，并且“整理得很好”。这些句子是作者的自述，不是本站实测，也不能保证别人的书签会得到同样结果。提示词要求把全部 X 书签按主题归入文件夹，先拉取全部内容并在移动之前出示拟议的文件夹结构及帖子数量，未经批准不得移动或删除任何书签。按作者公布的对话，读取书签和创建文件夹需要 X 连接。他还公布了两张图：一张是“先出方案”的对话，另一张是十行的 Folder / Posts 列表，按公布数字合计 100 条（Neoclouds 18、AI Agents & Tools 14、Investing Philosophy 13、Power & Data Centers 10、Fed & Macro 8、NVDA & Semis 7、Space (RKLB) 5、AI Labs & IPOs 5、Portfolio Updates 2、Other 18）。这两张图是作者公布的材料。本轮未重做这次整理，也无法独立确认计数列表是拟议方案还是移动之后的结果。对话截图展示的是“先出方案”这一步，不是书签已经归位的证明，不得写成站点测试。本轮未连接 X，也未移动或删除任何书签。",
+    "whyItWorks": "可复用的是这段可复制提示词：它要求在任何移动之前先出示带帖子数量的拟议文件夹结构，未经批准不得移动或删除书签。作者公布的对话与这一关卡一致：机器人表示会在移动之前出示拟议文件夹方案，选项芯片为 “Show me a proposed plan first.”。两张图是作者公布的证据，不是本轮测量的结果。中文页不翻译这段英文 Prompt。未使用 publicTemplate 字段。",
+    "workflowSteps": [
+      "按作者描述，预期产出是：先按主题给出带帖子数量的 X 书签文件夹方案，经他批准后，再把书签归入文件夹。“整理进了干净的文件夹”和“整理得很好”是作者对自己那次运行的说法，不是本站实测，也不是产品保证。两张附图都是作者公布的材料：一张是“先出方案”的对话，一张是十行 Folder / Posts 列表，按公布数字合计 100 条。本轮无法独立确认该列表是拟议方案还是移动之后的结果，对话截图也不能证明书签已经归位。本轮未重做这次整理。",
+      "按作者公布的对话，读取书签、创建文件夹和把帖子归入文件夹需要 X 连接。本轮未连接 X。把作者的英文提示词粘贴给 Grok Bot。保持英文 Prompt 不翻译；中文页也不翻译它。按原文，机器人必须先拉取全部内容并出示带帖子数量的拟议文件夹结构，未经你批准，不得移动或删除任何书签。",
+      "先审阅拟议的文件夹和数量，再批准或调整方案，然后才移动书签。提示词要求按内容中说得通的主题分组（提示词里的例子包括特定股票或行业、投资理念、宏观、工具），并保持结构干净、好用。作者公布的对话里也出现了 $NVDA 与半导体、neoclouds、电力与数据中心、美联储与宏观、IPO 等示例主题；那是作者对话里的例子，不是每个用户都必须采用的文件夹清单。",
+      "不要把作者公布的文件夹计数列表写成经过独立核实的“移动后结果”，也不要写成产品保证。本轮未连接 X，也未读取、移动或删除任何书签。"
+    ],
+    "promptTemplate": "Organize all my X bookmarks into folders by topic. First pull everything and show me the proposed folder structure with post counts before moving anything. Do not move or delete any bookmarks until I approve the plan. Group them by themes that make sense from the content (examples: specific stocks/sectors, investing philosophy, macro, tools, etc.). Keep it clean and useful.",
+    "connectorsAndRoutines": "按作者公布的对话，读取书签和创建文件夹需要 X 连接。这段提示词不会创建 routine。本轮未连接 X，也未创建 routine。"
+  },
+  "source": {
+    "authorHandle": "@PSInvestor",
+    "authorName": "Patient Investor",
+    "postUrl": "https://x.com/PSInvestor/status/2125258723174281720",
+    "postedAt": "2026-11-24T16:02:19.000Z",
+    "excerpt": "I always bookmark posts to read later. The pile just grows and I forget to remove once done.\n\nPointed @bot Grok Bot at my 𝕏 bookmarks today. It sorted everything into clean folders. Showed me the plan first, then organized it perfectly.\n\nWould’ve pulled out whatever hair I have left doing this manually. Loving it."
+  }
+}
