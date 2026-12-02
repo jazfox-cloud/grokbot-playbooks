@@ -1,0 +1,46 @@
+{
+  "slug": "job-result-brief",
+  "publishedAt": "2026-12-02",
+  "order": 45,
+  "tags": [
+    "prompt",
+    "productivity",
+    "brief"
+  ],
+  "connectors": [],
+  "en": {
+    "title": "A fill-in job brief that states the outcome, the source, what the bot may do on its own, what proof to show, and when to stop — plus a correction you can save as a rule",
+    "category": "Productivity",
+    "summary": "The source post is a complete fill-in brief the author would use for any job, plus a correction habit that saves a rule. There are no author-measured figures in this post for fewer follow-up messages or better results, and none are added here. The brief has five lines to complete: Outcome (the result, how you will check it is ready, and where it should go); Source (which source to use, and which one to trust if two disagree); Authority (what the bot may do on its own, and what needs your approval first); Proof (the link, screenshot, or confirmation to show when the work is done); and If it gets stuck (when to keep going, and when to stop and ask). A further quoted line tells the bot to change X to Y, use a stated rule for future work like this because of a stated reason, save that rule, and show where it was put. The attached image is a character illustration, not a filled-in brief or a finished job, and must not be published as a result figure. This review did not fill in or run the brief, and did not save a rule. Filling in the lines does not by itself guarantee a complete result or fewer follow-up messages. This is not a site test or a product guarantee.",
+    "whyItWorks": "The brief asks you to say in advance what a good result looks like, which source to trust, what the bot may decide on its own, what proof to show, and when to stop — the same points the author says should cut follow-up messages — and the correction line turns a one-off fix into a saved rule. Those are the author's stated design, not independently measured results. The five numbered fill-in lines and the quoted correction line are taken verbatim from the post, including the curly quotes around each fill-in and around the correction. The short heading before the correction quote is the second sentence of the author's habit paragraph (the reader-facing first sentence, “One more habit can save you repeating yourself.”, is not part of the template and is documented in the review). The Chinese card does not translate the English prompt. No publicTemplate field is used.",
+    "workflowSteps": [
+      "Intended output, as described by the author: a fill-in brief for any job (outcome, source, authority, proof, and when to stop) plus a correction you can save as a rule. This post does not report author-measured figures for fewer follow-up messages, and none are added here. The attached image is a close-up illustration of the Grok Bot character, not a screenshot of a filled-in brief or a finished job, and must not be published as a result figure. This review did not run the brief. This is not a site test or a product guarantee.",
+      "Copy the English brief in the promptTemplate and complete the lines that matter for the job. Keep the English prompt unchanged; the Chinese card does not translate it. The template is a reconstruction of the five numbered fill-in lines plus the correction habit, not a single contiguous slice of the post: the reader-facing sentence “One more habit can save you repeating yourself.” is omitted, and the next sentence (“When you correct Grok Bot, explain how to get it right next time:”) is kept as the heading above the quoted correction. Curly quotes around each fill-in line and around the correction line are kept as they appear in the post.",
+      "As written, the Authority line tells the bot to go ahead only on what you name, and to ask before anything that needs your approval. The Proof line asks for a link, screenshot, or confirmation so you can check the result. The last quoted line is for when you correct the bot: change X to Y, state the rule and the reason, and ask it to save that rule and show you where it put it. Review what was saved before you rely on it next time.",
+      "The brief does not name a required connector or routine. The Source and Proof lines are placeholders for whatever source and evidence the job needs. This review did not enable a connector, run this brief against any job, or change saved rules."
+    ],
+    "promptTemplate": "1 - Outcome. “I need [result]. It’s ready when [what you’ll check]. Put it in [where you want it].”\n\n2 - Source. “Use [source] for the latest information. If two sources disagree, trust [this one].”\n\n3 - Authority. “Go ahead and [what it can do on its own]. Ask me before [what needs your approval].”\n\n4 - Proof. “When you’re done, show me [the link, screenshot or confirmation] so I can check the result.”\n\n5 - If it gets stuck. “Keep going if [condition]. Stop and ask me if [condition].”\n\nWhen you correct Grok Bot, explain how to get it right next time:\n\n“Change [X] to [Y]. For future work like this, use [rule] because [reason]. Save that rule and show me where you put it.”",
+    "connectorsAndRoutines": "The brief does not name a required connector or routine. The Source and Proof lines are placeholders for whatever source and evidence the job needs. This review did not enable a connector or create a routine."
+  },
+  "zh": {
+    "title": "一份填空任务简报：写明结果、来源、机器人可自行决定的事项、要出示的证据，以及何时停止；外加一条可保存的纠正规则",
+    "category": "效率",
+    "summary": "源帖是作者会用于任何任务的一份完整填空简报，外加一条把纠正保存成规则的习惯用法。这篇没有作者测得的“追问变少”或“结果更好”的数字，此处也不补写。简报有五行待填：结果（要什么、你如何确认它已就绪、放在哪里）；来源（用哪一处最新信息，两处不一致时信哪一处）；权限（哪些可自行决定，哪些须先问你）；举证（完成后出示链接、截图或确认，便于你核对）；以及卡住时怎么办（何种情况继续，何种情况停下来问你）。另外还有一句引语：把 X 改成 Y，以后遇到同类工作使用某条规则及原因，保存该规则并告诉你放在哪里。附图是角色插画，不是填好的简报或完成的工作，不得当作结果图发布。本轮未填写或运行这份简报，也未保存任何规则。填完这几行本身，并不能保证结果完整或追问变少。这不是本站实测，也不是产品保证。",
+    "whyItWorks": "这份简报要求你事先写清好结果长什么样、信任哪个来源、机器人可自行决定什么、要出示什么证据，以及何时停止——也就是作者认为可以减少追问的那些要点；纠正那一行则把一次性修改收成一条保存的规则。这些是作者陈述的设计，不是经过独立测量的效果。五个编号填空行和纠正那句引语均按源帖逐字收录，并保留各行外的弯引号。纠正引语前的短标题，取自作者习惯用法段落的第二句（面向读者的第一句 “One more habit can save you repeating yourself.” 未写入模板，已在审核记录中说明）。中文页不翻译这段英文 Prompt。未使用 publicTemplate 字段。",
+    "workflowSteps": [
+      "按作者描述，预期产出是可用于任何任务的填空简报（结果、来源、权限、举证、何时停止），外加一条可保存的纠正规则。源帖没有作者测得的追问次数变化，此处也不补写。附图是 Grok Bot 角色的特写插画，不是填好的简报或完成工作的截图，不得当作结果图发布。本轮未运行这份简报。这不是本站实测，也不是产品保证。",
+      "复制 promptTemplate 中的英文简报，并填好该任务需要的几行。保持英文 Prompt 不翻译；中文页也不翻译它。这份模板是由五个编号填空行加上纠正习惯用法重建的，不是源帖里一段连续原文：面向读者的那句 “One more habit can save you repeating yourself.” 已省略，下一句（“When you correct Grok Bot, explain how to get it right next time:”）保留为纠正引语前的标题。各填空行和纠正句外的弯引号按源帖保留。",
+      "按原文，权限那一行只允许机器人在你点名的范围内自行推进，其余须先问你。举证那一行要求出示链接、截图或确认，便于你核对结果。最后一句引语用于纠正时：把 X 改成 Y，写明规则和原因，并要求它保存该规则、告诉你放在哪里。下次依赖这条规则之前，请先查看它实际保存的内容。",
+      "这份简报没有点名必须使用的连接器或 routine。来源和举证两行只是占位，具体来源和证据由该任务决定。本轮未启用连接器，未用这份简报处理任何任务，也未更改已保存的规则。"
+    ],
+    "promptTemplate": "1 - Outcome. “I need [result]. It’s ready when [what you’ll check]. Put it in [where you want it].”\n\n2 - Source. “Use [source] for the latest information. If two sources disagree, trust [this one].”\n\n3 - Authority. “Go ahead and [what it can do on its own]. Ask me before [what needs your approval].”\n\n4 - Proof. “When you’re done, show me [the link, screenshot or confirmation] so I can check the result.”\n\n5 - If it gets stuck. “Keep going if [condition]. Stop and ask me if [condition].”\n\nWhen you correct Grok Bot, explain how to get it right next time:\n\n“Change [X] to [Y]. For future work like this, use [rule] because [reason]. Save that rule and show me where you put it.”",
+    "connectorsAndRoutines": "这份简报没有点名必须使用的连接器或 routine。来源和举证两行只是占位，具体来源和证据由该任务决定。本轮未启用连接器，也未创建 routine。"
+  },
+  "source": {
+    "authorHandle": "@Michael_Fenech_",
+    "authorName": "Michael | AI + Agents",
+    "postUrl": "https://x.com/Michael_Fenech_/status/2127722376112595335",
+    "postedAt": "2026-12-01T11:12:00.000Z",
+    "excerpt": "Want better results from Grok Bot with fewer follow-up messages? \n\nTell it what a good result looks like, what it can decide on its own and when you need to step in.\n\nHere’s the brief I’d use for any job. Fill in the lines that matter. 👇"
+  }
+}

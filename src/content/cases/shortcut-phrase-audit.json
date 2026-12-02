@@ -1,0 +1,46 @@
+{
+  "slug": "shortcut-phrase-audit",
+  "publishedAt": "2026-12-02",
+  "order": 46,
+  "tags": [
+    "prompt",
+    "productivity",
+    "shortcuts"
+  ],
+  "connectors": [],
+  "en": {
+    "title": "A 30-day chat audit that turns a phrase you keep repeating into one /word shortcut — after you approve the rule",
+    "category": "Productivity",
+    "summary": "The source post is a complete Chief of Staff prompt that audits instructions you have repeated in the last 30 days, shows up to five patterns, turns one repeated request into a /word shortcut, tests it on one of your real examples, and waits for your approval before saving the rule. The author does not report how many repeated phrases he found, or that a shortcut was saved, and no such figures are added here. /brief is an example rule inside the prompt — “When I add /brief to the end of a message, answer that message in three sentences or fewer. If I reply /brief on its own, shorten your previous answer the same way.” — not a measured result in this post. As written, the shortcut should apply to that reply only; if you want the same behaviour every time, the prompt says to suggest it as a default instead. The attached image is a Grok Bot character graphic, not a screenshot of a chat audit or a saved shortcut, and must not be published as a result figure. This review did not run the audit or save a shortcut. This is not a site test or a product guarantee that an audit will find a useful shortcut.",
+    "whyItWorks": "The prompt looks for the same request said in different words in chats the bot can already access, asks for quoted examples and counts, then proposes one shortcut, tests it on a real example, and waits for approval before saving. That approval gate, and the rule that the shortcut applies to that reply only unless you approve a default, are in the author's text; they are not independently tested here. This is a discovery audit, not a fixed list of shortcuts: /brief appears only as the example rule the bot should imitate when writing the proposed /word. The outer quotation marks around the Chief of Staff block are not part of the promptTemplate (the opening mark is a curly quotation mark; the author's closing mark is a straight ASCII double quote after “saving the rule.”). Inner typography is unchanged, including the curly-quoted /brief example and a trailing space after “same way.”. The Chinese card does not translate the English prompt. No publicTemplate field is used.",
+    "workflowSteps": [
+      "Intended output, as described by the author: a 30-day chat audit that finds repeated requests, proposes one /word shortcut, tests it on a real example, and waits for your approval before saving the rule. This post does not report how many patterns the author found or that a shortcut was saved, and none are added here. The attached image is a Grok Bot character graphic on a black field, not a screenshot of an audit, a /brief shortcut, or a saved rule, and must not be published as a result figure. This review did not run the audit. This is not a site test or a product guarantee.",
+      "Paste the author's English Chief of Staff prompt into your Chief of Staff. Keep the English prompt unchanged; the Chinese card does not translate it. As written, the bot should review chats it can access from the last 30 days and look for the same behaviour asked in different words. The example in the prompt is that “short version please” and “give me the headline” might be the same request.",
+      "As written, the bot should then show up to five patterns, each with two quoted real examples, a count, and which chats were checked; pick one repeated request and write the exact /word rule it would follow; and test that proposal on one of your real examples, showing what you originally typed, what you could type with the shortcut, and the reply you would get. The /brief wording inside the prompt is only an example of how to write that rule. The shortcut should apply to that reply only; if you want the same behaviour every time, the prompt says to suggest it as a default instead.",
+      "Wait for your approval before the rule is saved. The prompt is written for a Chief of Staff and uses chats the bot can already access; it does not name a required connector or create a routine. This review did not run this audit on any chats or save a shortcut."
+    ],
+    "promptTemplate": "Run an audit of the instructions I’ve repeated in the last 30 days.\n\n1 - Review the chats you can access. Find requests where I asked for the same behaviour in different words. For example, ‘short version please’ and ‘give me the headline’ might be asking for the same thing.\n\n2 - Show me up to five patterns. For each, quote two real examples, count how often you found it and tell me which chats you checked.\n\n3 - Pick one repeated request and turn it into a /word shortcut I can type. Write the exact rule you’d follow, like this: “When I add /brief to the end of a message, answer that message in three sentences or fewer. If I reply /brief on its own, shorten your previous answer the same way.” \n\nChoose the word and the action from the patterns you found in my chats. The shortcut should apply to that reply only. If I want the same behaviour every time, suggest it as a default instead.\n\n4 - Test the proposed shortcut on one of my real examples. Show me what I originally typed, what I could type using the shortcut and the reply I’d get. Wait for my approval before saving the rule.",
+    "connectorsAndRoutines": "The prompt is written for a Chief of Staff and uses chats the bot can already access. It does not name a required connector or create a routine. This review did not run that audit or save a shortcut."
+  },
+  "zh": {
+    "title": "一段 30 天对话审计提示词：把你反复输入的说法收成一个 /词 快捷指令，并等你批准后再保存",
+    "category": "效率",
+    "summary": "源帖是一段完整的 Chief of Staff 提示词：审计你在过去 30 天里反复提出的说明，出示至多五种模式，把其中一种重复请求收成一个 /词 快捷指令，用你的一个真实例子试跑，并等你批准后再保存规则。作者没有报告他找到了多少种反复出现的说法，也没有说已经保存了快捷指令，此处也不补写。/brief 只是提示词里的示例规则——“When I add /brief to the end of a message, answer that message in three sentences or fewer. If I reply /brief on its own, shorten your previous answer the same way.”——不是这篇帖子里的实测结果。按原文，快捷指令只作用于当次回复；若你希望每次都这样，提示词要求改建议为默认行为。附图是 Grok Bot 角色图，不是对话审计或已保存快捷指令的截图，不得当作结果图发布。本轮未运行该审计，也未保存快捷指令。这不是本站实测，也不能保证一次审计就能找出有用的快捷指令。",
+    "whyItWorks": "这段提示词在机器人已能访问的对话里查找用不同说法提出的同一请求，要求出示引文例子和次数，然后建议一个快捷指令，在真实例子上试跑，并等批准后再保存。这一批准关卡，以及“除非你批准改为默认，否则只作用于当次回复”，都写在作者原文里，本轮未做独立测试。这是一次从对话中发现说法的审计，不是一份固定的快捷指令清单：/brief 只是示例规则，供机器人在撰写拟议的 /词 时模仿。Chief of Staff 区块外侧的引号未写入 promptTemplate（开头是弯引号；作者在 “saving the rule.” 之后用的是直的 ASCII 双引号）。内部排印保持不变，包括 /brief 示例外的弯引号，以及 “same way.” 之后的一个尾随空格。中文页不翻译这段英文 Prompt。未使用 publicTemplate 字段。",
+    "workflowSteps": [
+      "按作者描述，预期产出是一次 30 天对话审计：找出重复提出的请求，建议一个 /词 快捷指令，用真实例子试跑，并等你批准后再保存规则。源帖没有报告作者找到了多少种模式，也没有说已经保存了快捷指令，此处也不补写。附图是黑色背景上的 Grok Bot 角色图，不是审计、/brief 快捷指令或已保存规则的截图，不得当作结果图发布。本轮未运行该审计。这不是本站实测，也不是产品保证。",
+      "把作者的英文 Chief of Staff 提示词粘贴给你的 Chief of Staff。保持英文 Prompt 不翻译；中文页也不翻译它。按原文，机器人应复查它能访问的、过去 30 天的对话，查找用不同说法提出的同一行为。提示词里的例子是：“short version please” 和 “give me the headline” 可能是同一请求。",
+      "按原文，机器人随后应出示至多五种模式，每种附两个真实引文例子、出现次数，以及检查了哪些对话；选出一种重复请求并写出它将遵循的准确 /词 规则；再在你的一个真实例子上试跑该建议，出示你原来怎么写、用快捷指令可以怎么写，以及你会得到的回复。提示词里的 /brief 措辞只是撰写该规则的示例。快捷指令只作用于当次回复；若你希望每次都这样，提示词要求改建议为默认行为。",
+      "未经你批准，不得保存该规则。这段提示词是写给 Chief of Staff 的，使用机器人已能访问的对话；没有点名必须使用的连接器，也不会创建 routine。本轮未在任何对话上运行该审计，也未保存快捷指令。"
+    ],
+    "promptTemplate": "Run an audit of the instructions I’ve repeated in the last 30 days.\n\n1 - Review the chats you can access. Find requests where I asked for the same behaviour in different words. For example, ‘short version please’ and ‘give me the headline’ might be asking for the same thing.\n\n2 - Show me up to five patterns. For each, quote two real examples, count how often you found it and tell me which chats you checked.\n\n3 - Pick one repeated request and turn it into a /word shortcut I can type. Write the exact rule you’d follow, like this: “When I add /brief to the end of a message, answer that message in three sentences or fewer. If I reply /brief on its own, shorten your previous answer the same way.” \n\nChoose the word and the action from the patterns you found in my chats. The shortcut should apply to that reply only. If I want the same behaviour every time, suggest it as a default instead.\n\n4 - Test the proposed shortcut on one of my real examples. Show me what I originally typed, what I could type using the shortcut and the reply I’d get. Wait for my approval before saving the rule.",
+    "connectorsAndRoutines": "这段提示词是写给 Chief of Staff 的，使用机器人已能访问的对话。没有点名必须使用的连接器，也不会创建 routine。本轮未运行该审计，也未保存快捷指令。"
+  },
+  "source": {
+    "authorHandle": "@Michael_Fenech_",
+    "authorName": "Michael | AI + Agents",
+    "postUrl": "https://x.com/Michael_Fenech_/status/2127853741785468962",
+    "postedAt": "2026-12-01T19:54:00.000Z",
+    "excerpt": "The Grok Bot audit I’d run this week: find the instructions I keep typing and turn the most useful one into a shortcut.\n\nEvery time you type “give me the short version,” you’ve got a candidate for /brief. The interesting part is finding the phrases you repeat without realising it.\n\nHere’s the prompt I’d give my Chief of Staff. 👇"
+  }
+}
