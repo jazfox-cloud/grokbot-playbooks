@@ -65,6 +65,34 @@ const cases = defineCollection({
         })
       )
       .optional(),
+    // Optional author-published evidence. Absent or empty renders no images
+    // on the case page or on homepage / Start here cards, and does not fail
+    // the build. Not a decorative cover, logo, mascot, or site-test result.
+    figures: z
+      .array(
+        z.object({
+          // On-site path, e.g. /cases/x-bookmarks-folders/source-plan-first-chat.jpg
+          src: z
+            .string()
+            .min(1)
+            .refine(
+              (value) => value.startsWith('/') && !value.startsWith('//') && !value.includes('://'),
+              { message: 'Figure src must be an on-site path' }
+            ),
+          alt: z.object({
+            en: z.string().min(1),
+            zh: z.string().min(1),
+          }),
+          caption: z.object({
+            en: z.string().min(1),
+            zh: z.string().min(1),
+          }),
+          // Optional. true marks the homepage and Start here thumbnail.
+          // If none are marked, the first figure is used.
+          card: z.boolean().optional(),
+        })
+      )
+      .optional(),
   }),
 });
 

@@ -42,5 +42,30 @@
     "postUrl": "https://x.com/PSInvestor/status/2125258723174281720",
     "postedAt": "2026-11-24T16:02:19.000Z",
     "excerpt": "I always bookmark posts to read later. The pile just grows and I forget to remove once done.\n\nPointed @bot Grok Bot at my 𝕏 bookmarks today. It sorted everything into clean folders. Showed me the plan first, then organized it perfectly.\n\nWould’ve pulled out whatever hair I have left doing this manually. Loving it."
-  }
+  },
+  "figures": [
+    {
+      "src": "/cases/x-bookmarks-folders/source-plan-first-chat.jpg",
+      "alt": {
+        "en": "Author-published chat screenshot: Grok Bot offers to show a proposed folder plan before moving bookmarks.",
+        "zh": "作者公布的对话截图：Grok Bot 在移动书签之前先出示拟议文件夹方案。"
+      },
+      "caption": {
+        "en": "Author-published screenshot of the plan-first chat, including the choice “Show me a proposed plan first.” It shows that step only, not bookmarks already filed. Not independently verified, not a site test, and not a product guarantee.",
+        "zh": "作者公布的“先出方案”对话截图，含选项 “Show me a proposed plan first.”。图中只是这一步，不是书签已经归位。未经独立复核，不是本站实测，也不是产品保证。"
+      },
+      "card": true
+    },
+    {
+      "src": "/cases/x-bookmarks-folders/source-folder-counts.png",
+      "alt": {
+        "en": "Author-published table of ten bookmark folders and their post counts.",
+        "zh": "作者公布的表格：十个书签文件夹及各自的帖子数量。"
+      },
+      "caption": {
+        "en": "Author-published Folder / Posts list. The published counts add up to 100. This review cannot independently confirm whether the list is the proposed plan or the folders after a move. Not independently verified, not a site test, and not a product guarantee.",
+        "zh": "作者公布的 Folder / Posts 列表，按公布数字合计 100。本轮无法独立确认该列表是拟议方案还是移动之后的结果。未经独立复核，不是本站实测，也不是产品保证。"
+      }
+    }
+  ]
 }

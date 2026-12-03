@@ -21,7 +21,9 @@ Site URL (canonical / sitemap) resolves as:
 
 `process.env.SITE_URL || process.env.PUBLIC_SITE_URL || 'https://grokbot-playbooks.pages.dev'`
 
-## Add a case (one-file PR)
+## Add a case
+
+A text-only case is still a one-file PR. A case with images must also include `public/cases/<slug>/` and a `figures` field.
 
 1. Create `src/content/cases/<slug>.json`.
 2. Match the Zod schema in `src/content.config.ts`.
@@ -33,7 +35,13 @@ Site URL (canonical / sitemap) resolves as:
 5. Do not invent URLs, metrics, or claims not grounded in the source post.
 6. Run `npm run check` and `npm run build`.
 
-No other files need to change for a new case.
+No other files need to change for a text-only case. Leave `figures` unset. The case page and the homepage cards stay text-only: no gray placeholder, logo, or decorative illustration.
+
+To publish author-published evidence photos with a case:
+
+1. Add the image files under `public/cases/<slug>/`. Each `figures[].src` is an on-site path such as `/cases/<slug>/source-plan-first-chat.jpg`. Do not hotlink.
+2. Set the optional top-level `figures` array. Each item has `src`, bilingual `alt` (`en` / `zh`), bilingual `caption`, and optional `card`. `card: true` chooses the homepage and Start here thumbnail. If none is marked, the first figure is used.
+3. Use a figure only for the author's published evidence (a chat screenshot, an output screen, a photo of the work). Do not use logos, mascots, brand art, decorative covers, or generated illustrations. Alt text stays a short description of the image. Captions must say the image is author-published, not independently verified, not a site test, and not a product guarantee.
 
 ## Cloudflare Pages (GitHub org: jazfox-cloud)
 

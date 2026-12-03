@@ -1,7 +1,7 @@
 ---
 import CaseEstimates from './CaseEstimates.astro';
 import { localePath, type Locale } from '../config/site';
-import { localeContent, selectStartHereCases, type CaseEntry } from '../lib/cases';
+import { cardFigure, localeContent, selectStartHereCases, type CaseEntry } from '../lib/cases';
 
 interface Props {
   locale: Locale;
@@ -23,12 +23,14 @@ const ui =
 const items = selectStartHereCases(cases).map((entry) => {
   const loc = localeContent(entry, locale);
   const blurb = entry.data.startHereBlurb;
+  const figure = cardFigure(entry);
   return {
     href: localePath(locale, `cases/${entry.data.slug}`),
     title: loc.title,
     blurb: blurb ? (locale === 'zh' ? blurb.zh : blurb.en) : '',
     difficulty: entry.data.difficulty,
     setupMinutes: entry.data.setupMinutes,
+    image: figure ? { src: figure.src, alt: figure.alt[locale] } : undefined,
   };
 });
 ---
@@ -42,6 +44,11 @@ const items = selectStartHereCases(cases).map((entry) => {
         {items.map((item) => (
           <li>
             <a class="card home-start__card" href={item.href}>
+              {item.image && (
+                <span class="card-img">
+                  <img src={item.image.src} alt={item.image.alt} loading="lazy" />
+                </span>
+              )}
               <h3>{item.title}</h3>
               <p>{item.blurb}</p>
               <div class="card__meta">
