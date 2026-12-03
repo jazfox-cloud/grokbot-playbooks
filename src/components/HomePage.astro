@@ -8,6 +8,7 @@ import HomeSteps from './HomeSteps.astro';
 import HomeValues from './HomeValues.astro';
 import { siteConfig, type Locale, localePath } from '../config/site';
 import {
+  cardFigure,
   getAllCases,
   localeContent,
   uniqueCategories,
@@ -44,6 +45,7 @@ const ui =
 
 const cards = cases.map((entry) => {
   const loc = localeContent(entry, locale);
+  const figure = cardFigure(entry);
   return {
     slug: entry.data.slug,
     href: localePath(locale, `cases/${entry.data.slug}`),
@@ -55,6 +57,7 @@ const cards = cases.map((entry) => {
     setupMinutes: entry.data.setupMinutes,
     author: entry.data.source.authorHandle,
     search: caseSearchBlob(entry, locale),
+    image: figure ? { src: figure.src, alt: figure.alt[locale] } : undefined,
   };
 });
 ---
@@ -109,6 +112,11 @@ const cards = cases.map((entry) => {
             data-category={card.category}
             data-search={card.search}
           >
+            {card.image && (
+              <span class="card-img">
+                <img src={card.image.src} alt={card.image.alt} loading="lazy" />
+              </span>
+            )}
             <div class="card__meta">
               <span class="badge">{card.category}</span>
               {card.connectors.slice(0, 2).map((c) => (

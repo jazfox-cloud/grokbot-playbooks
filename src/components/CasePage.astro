@@ -7,6 +7,7 @@ import CopyButton from './CopyButton.astro';
 import SetupSteps from './SetupSteps.astro';
 import { type Locale, localePath } from '../config/site';
 import {
+  caseFigures,
   getAllCases,
   localeContent,
   relatedCases,
@@ -25,6 +26,7 @@ const loc = localeContent(entry, locale);
 const related = relatedCases(all, entry, 3);
 const next = nextCase(all, entry);
 const promptId = `prompt-${entry.data.slug}`;
+const figures = caseFigures(entry);
 const checklist = (loc.acceptanceChecklist ?? [])
   .map((item) => item.trim())
   .filter((item) => item.length > 0);
@@ -100,6 +102,19 @@ const zhPath = `/zh/cases/${entry.data.slug}/`;
       <h1>{loc.title}</h1>
       <p class="detail-hero__summary">{loc.summary}</p>
     </header>
+
+    {
+      figures.length > 0 && (
+        <div class="case-figures">
+          {figures.map((figure) => (
+            <figure>
+              <img src={figure.src} alt={figure.alt[locale]} />
+              <figcaption>{figure.caption[locale]}</figcaption>
+            </figure>
+          ))}
+        </div>
+      )
+    }
 
     <AdSlot locale={locale} />
 

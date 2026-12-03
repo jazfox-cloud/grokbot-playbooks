@@ -53,6 +53,23 @@ export function localeContent(entry: CaseEntry, locale: Locale) {
   return locale === 'zh' ? entry.data.zh : entry.data.en;
 }
 
+export type CaseFigure = NonNullable<CaseEntry['data']['figures']>[number];
+
+/** Usable evidence figures. Absent `figures` yields an empty list. */
+export function caseFigures(entry: CaseEntry): CaseFigure[] {
+  return (entry.data.figures ?? []).filter((figure) => figure.src.trim().length > 0);
+}
+
+/**
+ * Homepage and Start here thumbnail.
+ * The first figure marked `card: true`, otherwise the first usable figure.
+ * Undefined when the case has no figures, so the card stays text-only.
+ */
+export function cardFigure(entry: CaseEntry): CaseFigure | undefined {
+  const figures = caseFigures(entry);
+  return figures.find((figure) => figure.card === true) ?? figures[0];
+}
+
 export function relatedCases(all: CaseEntry[], current: CaseEntry, limit = 3): CaseEntry[] {
   const sameCategory = all.filter(
     (c) =>
