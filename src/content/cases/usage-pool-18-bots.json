@@ -1,0 +1,46 @@
+{
+  "slug": "usage-pool-18-bots",
+  "publishedAt": "2026-12-04",
+  "order": 51,
+  "tags": [
+    "prompt",
+    "productivity",
+    "usage"
+  ],
+  "connectors": [],
+  "en": {
+    "title": "The author opened his usage page: 18 bots used 12% of a Super week in a day and a half, and timers cost more than chats",
+    "category": "Productivity",
+    "summary": "The source is an X post with an attached X Article in which Eugeniu Ghelbur (@eugeniu_ghelbur) reports what he saw on his own usage page. He writes that the $30 / $100 / $200 Grok Bot price list never says how much work that buys, that he runs 18 bots on Super, which he pays for himself, and that in a day and a half they used 12% of the weekly pool, with 70% of that running while he was away. In his breakdown, routines were 8.4%, messages he typed were 3%, and bots answering each other were 0.2%; one bot used almost half of that usage, and ten bots together used 1%. Those figures are the author’s self-report, not a site test or a product guarantee, and they were not independently verified here. The article also gives a 1-minute Settings path (Grok Bot → Settings → Usage & billing, then switch “Grok Bot usage” from By source to By Bot) and a short copyable prompt that asks the top bot to list every routine, how often it runs, what it reads, and which one could run fewer times without losing anything. This review did not open Jazfox’s billing page, paste the prompt, or change a plan or timer. Article charts were not added as result figures. This case is not the already-pending Saver Bot public template.",
+    "whyItWorks": "The reusable artifact is a short English prompt you paste into the bot that used the most of the pool: list every routine, how many times a week it runs, what it reads each time, and which one could run fewer times without losing anything. The 1-minute Settings path and the author’s usage figures stay in the summary and workflow, not in the template. Those figures and the “multiply by 3.5” week estimate are the author’s method and self-report, not measurements this review took. The promptTemplate is the sentence after “Then paste this into your top bot:” in the article plain text, typography left unchanged. The Chinese card explains the workflow in Chinese and does not translate the English prompt. No publicTemplate field is used. Current main (after PR #18) allows optional figures; the field is left unset because the article charts were not downloaded into a stable, inspected evidence file and must not be invented or treated as a site test.",
+    "workflowSteps": [
+      "Intended output, as described by the author: a look at your own usage page, then a list of routines on the top bot so you can see which timer could run less often. The 18-bot, 12%, and related percentages in the article are the author’s self-report from his Super usage page, not a site test and not a product guarantee; they were not independently verified here, and none are rewritten as measurements by this site. Article charts were not added as result figures. This review did not open Jazfox’s billing page or run the prompt.",
+      "Open Grok Bot, then Settings, then Usage & billing. Read “Weekly usage” for the total and the reset day. Under “Grok Bot usage”, switch from By source to By Bot. The author says the bot at the top is the one to trim first. This review did not open that Settings path in Jazfox’s account.",
+      "The author suggests doing this two days after the reset, multiplying by 3.5 for a rough week, and cutting the top routine before upgrading if that projection is over 100%. Those multipliers and thresholds are the author’s method, not a measurement this review took.",
+      "Copy the author’s English sentence in the promptTemplate into the top bot. Keep the English prompt unchanged; the Chinese card does not translate it. As written, it should list every routine, how many times a week it runs, what it reads each time, and which one could run fewer times without losing anything. This review did not paste the prompt or change any timer. This case is not the pending Saver Bot public template."
+    ],
+    "promptTemplate": "List every routine you run. For each one, say how many times a week it runs and what you read each time. Then tell me which one could run fewer times without losing anything.",
+    "connectorsAndRoutines": "No third-party connector is required. The check uses Grok Bot Settings → Usage & billing. The prompt is a one-off question to the top bot; the author does not say a new routine is required. This review did not enable a routine or webhook, and did not open a billing page."
+  },
+  "zh": {
+    "title": "作者打开用量页：18 个 Bot 在一天半用掉 Super 周额度的 12%，定时任务比对话更耗额度",
+    "category": "效率",
+    "summary": "源内容是一条附带 X Article 的帖子。Eugeniu Ghelbur（@eugeniu_ghelbur）报告他在自己的用量页上看到的情况。他写到，Grok Bot 的 $30 / $100 / $200 价目并没有说明能买到多少工作量；他自己在 Super 上跑 18 个 Bot（套餐由他本人付费），一天半用掉当周额度的 12%，其中 70% 是他不在时跑的。他的拆分是：例行任务 8.4%，他自己打的消息 3%，Bot 之间互答 0.2%；其中一个 Bot 用了其中将近一半，另 10 个 Bot 加起来只占 1%。这些数字是作者的自述，不是本站实测或产品保证，本轮也未独立核实。文章还给出 1 分钟查看路径（Grok Bot → Settings → Usage & billing，再把 “Grok Bot usage” 从 By source 切到 By Bot），以及一句可复制提示词：让占用最多的那台 Bot 列出每条例行任务、每周跑几次、每次读什么，以及哪一条可以少跑却不误事。本轮未打开 Jazfox 的账单页，未粘贴该提示词，也未改套餐或定时。文章里的图表没有作为结果图加入。本案例不是队列里已有的 Saver Bot 公开模板。",
+    "whyItWorks": "可复用的是一句发给占用最多额度的那台 Bot 的英文提示词：列出每条例行任务、每周运行次数、每次读取的内容，以及哪一条可以减少次数却不损失效果。1 分钟查看路径和作者的用量数字写在摘要和流程里，不写入模板。这些数字以及“乘以 3.5”的整周估算法是作者的方法和自述，不是本轮测得的数据。promptTemplate 取自文章正文中 “Then paste this into your top bot:” 之后的那一句，排印保持不变。中文页用中文说明流程，不翻译这段英文 Prompt。未使用 publicTemplate 字段。当前 main（PR #18 之后）允许可选的 figures 字段；本条不写该字段，因为文章图表没有下载成可核验的稳定证据文件，不得编造，也不得当作本站实测。",
+    "workflowSteps": [
+      "按作者描述，预期产出是先查看你自己的用量页，再让占用最多的 Bot 列出例行任务，以便看出哪一条定时可以少跑。文章中的 18 个 Bot、12% 及相关百分比是作者对自己 Super 用量页的自述，不是本站实测，也不是产品保证；本轮未独立核实，也不改写成站点测得的数据。文章图表未作为结果图加入。本轮未打开 Jazfox 的账单页，也未运行该提示词。",
+      "打开 Grok Bot，进入 Settings，再打开 Usage & billing。查看 “Weekly usage”，确认总量和重置日。在 “Grok Bot usage” 下，从 By source 切换到 By Bot。作者说，排在最上面的那台就是应先精简的。本轮未在 Jazfox 的账户中打开这条 Settings 路径。",
+      "作者建议在重置两天后查看，再乘以 3.5 粗估整周；如果预估超过 100%，先砍最耗额度的例行任务，再考虑升级。这些倍数和阈值是作者的方法，不是本轮测得的数据。",
+      "把 promptTemplate 中作者的英文句子发给占用最多的那台 Bot。保持英文 Prompt 不翻译；中文页也不翻译它。按原文，它应列出每条例行任务、每周运行次数、每次读取的内容，以及哪一条可以减少次数却不损失效果。本轮未粘贴该提示词，也未改任何定时。本案例不是队列中的 Saver Bot 公开模板。"
+    ],
+    "promptTemplate": "List every routine you run. For each one, say how many times a week it runs and what you read each time. Then tell me which one could run fewer times without losing anything.",
+    "connectorsAndRoutines": "无需第三方连接器。查看路径是 Grok Bot 的 Settings → Usage & billing。提示词是向占用最多的 Bot 提出的一次性问题；作者没有说必须新建例行任务。本轮未启用例行任务或 webhook，也未打开账单页。"
+  },
+  "source": {
+    "authorHandle": "@eugeniu_ghelbur",
+    "authorName": "Eugeniu Ghelbur",
+    "postUrl": "https://x.com/eugeniu_ghelbur/status/2128656970617860306",
+    "postedAt": "2026-12-04T01:05:44.000Z",
+    "excerpt": "where my 18 bots spend the Grok Bot pool, bot by bot.\n\none used almost half. ten together used 1%. the timers cost more than the chats.\n\ninside: which plan fits you, and a 1-minute check for your own usage."
+  }
+}
