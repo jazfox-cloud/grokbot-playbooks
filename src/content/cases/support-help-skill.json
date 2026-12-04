@@ -1,0 +1,48 @@
+{
+  "slug": "support-help-skill",
+  "publishedAt": "2026-12-04",
+  "order": 50,
+  "tags": [
+    "prompt",
+    "productivity",
+    "support"
+  ],
+  "connectors": [
+    "Slack"
+  ],
+  "en": {
+    "title": "A /help skill and two Slack routines so the bot answers its own support questions, and only pings you when it can’t",
+    "category": "Productivity",
+    "summary": "The source post is a five-step setup plus a short, paste-ready starter prompt so a Grok Bot can answer questions about itself in one Slack channel and improve over time: write a /help skill from the questions you get most, send every question about the bot to that channel, add a routine that answers new messages from /help and pings you when it can’t, then add a daily routine that reviews those Q&As and proposes /help updates for you to approve. The paste-ready sentence is a starter, not the full five-step system. The author also cites an example he attributes to the Grok Bot team: people kept hitting “this site can’t be reached” while connecting an internal app, it was a VPN or network issue, and once that went into /help the bot could check whether the service was up and send those users to IT. That story is the author’s citation; this review did not independently verify it against a team article, and it is not written here as a site test or a measured ticket-deflection result. The post does not report such a figure; none is added. The source post has no attached photo of its own, and no result screenshot is used. This review did not create a skill, Slack channel, or routine, and did not paste the prompt. This is not a product guarantee that support questions will be deflected.",
+    "whyItWorks": "The reusable artifact is a short English starter prompt that asks the bot to create a /help skill from the ten questions people ask about it most, then to set up a routine: whenever someone posts in #[channel], answer from /help, and ping you if it can’t. The author’s five numbered implementation steps — including the second, daily routine that proposes /help updates you approve — stay in the workflow, not in the template. Replace #[channel] with your channel name. Those steps are the author’s stated design, not independently measured results. The promptTemplate is the line after “paste this to start:”, with the leading “> ” omitted and typography left unchanged. The Chinese card explains the workflow in Chinese and does not translate the English prompt. No publicTemplate field is used. Current main (after PR #18) allows optional figures; the field is left unset because there is no author-published evidence image on this post.",
+    "workflowSteps": [
+      "Intended output, as described by the author: a /help skill and two Slack routines so the bot answers questions about itself in one channel, pings you only when it can’t, and proposes daily /help updates for you to approve. The paste-ready sentence in the promptTemplate is a starter, not the full five-step system. The “this site can’t be reached” story is the author’s citation of a Grok Bot team example, not an independent verification, not a site test, and not a measured ticket-deflection result; none is added here. The source post has no attached photo. This review did not run the prompt or create a skill, channel, or routine. This is not a product guarantee.",
+      "Copy the author’s English starter in the promptTemplate into Grok Bot, replacing #[channel] with your Slack channel name. Keep the English prompt unchanged; the Chinese card does not translate it. The template is the line after “paste this to start:”, with the leading “> ” omitted. As written, it asks the bot to create a /help skill from the ten questions people ask about it most, then to set up a routine that answers new posts in that channel from /help and pings you if it can’t.",
+      "The author’s five implementation steps also include making one Slack channel for questions about the bot, and adding a second, daily routine that reviews the questions and answers and proposes /help updates based on what solved each one. Approve those updates yourself before they become part of /help. The author says the next time the same problem shows up, the bot handles it in the thread.",
+      "A Slack connection and one channel are required for this workflow. This review did not connect Slack, create a channel, enable either routine, or paste the prompt. The quoted post (2128207123431797100) was not used as a source for the reusable prompt."
+    ],
+    "promptTemplate": "create a /help skill from the 10 questions people ask about you most. then set up a routine: whenever someone posts in #[channel], answer from /help, and ping me if you can't.",
+    "connectorsAndRoutines": "The author’s workflow requires a Slack connection and one channel. Two routines are described: one on each new channel message, and one daily review that proposes /help updates. This review did not connect Slack or enable either routine."
+  },
+  "zh": {
+    "title": "用一个 /help 技能和两条 Slack 例行任务，让 Bot 自己回答支持问题，答不了再来叫你",
+    "category": "效率",
+    "summary": "源帖是一套五步设置，外加一句可直接粘贴的起步提示词，让 Grok Bot 在一个 Slack 频道里回答关于自己的问题，并随时间改进：根据最常见的问题写一个 /help 技能；把所有相关提问送到该频道；加一条例行任务，按 /help 回答新消息，答不了再提醒你；再加一条每日例行任务，复盘这些问答并提议更新 /help，由你批准。可粘贴的句子只是起步提示，不是完整的五步系统。作者还转述了一个他归于 Grok Bot 团队的例子：有人在连接内部应用时反复遇到 “this site can’t be reached”，其实是 VPN 或网络问题；写进 /help 之后，Bot 可以先检查服务是否可用，再把用户转给 IT。该故事是作者的转述；本轮未向团队文章独立核对，也不把它写成站点实测或已测得的工单拦截结果。源帖没有这类数字，此处也不补写。源帖本身没有附图，也没有使用结果截图。本轮未创建技能、Slack 频道或例行任务，也未粘贴该提示词。这不能保证支持问题一定会被分流。",
+    "whyItWorks": "可复用的是一句英文起步提示词：请 Bot 根据人们最常问的 10 个关于它的问题创建 /help 技能，再设置一条例行任务——每当有人在 #[channel] 发帖，就按 /help 回答，答不了再提醒你。作者的五步落地（包括第二条每日例行任务：提议由你批准的 /help 更新）写在流程步骤里，不写入模板。把 #[channel] 换成你的频道名。这些步骤是作者陈述的设计，不是经过独立测量的效果。promptTemplate 取自 “paste this to start:” 之后的那一行，去掉了开头的 “> ”，排印保持不变。中文页用中文说明流程，不翻译这段英文 Prompt。未使用 publicTemplate 字段。当前 main（PR #18 之后）允许可选的 figures 字段；本条不写该字段，因为源帖没有作者公布的证据图。",
+    "workflowSteps": [
+      "按作者描述，预期产出是一个 /help 技能和两条 Slack 例行任务：Bot 在同一个频道里回答关于自己的问题，答不了再提醒你，并每日提议 /help 更新供你批准。promptTemplate 里可粘贴的句子只是起步提示，不是完整的五步系统。“this site can’t be reached” 的故事是作者转述的 Grok Bot 团队例子，不是独立核实，不是本站实测，也不是已测得的工单拦截结果；此处不补写数字。源帖没有附图。本轮未运行该提示词，也未创建技能、频道或例行任务。这不是产品保证。",
+      "把 promptTemplate 中作者的英文起步句复制进 Grok Bot，并把 #[channel] 换成你的 Slack 频道名。保持英文 Prompt 不翻译；中文页也不翻译它。模板取自 “paste this to start:” 之后的那一行，已去掉开头的 “> ”。按原文，它请 Bot 根据人们最常问的 10 个关于它的问题创建 /help 技能，再设置一条例行任务：按 /help 回答该频道的新帖，答不了再提醒你。",
+      "作者的五步落地还包括：为这台 Bot 准备一个专门的 Slack 频道，以及再添加一条每日例行任务，复盘这些问题和回答，并根据真正解决了问题的内容提议更新 /help。这些更新须由你批准后，才成为 /help 的一部分。作者说，下次再出现同样的问题，Bot 就会在帖子里自己处理。",
+      "按这个工作流，需要 Slack 连接和一个频道。本轮未连接 Slack，未创建频道，未启用这两条例行任务，也未粘贴该提示词。被引用的帖子（2128207123431797100）未作为可复用提示词的来源。"
+    ],
+    "promptTemplate": "create a /help skill from the 10 questions people ask about you most. then set up a routine: whenever someone posts in #[channel], answer from /help, and ping me if you can't.",
+    "connectorsAndRoutines": "按作者的工作流，需要 Slack 连接和一个频道。文中描述了两条例行任务：一条在每条新频道消息时运行，一条每日复盘并提议更新 /help。本轮未连接 Slack，也未启用这两条例行任务。"
+  },
+  "source": {
+    "authorHandle": "@perpycode",
+    "authorName": "perpy",
+    "postUrl": "https://x.com/perpycode/status/2128640452496851131",
+    "postedAt": "2026-12-04T00:00:06.000Z",
+    "excerpt": "how to make a grok bot that answers its own support questions, and gets better every day:\n\n1/ write a /help skill from the questions you get most.\n\n2/ make one slack channel for the bot and send every question about it there."
+  }
+}
