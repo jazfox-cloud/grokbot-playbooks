@@ -1,0 +1,60 @@
+{
+  "slug": "original-content-rewards-audit",
+  "publishedAt": "2026-12-05",
+  "order": 55,
+  "tags": [
+    "prompt",
+    "productivity",
+    "x-rules"
+  ],
+  "connectors": [],
+  "en": {
+    "title": "Before applying for X's Original Content Rewards, the author had Grok Bot review 90 days of original posts against X's rules and return a keep / review / delete spreadsheet, deleting nothing",
+    "category": "Productivity",
+    "summary": "@Watersurge_ says to audit your old posts before you apply to X's Original Content Rewards, and shares the prompt: review original posts from the last 90 days (no replies or reposts) against X Rules and Original Content Rewards, then make a spreadsheet with time, link, possible rule, reason, confidence (high / medium / low) and delete / review / keep, and delete nothing. Author-reported, not checked here: “It came back with a spreadsheet I could actually clean up from”; “Most of my posts were fine. A few weren't obvious until they were in a list.” The author-published screenshot, blurred by the author, shows a sheet titled “Content review of … public posts” with numbered findings, including a reminder about identity verification and several giveaway posts that asked people to like, repost and comment. It does not show the time / link / rule / confidence / action table the post describes, and the policy statements inside it are the bot's output on the author's account, not checked here and not an official eligibility decision. All of this is not independently verified, not a site test, and not a product guarantee. This review did not run the prompt.",
+    "whyItWorks": "The scope is narrow (original posts only, last 90 days) and the output is fixed: a row per post with the possible rule, the reason, a confidence level and a three-way recommendation. Asking for “possible rule” and “confidence” labels the bot's reading as a guess rather than a ruling, and “Don't delete anything” keeps the review reversible: you decide what to edit or remove. Those are as-written properties of the prompt, not measured results. The promptTemplate is the author's prompt exactly as posted, after “Here's the prompt I used:”. The author's own point is the order of work: “don't start with the application” and “Start by auditing your old posts.” The Chinese page explains in Chinese and does not translate the English prompt.",
+    "workflowSteps": [
+      "Intended output, as described by the author: a spreadsheet of your own original posts from the last 90 days, each with the possible rule, why it was flagged, a confidence level and delete / review / keep. Author-reported, not verified here: most posts were fine and a few were not obvious until they were in a list. The screenshot below is the author's partly blurred output sheet; it does not show that table. This is not a site test or a product guarantee.",
+      "Copy the author's English prompt into Grok Bot unchanged. It covers original posts only, from the last 90 days, with no replies or reposts.",
+      "Read the spreadsheet and treat every row as a flag, not a ruling: the confidence column shows how sure the bot says it is. Check X's current rules and the Original Content Rewards terms yourself; the bot's reading is not an official eligibility decision.",
+      "Decide yourself what to rewrite, keep or delete before you apply. The prompt tells the bot to delete nothing. This is a one-time review, not a routine, and this review did not run it."
+    ],
+    "promptTemplate": "Review my original X posts from the last 90 days (no replies or reposts) against X Rules and Original Content Rewards. Make a spreadsheet: time, link, possible rule, reason, confidence (high/medium/low), and delete/review/keep. Don't delete anything.",
+    "connectorsAndRoutines": "Needs a way to read your own original X posts and to produce a spreadsheet, as the author describes; the post names no connector. It is a one-time request, not a routine. No posting or deleting permission is needed: the prompt says not to delete anything. This review did not connect X or create a spreadsheet."
+  },
+  "zh": {
+    "title": "申请 X 的 Original Content Rewards 之前，作者让 Grok Bot 按 X 规则检查 90 天内的原创帖，生成一张保留 / 复查 / 删除的表格，什么都不删",
+    "category": "效率",
+    "summary": "@Watersurge_ 说，申请 X 的 Original Content Rewards 之前，先审一遍旧帖，并分享了 Prompt：按 X Rules 和 Original Content Rewards 检查最近 90 天的原创帖（不含回复和转发），生成一张表格，列出时间、链接、可能触犯的规则、原因、置信度（high / medium / low）和 delete / review / keep，并且什么都不要删。作者自述（本站未核对）：“It came back with a spreadsheet I could actually clean up from”；“Most of my posts were fine. A few weren't obvious until they were in a list.” 作者发布的截图（作者自己打了码）是一张标题为 “Content review of … public posts” 的表格，里面有编号的发现，包括对身份验证的提醒，以及几条要求点赞、转发、评论的抽奖帖。图里没有帖子所说的“时间 / 链接 / 规则 / 置信度 / 处理建议”那张表，图中的政策表述是机器人在作者账号上的输出，本站未核对，也不是官方的资格判断。以上均未经独立核实，不是本站实测，也不是产品保证。本轮没有运行该提示词。",
+    "whyItWorks": "范围很窄（只看原创帖，最近 90 天），输出格式固定：每条帖子一行，写明可能触犯的规则、原因、置信度和三选一的建议。要求给出 “possible rule” 和 “confidence”，等于把机器人的判断标成猜测而非裁决；“Don't delete anything” 让这次检查可以回退：改还是删，由你来定。这些是提示词按原文具有的特性，不是测得的结果。promptTemplate 是作者在 “Here's the prompt I used:” 之后贴出的原文。作者自己强调的是做事顺序：“don't start with the application” and “Start by auditing your old posts.” 中文页用中文说明，不翻译英文 Prompt。",
+    "workflowSteps": [
+      "按作者描述，预期产出是一张你自己最近 90 天原创帖的表格，每条写明可能触犯的规则、被标出的原因、置信度和 delete / review / keep。作者自述（本站未核实）：大部分帖子没问题，有几条在列成表之前并不明显。下面的截图是作者打过码的输出表格，图中没有出现那张表。这不是本站实测，也不是产品保证。",
+      "把作者的英文 Prompt 原样复制进 Grok Bot。它只看最近 90 天的原创帖，不含回复和转发。",
+      "读这张表时，把每一行当作提示而不是裁决：置信度一列表示机器人自称有几分把握。X 现行的规则和 Original Content Rewards 的条款请自己去核对；机器人的解读不是官方的资格判断。",
+      "申请之前，哪些要改写、保留或删除由你自己决定。提示词要求机器人什么都不删。这是一次性检查，不是例行任务，本轮也没有运行它。"
+    ],
+    "promptTemplate": "Review my original X posts from the last 90 days (no replies or reposts) against X Rules and Original Content Rewards. Make a spreadsheet: time, link, possible rule, reason, confidence (high/medium/low), and delete/review/keep. Don't delete anything.",
+    "connectorsAndRoutines": "按作者描述，需要能读取你自己的 X 原创帖，并能生成一张表格；帖子没有点名连接器。这是一次性请求，不是例行任务。不需要发帖或删帖权限：提示词写明不要删任何东西。本轮没有连接 X，也没有创建表格。"
+  },
+  "source": {
+    "authorHandle": "@Watersurge_",
+    "authorName": "Water Surge",
+    "postUrl": "https://x.com/Watersurge_/status/2128418938191249482",
+    "postedAt": "2026-12-03T09:19:53.000Z",
+    "excerpt": "1/ If you're applying to X's Original Content Rewards, don't start with the application.\n\nStart by auditing your old posts.\n\nI had Grok Bot check mine against X Rules and the creator standards. It came back with a spreadsheet I could actually clean up from."
+  },
+  "figures": [
+    {
+      "src": "/cases/original-content-rewards-audit/source-review-sheet.png",
+      "alt": {
+        "en": "Author-published, author-blurred screenshot of written findings from a sheet titled “Content review of … public posts”, including notes on identity verification and giveaway posts.",
+        "zh": "作者公布并自行打码的文字发现截图，标题为 “Content review of … public posts”，含身份验证和抽奖帖的说明。"
+      },
+      "caption": {
+        "en": "Author-published screenshot of written findings, blurred by the author. It is a screenshot of written findings, not the time / link / rule / confidence / action table the post describes. The policy statements in it are the bot's output on the author's account, not checked here and not an official eligibility decision. Not independently verified, not a site test, and not a product guarantee.",
+        "zh": "作者公布的文字发现截图，作者已自行打码。这是文字发现的截图，不是帖子所说的“时间 / 链接 / 规则 / 置信度 / 处理建议”那张表。其中的政策表述是机器人在作者账号上的输出，本站未核对，也不是官方的资格判断。未经独立复核，不是本站实测，也不是产品保证。"
+      },
+      "card": true
+    }
+  ]
+}
