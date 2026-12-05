@@ -1,0 +1,46 @@
+{
+  "slug": "post-mortem-bot",
+  "publishedAt": "2026-12-05",
+  "order": 54,
+  "tags": [
+    "prompt",
+    "productivity",
+    "post-mortem"
+  ],
+  "connectors": [],
+  "en": {
+    "title": "A one-job morning post-mortem bot for X: the prompt reviews yesterday's posts against your recent median, with sourced numbers and no posting. The 40,512 impressions and 28x median are the author's report of a separate Dec 1 post, not this one",
+    "category": "Productivity",
+    "summary": "@TTrimoreau shares the exact prompt for a “post-mortem bot” with one job. Every morning it reviews yesterday's posts, replies and quotes with their metrics; gives each a one-line verdict (worked / average / flopped) against the recent median plus a reason (hook, format, topic, time or visual); and ends with what to keep and what to change today, two points at most. As the author puts it: “the rules are the whole trick: one job, sourced numbers, no posting.” Author-reported example, not checked here and not a result for this source post: in “yesterday's report” the author describes a separate Dec 1 post that did 40,512 impressions, 28x the author's median, and a late-night post that got 9 likes. Those figures are about that other post, not this one (this source post's own public impression count is a different snapshot and is not 40,512). The author sets it as a daily routine at about 8:45am. The post's image is a designed graphic that restates the prompt, not a screenshot of a report, and is not used. All figures are the author's, not independently verified, not a site test, and not a product guarantee. This review did not run the prompt.",
+    "whyItWorks": "The prompt keeps the bot to one narrow job and ties every claim to data: “every number comes from the tool,” “never invent or estimate,” “say when a metric is missing.” As written, each verdict is relative to your own recent median instead of a generic benchmark, the reason is limited to five named factors, and the closing advice is capped at two points. The last rule, “you suggest, i write. you never post,” keeps the bot read-only. Those are the author's design choices, not independently measured results. The promptTemplate is the quoted prompt exactly as posted, including its lowercase style and numbered lines, with the wrapping quotation marks omitted. The author's routine timing stays in the workflow, not in the template. The Chinese page explains in Chinese and does not translate the English prompt.",
+    "workflowSteps": [
+      "Intended output, as described by the author: a short report each morning telling you why yesterday's posts worked or flopped. Author-reported example, not verified here and not a result for this source post: a separate Dec 1 post with 40,512 impressions, 28x the author's median, and a late-night post with 9 likes. The attached image is a designed graphic, not a report screenshot, and is not used. This is not a site test or a product guarantee.",
+      "Copy the author's English prompt into Grok Bot unchanged and set it as a daily routine; the author uses about 8:45am. Keep the lowercase wording as posted.",
+      "Each morning, read the one-line verdict for each post (worked / average / flopped against your recent median) and the reason: hook, format, topic, time or visual. As written, the bot must say when a metric is missing instead of estimating.",
+      "Act on the keep/change points yourself: the bot suggests, you write and post. Compare any surprising number with X's own analytics before you rely on it. This review did not run the prompt."
+    ],
+    "promptTemplate": "you're my post-mortem bot. one job: every morning, review my posts from yesterday and tell me what worked and what to change.\n\n1. read yesterday's posts, replies and quotes with their metrics\n2. for each: a one-line verdict (worked / average / flopped) vs my recent median, and why: hook, format, topic, time, visual\n3. end with what to keep and what to change today. 2 points max\n\nrules: every number comes from the tool. never invent or estimate. say when a metric is missing. you suggest, i write. you never post.",
+    "connectorsAndRoutines": "Needs a daily scheduled routine (the author sets about 8:45am) and access to your own X posts, replies, quotes and their metrics; the post names no connector. Which metrics are available depends on what your X access can read, and the prompt tells the bot to say when one is missing. No posting permission is needed. This review did not connect X or create a routine."
+  },
+  "zh": {
+    "title": "一个只做一件事的 X 早间复盘 bot：按你近期的中位数点评昨天的帖子，数字有出处，不自己发帖。作者所称 40,512 次曝光、中位数 28 倍，说的是 12 月 1 日另一条帖，不是本帖",
+    "category": "效率",
+    "summary": "@TTrimoreau 分享了一个“post-mortem bot”的原文 Prompt，它只有一个任务：每天早晨回看昨天的帖子、回复和引用及其数据；给每条一句判断（worked / average / flopped，对比近期中位数）并说明原因（开头、形式、话题、时间或视觉）；最后写出今天要保留什么、要改什么，最多两点。用作者的话说：“the rules are the whole trick: one job, sourced numbers, no posting.” 作者自述的例子（本站未核对，也不是本帖的成绩）：在 “yesterday's report” 里，作者描述的是 12 月 1 日另一条帖，有 40,512 次曝光，是作者中位数的 28 倍，深夜那条只有 9 个赞。这些数字说的是那条帖，不是本帖（本源帖自己的公开曝光数是另一份快照，不是 40,512）。作者把它设成每天约 8:45am 的例行任务。帖子配图是重述提示词的设计图，不是报告截图，不使用。所有数字都是作者自述，未经独立核实，不是本站实测，也不是产品保证。本轮没有运行该提示词。",
+    "whyItWorks": "这段提示词把机器人限定在一个窄任务上，并要求每个说法都有数据支撑：“every number comes from the tool”“never invent or estimate”“say when a metric is missing”。按原文，每条判断都是相对你自己近期的中位数，而不是通用基准；原因限定在五个具体因素内；结尾建议最多两点。最后一条 “you suggest, i write. you never post” 让机器人只读不发。这些是作者的设计选择，不是经过独立测量的效果。promptTemplate 是帖子里引号内的提示词原文，包括小写写法和编号行，外层引号未写入。作者设定例行任务的时间放在流程步骤里，不写进模板。中文页用中文说明，不翻译英文 Prompt。",
+    "workflowSteps": [
+      "按作者描述，预期产出是每天早晨一份短报告，告诉你昨天的帖子为什么起效或没起效。作者自述的例子（本站未核实，也不是本帖的成绩）：说的是 12 月 1 日另一条帖，40,512 次曝光，是作者中位数的 28 倍，深夜那条获得 9 个赞。附图是设计图，不是报告截图，不使用。这不是本站实测，也不是产品保证。",
+      "把作者的英文 Prompt 原样复制进 Grok Bot，并设成每天的例行任务；作者用的是约 8:45am。保持帖子里的小写写法。",
+      "每天早晨看每条帖子的一句判断（相对你近期中位数的 worked / average / flopped）和原因：开头、形式、话题、时间或视觉。按原文，缺少某项数据时机器人必须说明，而不是估算。",
+      "保留/修改的两点由你自己落实：机器人只提建议，你来写、你来发。看到出人意料的数字，先和 X 自带的数据分析对一下再依赖它。本轮没有运行该提示词。"
+    ],
+    "promptTemplate": "you're my post-mortem bot. one job: every morning, review my posts from yesterday and tell me what worked and what to change.\n\n1. read yesterday's posts, replies and quotes with their metrics\n2. for each: a one-line verdict (worked / average / flopped) vs my recent median, and why: hook, format, topic, time, visual\n3. end with what to keep and what to change today. 2 points max\n\nrules: every number comes from the tool. never invent or estimate. say when a metric is missing. you suggest, i write. you never post.",
+    "connectorsAndRoutines": "需要一个每日定时的例行任务（作者设在约 8:45am），以及读取你自己 X 帖子、回复、引用及其数据的权限；帖子没有点名连接器。能拿到哪些数据取决于你的 X 访问能读什么，提示词要求缺数据时机器人要说明。不需要发帖权限。本轮没有连接 X，也没有创建例行任务。"
+  },
+  "source": {
+    "authorHandle": "@TTrimoreau",
+    "authorName": "Thomas Trimoreau",
+    "postUrl": "https://x.com/TTrimoreau/status/2128201466187833814",
+    "postedAt": "2026-12-02T18:55:44.000Z",
+    "excerpt": "The exact prompt of my post-mortem bot. copy it.\n\nevery morning it tells me why yesterday's posts worked or flopped.\n\nyesterday's report: my dec 1 post did 40,512 impressions, 28x my median. my late-night one got 9 likes."
+  }
+}
