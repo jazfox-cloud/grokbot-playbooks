@@ -1,17 +1,23 @@
 export const siteConfig = {
-  name: 'Grok Bot Playbooks',
+  name: 'AI Slang Playbooks',
+  parentName: 'AI Slang',
+  parentUrl: 'https://ai-slang.com/',
   tagline: {
     en: 'Copy-ready Grok Bot playbooks from real X posts',
     zh: '可抄作业的 Grok Bot 实战案例库 / Playbook',
   },
   description: {
-    en: 'Actionable Grok Bot playbooks grounded in real community posts—workflows, prompts, and connector patterns you can copy.',
-    zh: '基于真实社区帖子整理的 Grok Bot 实战 Playbook：可抄的工作流、提示词模板与连接器用法。',
+    en: 'Browse copy-ready Grok Bot playbooks from real community posts: workflows, prompt templates, and connector patterns you can reuse on AI Slang.',
+    zh: 'AI Slang Playbooks 是 AI Slang 的 Grok Bot 实战案例库。这里根据真实社区帖子整理可直接抄用的工作流、提示词模板和连接器用法，方便你按自己的任务改写后复用，并保留原作者与来源帖文说明，适合先搜索再打开案例。',
   },
   defaultLocale: 'en' as const,
   locales: ['en', 'zh'] as const,
   ads: {
     enabled: false,
+  },
+  analytics: {
+    measurementId: 'G-HPH0NTQVX8',
+    productionHost: 'playbooks.ai-slang.com',
   },
 };
 

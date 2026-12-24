@@ -4,7 +4,7 @@ import sitemap from '@astrojs/sitemap';
 const site =
   process.env.SITE_URL ||
   process.env.PUBLIC_SITE_URL ||
-  'https://grokbot-playbooks.pages.dev';
+  'https://playbooks.ai-slang.com';
 
 export default defineConfig({
   site,
@@ -16,7 +16,7 @@ export default defineConfig({
         defaultLocale: 'en',
         locales: {
           en: 'en',
-          zh: 'zh-Hans',
+          zh: 'zh',
         },
       },
     }),

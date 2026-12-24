@@ -1,6 +1,6 @@
-# Grok Bot Playbooks
+# AI Slang Playbooks
 
-Bilingual (EN / 简体中文) static playbook library of concrete Grok Bot use cases. Built with Astro (`output: 'static'`).
+Bilingual (EN / 简体中文) static playbook library of concrete Grok Bot use cases. Built with Astro (`output: 'static'`). This site is the Playbooks section of [AI Slang](https://ai-slang.com/).
 
 **Tagline (ZH):** 可抄作业的 Grok Bot 实战案例库 / Playbook
 
@@ -19,7 +19,7 @@ Other scripts:
 
 Site URL (canonical / sitemap) resolves as:
 
-`process.env.SITE_URL || process.env.PUBLIC_SITE_URL || 'https://grokbot-playbooks.pages.dev'`
+`process.env.SITE_URL || process.env.PUBLIC_SITE_URL || 'https://playbooks.ai-slang.com'`
 
 ## Add a case
 
@@ -50,8 +50,14 @@ To publish author-published evidence photos with a case:
 | Build command | `npm run build` |
 | Build output directory | `dist` |
 | Framework preset | Astro (or None) |
-| Env var | `SITE_URL` = your custom domain or `https://<project>.pages.dev` |
+| Env var | `SITE_URL` = `https://playbooks.ai-slang.com` (or a preview host) |
 
 `public/_headers` ships basic security and cache headers for Pages.
+
+`robots.txt` allows every crawler and points at `/sitemap-index.xml`. `/sitemap.xml` redirects to that index.
+
+## Analytics
+
+Production pages on `playbooks.ai-slang.com` use the same consent-gated GA4 measurement ID as `ai-slang.com` (`G-HPH0NTQVX8`). The tag loads only after the visitor accepts analytics. Preview hosts do not load GA4. Ad storage stays denied.
 
 Ads stay off by default (`src/config/site.ts` → `ads.enabled: false`). When enabled, only labeled placeholder boxes render—never third-party ad scripts.

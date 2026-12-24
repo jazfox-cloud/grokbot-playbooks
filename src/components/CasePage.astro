@@ -14,6 +14,7 @@ import {
   nextCase,
   type CaseEntry,
 } from '../lib/cases';
+import { absoluteUrl, caseJsonLd, conciseDescription, ogImagePath } from '../lib/seo';
 
 interface Props {
   locale: Locale;
@@ -30,7 +31,6 @@ const figures = caseFigures(entry);
 const checklist = (loc.acceptanceChecklist ?? [])
   .map((item) => item.trim())
   .filter((item) => item.length > 0);
-// Same filter as SetupSteps: blank titles do not count as a setup list.
 const setupSteps = (loc.setupSteps ?? [])
   .map((step) => ({
     title: step.title.trim(),
@@ -77,6 +77,9 @@ const ui =
 
 const enPath = `/cases/${entry.data.slug}/`;
 const zhPath = `/zh/cases/${entry.data.slug}/`;
+const site = Astro.site?.toString() ?? 'https://playbooks.ai-slang.com';
+const canonical = absoluteUrl(locale === 'zh' ? zhPath : enPath, site);
+const description = conciseDescription(loc.summary);
 ---
 
 <BaseLayout
@@ -86,10 +89,21 @@ const zhPath = `/zh/cases/${entry.data.slug}/`;
   enPath={enPath}
   zhPath={zhPath}
   ogType="article"
+  jsonLd={caseJsonLd({
+    site,
+    locale,
+    title: loc.title,
+    description,
+    canonical,
+    image: absoluteUrl(ogImagePath(locale), site),
+    datePublished: entry.data.publishedAt,
+    authorName: entry.data.source.authorName,
+    homeUrl: absoluteUrl(localePath(locale), site),
+  })}
 >
   <article class="wrap">
     <header class="detail-hero">
-      <a href={localePath(locale)}>{ui.back}</a>
+      <a class="back-link" href={localePath(locale)}>{ui.back}</a>
       <div class="card__meta" style="margin-top:0.85rem">
         <span class="badge">{loc.category}</span>
         {entry.data.connectors.map((c) => <span class="badge badge--ghost">{c}</span>)}
@@ -167,11 +181,7 @@ const zhPath = `/zh/cases/${entry.data.slug}/`;
         <span>
           <strong>{entry.data.source.authorName}</strong>
           {' '}
-          <a
-            href={entry.data.source.postUrl}
-            target="_blank"
-            rel="noopener noreferrer"
-          >
+          <a href={entry.data.source.postUrl} target="_blank" rel="noopener noreferrer">
             {entry.data.source.authorHandle}
           </a>
         </span>
@@ -179,10 +189,9 @@ const zhPath = `/zh/cases/${entry.data.slug}/`;
           {ui.open} →
         </a>
       </div>
-      <blockquote style="margin:1rem 0 0;color:var(--ink-muted);border-left:3px solid var(--line);padding-left:1rem">
-        {entry.data.source.excerpt}
-      </blockquote>
-    </section>{
+      <blockquote class="source-excerpt">{entry.data.source.excerpt}</blockquote>
+    </section>
+    {
       entry.data.relatedPosts && entry.data.relatedPosts.length > 0 && (
         <section class="panel">
           <h2>{ui.relatedPosts}</h2>
@@ -198,7 +207,7 @@ const zhPath = `/zh/cases/${entry.data.slug}/`;
     }
 
     <section>
-      <h2 style="font-family:var(--font-display);letter-spacing:-0.02em">{ui.related}</h2>
+      <h2 class="related-heading">{ui.related}</h2>
       <div class="related">
         {
           related.map((r) => {
