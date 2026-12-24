@@ -1,0 +1,56 @@
+{
+  "slug": "six-single-job-bots",
+  "publishedAt": "2026-12-24",
+  "order": 61,
+  "tags": [
+    "prompt",
+    "productivity",
+    "multi-bot"
+  ],
+  "connectors": [
+    "Grok Bot Pages",
+    "bot-to-bot messaging",
+    "Gmail",
+    "Grok Bot Finance",
+    "X + Buffer",
+    "Beehiiv",
+    "Google Sheets"
+  ],
+  "en": {
+    "title": "Six single-job Grok Bots for a solo founder — chief of staff, inbox, finance, X growth, newsletter and leads — with all six prompts, from an author whose beehiiv newsletter is \"closing in on 500 subscribers in just over a month\"",
+    "category": "Productivity",
+    "summary": "Tony Chan (@TonyChanBuilds), a single dad running a B2B business, says: \"Over the past 7 weeks, I handed my repeatable work to 6 separate Grok Bots, one job per bot.\" The roles are Chief of Staff, Inbox Manager, Finance Watchdog, X Growth Operator, Newsletter Operator, and Lead and CRM Operator, and \"Every bot asks me before it sends, publishes, buys, or deletes anything.\" He reports his beehiiv newsletter \"is already closing in on 500 subscribers in just over a month because I don't start from a blank page,\" and that he went from 39 followers to 5,900 in 51 days. The post gives each bot's verbatim prompt and connector. This is the author's account, not a site test or product guarantee. Payout, follower and subscriber figures are the author's own and are not tied to a specific bot. The attached 40-second video was not watched and no image is attached.",
+    "whyItWorks": "The reusable artifact is the six verbatim role prompts in the post, one job per bot. As written, the Chief of Staff routes a photo, receipt, or voice note to the right specialist and keeps a live business dashboard Page updated; the Inbox Manager reviews unread Gmail each morning and never sends without approval; the Finance Watchdog summarizes connected bank and card activity; the X Growth Operator drafts from the last 7 days and queues only approved versions in Buffer; the Newsletter Operator turns the week's best X posts into one beehiiv draft; and the Lead and CRM Operator logs verified B2B prospects in Google Sheets. The author's rule that every bot asks before it sends, publishes, buys, or deletes anything is part of the setup. Those are the author's design choices, not independently measured results. Payout, follower, and subscriber figures stay in the summary as the author's account and are not tied to any single bot. The promptTemplate concatenates the six role prompts with the post's section headers and connector labels, matching the reviewed card. The Chinese page explains in Chinese and does not translate the English prompt. This review did not create the six bots or connect any of the named services.",
+    "workflowSteps": [
+      "Pick the roles you actually repeat: Chief of Staff, Inbox Manager, Finance Watchdog, X Growth Operator, Newsletter Operator, Lead and CRM Operator.",
+      "Create one Grok Bot per role and send it that role's verbatim prompt (below).",
+      "Connect what each role needs: Grok Bot Pages and bot-to-bot messaging for the Chief of Staff, Gmail, Grok Bot Finance, X + Buffer, Beehiiv, Google Sheets.",
+      "Keep the author's rule on every bot: it asks before it sends, publishes, buys or deletes anything.",
+      "Review drafts (email replies, X posts, newsletter drafts) yourself before anything goes out."
+    ],
+    "promptTemplate": "[ 01 / THE CHIEF OF STAFF ] (Built-in (Grok Bot Pages + bot-to-bot messaging))\nAct as my chief of staff. When I text you a photo, receipt, or voice note, route it to the right specialist bot with all the context it needs. Keep my live business dashboard Page updated with my key metrics and alert me only when something important needs a follow-up.\n\n[ 02 / THE INBOX MANAGER ] (Gmail)\nReview my unread Gmail messages every morning. Archive the noise, group what needs my attention into a short digest, and draft plain-English replies for my review. Never send an email without my approval.\n\n[ 03 / THE FINANCE WATCHDOG ] (Grok Bot Finance)\nCheck my connected bank and credit card accounts for new transactions, recurring charges, and balance changes. Give me a plain-English weekly summary of where my money went and flag anything unusual.\n\n[ 04 / THE X GROWTH OPERATOR ] (X + Buffer)\nStudy my top posts from the last 7 days and log what drove bookmarks, replies, and new followers. Draft posts in my plain first-person voice using my real numbers, and queue only the exact versions I approve in Buffer after editing.\n\n[ 05 / THE NEWSLETTER OPERATOR ] (Beehiiv)\nTake my best-performing X posts and notes from this week and turn them into one focused beehiiv newsletter draft. Keep my warm, direct voice, lead with a real story, and leave the final edit and send to me.\n\n[ 06 / THE LEAD AND CRM OPERATOR ] (Google Sheets)\nResearch new B2B prospects that fit my ideal customer, log verified leads in my Google Sheets CRM with their current stage, and flag any warm lead that hasn't been followed up with in 3 days.",
+    "connectorsAndRoutines": "Grok Bot Pages and bot-to-bot messaging; Gmail; Grok Bot Finance; X + Buffer; Beehiiv; Google Sheets. Author: @TonyChanBuilds, https://x.com/TonyChanBuilds/status/2134062426932813944. This review did not create the six bots or connect any of those services."
+  },
+  "zh": {
+    "title": "一人创业者的 6 个单一职责 Grok Bot——幕僚长、收件箱、财务、X 增长、Newsletter 与潜在客户，附全部 6 条 Prompt；作者称 beehiiv Newsletter 一个多月接近 500 订阅",
+    "category": "效率",
+    "summary": "Tony Chan（@TonyChanBuilds）是一位独自经营 B2B 业务的单亲爸爸，他写道：「Over the past 7 weeks, I handed my repeatable work to 6 separate Grok Bots, one job per bot.」六个角色分别是幕僚长、收件箱管理、财务看守、X 增长、Newsletter 运营、潜在客户与 CRM，并且「Every bot asks me before it sends, publishes, buys, or deletes anything.」他称自己的 beehiiv Newsletter「is already closing in on 500 subscribers in just over a month because I don't start from a blank page」，并称 51 天内 X 粉丝从 39 涨到 5,900。原帖给出了每个 Bot 的逐字 Prompt 和所需连接。这是作者自述，不是本站实测或产品保证。收入分成、粉丝和订阅数字均为作者自述，且未对应到某一个具体 Bot。原帖附带的 40 秒视频未观看，未附图片。",
+    "whyItWorks": "可复用的是原帖中的六条逐字角色 Prompt，每个 Bot 只做一件事。按原文，幕僚长把照片、收据或语音转到对应的专职 Bot，并更新实时业务看板 Page；收件箱管理每天早上处理未读 Gmail，未经批准不发送；财务看守汇总已连接的银行和信用卡动态；X 增长根据过去 7 天的高表现帖起草内容，只把批准后的版本排进 Buffer；Newsletter 运营把本周最好的 X 帖写成一篇 beehiiv 草稿；潜在客户与 CRM 把核实过的 B2B 线索记入 Google Sheets。作者要求每个 Bot 在发送、发布、购买或删除任何东西之前先询问，这也是这套设置的一部分。这些是作者的设计选择，不是经过独立测量的效果。收入分成、粉丝和订阅数字只作为作者自述写在摘要里，且未对应到某一个具体 Bot。promptTemplate 按原帖小节标题和连接说明重组了六条角色 Prompt，与终审卡片一致。中文页用中文说明，不翻译英文 Prompt。本轮没有创建这六个 Bot，也没有连接上述任何服务。",
+    "workflowSteps": [
+      "先挑出你真正反复在做的角色：幕僚长、收件箱管理、财务看守、X 增长、Newsletter 运营、潜在客户与 CRM。",
+      "每个角色新建一个 Grok Bot，并发送该角色的逐字 Prompt（见下）。",
+      "按角色连接所需工具：幕僚长用 Grok Bot Pages 和 Bot 间消息，其余分别用 Gmail、Grok Bot Finance、X + Buffer、Beehiiv、Google Sheets。",
+      "每个 Bot 都保留作者的规则：发送、发布、购买或删除任何东西之前先询问你。",
+      "邮件回复、X 帖子和 Newsletter 草稿都由你本人审阅后再发出。"
+    ],
+    "promptTemplate": "[ 01 / THE CHIEF OF STAFF ] (Built-in (Grok Bot Pages + bot-to-bot messaging))\nAct as my chief of staff. When I text you a photo, receipt, or voice note, route it to the right specialist bot with all the context it needs. Keep my live business dashboard Page updated with my key metrics and alert me only when something important needs a follow-up.\n\n[ 02 / THE INBOX MANAGER ] (Gmail)\nReview my unread Gmail messages every morning. Archive the noise, group what needs my attention into a short digest, and draft plain-English replies for my review. Never send an email without my approval.\n\n[ 03 / THE FINANCE WATCHDOG ] (Grok Bot Finance)\nCheck my connected bank and credit card accounts for new transactions, recurring charges, and balance changes. Give me a plain-English weekly summary of where my money went and flag anything unusual.\n\n[ 04 / THE X GROWTH OPERATOR ] (X + Buffer)\nStudy my top posts from the last 7 days and log what drove bookmarks, replies, and new followers. Draft posts in my plain first-person voice using my real numbers, and queue only the exact versions I approve in Buffer after editing.\n\n[ 05 / THE NEWSLETTER OPERATOR ] (Beehiiv)\nTake my best-performing X posts and notes from this week and turn them into one focused beehiiv newsletter draft. Keep my warm, direct voice, lead with a real story, and leave the final edit and send to me.\n\n[ 06 / THE LEAD AND CRM OPERATOR ] (Google Sheets)\nResearch new B2B prospects that fit my ideal customer, log verified leads in my Google Sheets CRM with their current stage, and flag any warm lead that hasn't been followed up with in 3 days.",
+    "connectorsAndRoutines": "Grok Bot Pages 与 Bot 间消息；Gmail；Grok Bot Finance；X + Buffer；Beehiiv；Google Sheets。作者：@TonyChanBuilds，https://x.com/TonyChanBuilds/status/2134062426932813944。本轮没有创建这六个 Bot，也没有连接上述任何服务。"
+  },
+  "source": {
+    "authorHandle": "@TonyChanBuilds",
+    "authorName": "Tony Chan",
+    "postUrl": "https://x.com/TonyChanBuilds/status/2134062426932813944",
+    "postedAt": "2026-12-18T23:05:06.000Z",
+    "excerpt": "X just paid me $1,978.86 today, bringing me to $3,593.54 across my first two payouts.\n\nYou can copy my entire Grok Bot setup in 5 minutes.\n\n6 Grok Bots.\n1 single dad running a B2B business.\nZero extra hires."
+  }
+}

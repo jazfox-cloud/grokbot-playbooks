@@ -1,0 +1,55 @@
+{
+  "slug": "credit-burn-usage-audit",
+  "publishedAt": "2026-12-24",
+  "order": 63,
+  "tags": [
+    "prompt",
+    "productivity",
+    "usage"
+  ],
+  "connectors": [],
+  "en": {
+    "title": "A usage audit prompt the author says helped cut daily Grok Bot credit burn from 6.7% to 1.9% — after finding one image cost 2% and a forgotten routine ran 48 times a day",
+    "category": "Productivity",
+    "summary": "CAN (@CanGrowthh) uses Grok Bot daily to grow the account and says: \"11 days into the month, I was already at 74% of my credits.\" Checking usage, \"ONE image had cost me 2%\" and \"a routine I forgot about was running every 30 minutes. 48 times a day. for nothing.\" After one clear brief instead of 10 back-and-forth messages, fixing image text without regenerating, and cutting that routine from 48 runs a day to 2, the author reports: \"daily burn dropped from 6.7% to 1.9%\" and \"an image now costs me about 0.4% instead of 2%\" — \"same output. 3.5x less credit.\" The audit prompt is in the author's reply. This is the author's account, not a site test or product guarantee. The percentages are the author's own; the attached image is a diagram made by the author (\"MONTHLY CREDITS / 74% used / Day 11 of 30 / 1 image = 2%\"), not a screenshot of the usage page. Adjacent to cards about usage and routine audits (cards 3, 47, 74), but this post reports its own before/after daily burn.",
+    "whyItWorks": "The reusable artifact is the author's reply prompt. As written, the bot audits how you use it, checks routines and how often they run, names which recent tasks used the most credits, and lists the 5 biggest sources of waste with one concrete change for each that should not lose quality. Those are the author's design choices, not independently measured results. The author's before/after figures — 74% of credits by day 11, one image at 2%, a forgotten routine running 48 times a day, then daily burn from 6.7% to 1.9% and image cost from 2% to about 0.4% — stay in the summary as the author's account. The attached image is a diagram made by the author, not a usage-page screenshot, and is not published as a figure. The promptTemplate is the 212-character reply text, unchanged. The Chinese page explains in Chinese and does not translate the English prompt. This review did not run the audit or change any routine.",
+    "workflowSteps": [
+      "Send the author's audit prompt from the reply (below) to your Grok Bot.",
+      "Review the 5 biggest sources of waste it lists and the one suggested change for each.",
+      "Look especially for forgotten routines that run far more often than needed, and for repeated image generations on small edits.",
+      "Apply only the changes you choose, then compare daily burn on your usage page."
+    ],
+    "promptTemplate": "Audit how I use you. Check my routines, how often they run, and which tasks used the most credits recently. List the 5 biggest sources of waste and, for each, one concrete change to cut it without losing quality.",
+    "connectorsAndRoutines": "Existing Grok Bot routines and usage page; run on demand in chat. Author: @CanGrowthh, https://x.com/CanGrowthh/status/2132450975931564153 (prompt in reply https://x.com/CanGrowthh/status/2132450979991679166). This review did not inspect usage or change any routine."
+  },
+  "zh": {
+    "title": "作者称用一条用量审计 Prompt 把 Grok Bot 每日额度消耗从 6.7% 降到 1.9%——此前发现一张图耗掉 2%，一个被遗忘的例行任务每天跑 48 次",
+    "category": "效率",
+    "summary": "CAN（@CanGrowthh）每天用 Grok Bot 运营账号，他写道：「11 days into the month, I was already at 74% of my credits.」检查用量后发现，「ONE image had cost me 2%」，而且「a routine I forgot about was running every 30 minutes. 48 times a day. for nothing.」改为一次给清楚的 brief、小修改只改文字不重新生成图片、并把该例行任务从每天 48 次降到 2 次之后，作者称：「daily burn dropped from 6.7% to 1.9%」，「an image now costs me about 0.4% instead of 2%」，即「same output. 3.5x less credit.」审计 Prompt 在作者的回复中。这是作者自述，不是本站实测或产品保证。百分比为作者自述；原帖附图是作者自制的示意图（「MONTHLY CREDITS / 74% used / Day 11 of 30 / 1 image = 2%」），不是用量页截图。与额度/例行任务审计类卡片（卡 3、47、74）相邻，但本帖给出了自己的每日消耗前后对比。",
+    "whyItWorks": "可复用的是作者回复中的审计 Prompt。按原文，Bot 要检查你如何使用它、例行任务及运行频率、最近哪些任务消耗最多额度，并列出 5 个最大浪费来源，每一项给出一个在不损失质量前提下的具体改法。这些是作者的设计选择，不是经过独立测量的效果。作者给出的前后数字——第 11 天已用掉 74% 额度、一张图耗掉 2%、一个被遗忘的例行任务每天跑 48 次，以及随后每日消耗从 6.7% 降到 1.9%、单张图从 2% 降到约 0.4%——只作为作者自述写在摘要里。原帖附图是作者自制示意图，不是用量页截图，因此不作为配图发布。promptTemplate 是那条 212 字符的回复原文，未改动。中文页用中文说明，不翻译英文 Prompt。本轮没有运行该审计，也没有改动任何例行任务。",
+    "workflowSteps": [
+      "把作者回复中的审计 Prompt（见下）发给你的 Grok Bot。",
+      "查看它列出的 5 个最大浪费来源，以及每一项建议的一个改法。",
+      "重点检查被遗忘、运行频率远高于需要的例行任务，以及小修改时反复重新生成的图片。",
+      "只应用你选择的改动，然后在用量页对比每日消耗。"
+    ],
+    "promptTemplate": "Audit how I use you. Check my routines, how often they run, and which tasks used the most credits recently. List the 5 biggest sources of waste and, for each, one concrete change to cut it without losing quality.",
+    "connectorsAndRoutines": "已有的 Grok Bot 例行任务和用量页；在聊天中按需触发。作者：@CanGrowthh，https://x.com/CanGrowthh/status/2132450975931564153（Prompt 见作者回复 https://x.com/CanGrowthh/status/2132450979991679166）。本轮没有检查用量，也没有改动任何例行任务。"
+  },
+  "source": {
+    "authorHandle": "@CanGrowthh",
+    "authorName": "CAN",
+    "postUrl": "https://x.com/CanGrowthh/status/2132450975931564153",
+    "postedAt": "2026-12-14T12:21:46.000Z",
+    "excerpt": "I was burning through my Grok Bot credits 3.5x faster than I needed to.\n\n📌 save this. stop wasting credits."
+  },
+  "relatedPosts": [
+    {
+      "url": "https://x.com/CanGrowthh/status/2132450979991679166",
+      "label": {
+        "en": "Author's reply with the verbatim audit prompt used in promptTemplate.",
+        "zh": "作者回复，内含 promptTemplate 所用的逐字审计提示词。"
+      }
+    }
+  ]
+}
