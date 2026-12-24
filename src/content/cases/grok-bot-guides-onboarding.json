@@ -1,0 +1,55 @@
+{
+  "slug": "grok-bot-guides-onboarding",
+  "publishedAt": "2026-12-24",
+  "order": 66,
+  "tags": [
+    "prompt",
+    "productivity",
+    "onboarding"
+  ],
+  "connectors": [],
+  "en": {
+    "title": "Point your Grok Bot at the official Grok Bot Guides library to pick and propose your top 3 time-saving workflows before turning anything on",
+    "category": "Productivity",
+    "summary": "Anatoli Kopadze (@AnatoliKopadze) points to the free official Grok Bot Guides library at https://grok.com/guides/bot (covering Grok Bot 101, Founders, Work, Team Bots, Templates, Voice, Ad Spend, Video Editing, SEO/AEO, and Sales Research) and shares a single copy-paste prompt so your own Grok Bot reads the guides, matches them to your actual work and connected apps, and proposes the 3 highest-leverage workflows—showing each one for approval before enabling it. This is the author's shared prompt and public official guide link, not a site test. The '47 official guides' count and the '37 hours a week back' mention inside the Founders guide summary are the author's description, not independently audited. The post includes a 23-second video that was not used as a verified result screenshot. The original post's t.co short link is expanded here to https://grok.com/guides/bot. This is not a product guarantee.",
+    "whyItWorks": "The reusable artifact is the author's one-line prompt. As written, the bot reads every guide at https://grok.com/guides/bot, looks at what you do and the apps you use, then sets up the 3 workflows that would save the most time, and shows each one before turning it on. Those are the author's design choices, not independently measured results. The author's '47 official guides' figure stays labeled as the author's description. The promptTemplate is the quoted prompt in the post, with the wrapping quotation marks omitted and the post's t.co / http short link shown as https://grok.com/guides/bot, matching the reviewed card. The Chinese page explains in Chinese and does not translate the English prompt. This review did not run the prompt or enable any workflow. Adjacent to PR #10's self-organizing-second-brain case by the same author, which is a different post and a different prompt.",
+    "workflowSteps": [
+      "Connect the everyday apps you already use (or tell your Grok Bot your role and core tools) so it has real context on your work.",
+      "Verify the official guides hub is accessible at https://grok.com/guides/bot.",
+      "Paste the verbatim prompt below into your main Grok Bot chat.",
+      "Review the 3 proposed workflows (connectors, triggers, and expected output) one by one, and approve only the ones you actually want turned on."
+    ],
+    "promptTemplate": "Read every guide at https://grok.com/guides/bot, look at what I do and the apps I use, then set up the 3 workflows that would save me the most time. Show me each one before you turn it on.",
+    "connectorsAndRoutines": "Web fetch / browsing to read https://grok.com/guides/bot; any apps already connected to your Grok Bot for personalized matching. Author: @AnatoliKopadze, https://x.com/AnatoliKopadze/status/2134305478171611611. This review did not run the prompt or turn on any workflow."
+  },
+  "zh": {
+    "title": "让 Grok Bot 自读官方指南库（grok.com/guides/bot），结合你的工作与已连应用先挑出 3 条最省时的工作流待批",
+    "category": "效率",
+    "summary": "作者 Anatoli Kopadze（@AnatoliKopadze）介绍了免费的官方 Grok Bot 指南库（https://grok.com/guides/bot，涵盖 101 入门、创始人、日常办公、Team Bots、模板、语音、广告预算监控、视频剪辑、SEO/AEO 与销售调研等），并给出一条可直接复制的提示词：让你的 Bot 自己读完指南、对照你的实际工作和已连接应用，挑出最省时的 3 套工作流，并在开启前逐条展示供你批准。以上为作者分享的提示词与官方公开入口，非本站实测。原帖提到的 47 篇数量与「每周省 37 小时」属作者转述。原帖附带的 23 秒视频未作为实测结果图。原帖 t.co 短链在此展开为 https://grok.com/guides/bot。这不是产品保证。",
+    "whyItWorks": "可复用的是作者的一句提示词。按原文，Bot 阅读 https://grok.com/guides/bot 上的每一篇指南，对照你的工作和所用应用，再设置最能节省时间的 3 套工作流，并在开启前逐条展示。这些是作者的设计选择，不是经过独立测量的效果。作者所说的「47 official guides」只作为作者转述保留。promptTemplate 取自帖中引号内的提示词，外层引号已去掉，原帖 t.co / http 短链显示为 https://grok.com/guides/bot，与终审卡片一致。中文页用中文说明，不翻译英文 Prompt。本轮没有运行该提示词，也没有开启任何工作流。与同一作者、另一帖的第二大脑案例（PR #10）相邻，但帖子和 Prompt 都不同。",
+    "workflowSteps": [
+      "先在 Grok Bot 中连好你常用的工具（或在对话里简述你的岗位与日常工具），让 Bot 了解你的真实工作流。",
+      "确认官方指南入口 https://grok.com/guides/bot 可正常打开。",
+      "将下方原样提示词直接发给你的主 Grok Bot。",
+      "逐条审阅它提议的 3 套工作流（所需连接器、触发频率与预期产出），只批准真正需要开启的那几条。"
+    ],
+    "promptTemplate": "Read every guide at https://grok.com/guides/bot, look at what I do and the apps I use, then set up the 3 workflows that would save me the most time. Show me each one before you turn it on.",
+    "connectorsAndRoutines": "网页读取能力（访问 https://grok.com/guides/bot）；以及你账号内已连接的日常应用上下文。作者：@AnatoliKopadze，https://x.com/AnatoliKopadze/status/2134305478171611611。本轮没有运行该提示词，也没有开启任何工作流。"
+  },
+  "source": {
+    "authorHandle": "@AnatoliKopadze",
+    "authorName": "Anatoli Kopadze",
+    "postUrl": "https://x.com/AnatoliKopadze/status/2134305478171611611",
+    "postedAt": "2026-12-19T15:10:54.000Z",
+    "excerpt": "WE'RE SO BACK, the Grok Bot team just showed exactly how they use it, 47 official guides with the prompts are live and completely free\n\npaste this into your Grok Bot and let it learn from all of them:"
+  },
+  "relatedPosts": [
+    {
+      "url": "https://grok.com/guides/bot",
+      "label": {
+        "en": "Official public Grok Bot Guides library named in the prompt.",
+        "zh": "提示词中点名的官方公开 Grok Bot 指南库。"
+      }
+    }
+  ]
+}

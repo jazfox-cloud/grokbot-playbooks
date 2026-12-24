@@ -1,0 +1,55 @@
+{
+  "slug": "introvert-guide-six-prompts",
+  "publishedAt": "2026-12-24",
+  "order": 68,
+  "tags": [
+    "prompt",
+    "personal",
+    "life-admin"
+  ],
+  "connectors": [],
+  "en": {
+    "title": "Six copy-paste \"no-phone-call\" Grok Bot prompts for everyday personal admin: cancel phone-only subscriptions, attend optional meetings, handle wrong food orders, and more",
+    "category": "Personal",
+    "summary": "Zach Smet (@TheZachSmet) opens his X Article The Introvert's Guide to Grok Bot with a common friction point: \"If you've ever kept a $19.99 subscription because canceling meant making a phone call, this one's for you.\" The guide provides 6 ready-to-paste prompts covering everyday tasks people avoid because they require awkward calls or confrontation—canceling unused subscriptions by phone with live transcript and approval before retention offers, sending Grok Bot to an optional meeting for notes and action items, turning a missed call back into a text reply from your Messages thread, drafting a polite wrong-order refund email from your receipt, comparing delivery prices on shopping cards before ordering, and booking a restaurant table with a \"not a birthday\" note. This is the author's published prompt guide, not a site test. The article is a practical prompt guide rather than a log of completed calls or bookings; no call transcripts, refund screenshots, or dollar savings are attached. Feature availability varies by platform and region. Adjacent to the published trial-subscription-guard and life-admin-manager cases, which do not include these six prompts. This is not a product guarantee.",
+    "whyItWorks": "The reusable artifact is the six numbered copy-paste prompts in the author's X Article. As written, prompt 1 hunts unused subscriptions and calls to cancel a named company, checking before any retention offer; prompt 2 joins a named meeting for notes and action items; prompt 3 drafts a missed-call text from a Messages thread; prompt 4 drafts a polite refund or replacement message from a receipt; prompt 5 compares shopping-card prices and waits for approval before ordering; prompt 6 books a restaurant table with a not-a-birthday note and drafts a group text. Most prompts include a draft-only or approval boundary; prompts 2 and 6 do not state an approval check inside the prompt text itself, though the article prose adds an approval boundary for prompt 6. Those are the author's published prompts, not independently measured results. The promptTemplate concatenates the six article prompts with the article's 1–6 numbering and blank lines between them, matching the reviewed card. The Chinese page explains in Chinese and does not translate the English prompts. This review did not run any of the six prompts, place a call, send a message, or place an order.",
+    "workflowSteps": [
+      "Complete the 3 one-time setup steps from the article's appendix as needed: link your phone/iMessage (or Mac Messages), connect your email (for receipts and subscription hunting), and connect your calendar (for meetings and availability).",
+      "Pick whichever of the 6 verbatim prompts below matches the task at hand and replace the bracketed placeholders (`[company]`, `[time]`, `[name]`, `[store or restaurant]`, etc.).",
+      "Let Grok Bot gather context (email receipts, Messages thread, calendar, or live prices) and show you its plan or draft first.",
+      "Explicitly approve before any phone call, retention-offer decision, message send, delivery order, or reservation goes through."
+    ],
+    "promptTemplate": "1. Check my email and accounts for subscriptions I’m still paying for that I barely use, show me the yearly cost, and call to cancel [company] for me. Check with me before accepting any retention offer.\n\n2. Join my [time] meeting about [topic] for me, take notes, and send me a short summary with anything that actually requires action from me.\n\n3. Read my recent Messages thread with [name]. They just tried to call me. Draft a short text answering whatever they were about to ask, starting with ‘saw I missed your call, figured I’d just text it over.’\n\n4. Find my recent order receipt from [store or restaurant] in my email. The order came wrong: [what went wrong]. Draft a polite message to support asking for a refund or replacement.\n\n5. Find [list of items] online, compare prices on shopping cards, and show me the fastest delivery option. Wait for my approval before ordering.\n\n6. Find an open table for [number] at [restaurant] on [date] around [time] and book it with a note that it is not a birthday. Then draft a short text to the group asking if we can skip the birthday song this year.",
+    "connectorsAndRoutines": "Optional depending on which prompt you run: Email (Gmail / Outlook), Calendar, Mac Messages / iMessage phone link, Voice/Calling & Meeting join, and Shopping/Reservation tools. Author: @TheZachSmet, https://x.com/TheZachSmet/status/2135545929000272114 (article https://x.com/i/article/2135542151081582593). This review did not connect those services or run any of the six prompts."
+  },
+  "zh": {
+    "title": "6 条「免打电话」个人事务原样提示词：代打退订电话、替开旁听会议、处理错单退款与订座（全流程先审后执行）",
+    "category": "个人",
+    "summary": "作者 Zach Smet（@TheZachSmet）在长文《The Introvert’s Guide to Grok Bot》开头写道：「如果你曾因为退订必须打电话而白白续费 19.99 美元，这篇就是写给你的。」文章给出 6 条可直接复制粘贴的提示词，覆盖 6 类常见但容易拖延的生活小事：查出不用订阅并代打退订电话（接受挽留优惠前先请示）、替你参加无需发言的会议并整理待办、根据 Messages 聊天记录把未接来电转回文字回复、翻出邮箱小票起草礼貌的错单退款邮件、在购物卡片比价并等待确认下单、订餐并备注「不是生日」同时起草群消息。以上为作者公开指南，非本站实测。文章是提示词指南，不是已完成通话或预订的记录；原帖无通话转写、退款截图或节省金额。代打电话、加入会议、Mac Messages 及配送下单等能力受设备与地区可用性限制。与已发布的 trial-subscription-guard 和 life-admin-manager 案例相邻，但那两条不含这 6 条提示词。这不是产品保证。",
+    "whyItWorks": "可复用的是作者 X 长文中的 6 条编号可复制提示词。按原文，第 1 条查找不用的订阅并代打退订电话，接受挽留优惠前先确认；第 2 条代为参加指定会议并整理待办；第 3 条根据 Messages 线程起草未接来电的文字回复；第 4 条根据小票起草礼貌的退款或换货消息；第 5 条在购物卡片比价，下单前等待批准；第 6 条预订餐厅并备注不是生日，同时起草群消息。多数提示词自带只起草或先批准的边界；第 2、6 条提示词正文本身没有批准语句，文章正文对第 6 条补充了批准边界。这些是作者公开发布的提示词，不是经过独立测量的效果。promptTemplate 按文章 1–6 编号拼接这 6 条提示词，中间保留空行，与终审卡片一致。中文页用中文说明，不翻译英文 Prompt。本轮没有运行这 6 条提示词，没有拨打电话、发送消息或下单。",
+    "workflowSteps": [
+      "按需完成文末 3 项一次性基础配置：关联手机/iMessage（或 Mac Messages）、连接邮箱（查小票与订阅账单）、连接日历（查空闲与参会）。",
+      "从下方 6 条原样提示词中按场景选用对应一条，替换方括号占位符（如 `[company]`、`[time]`、`[name]`、`[store or restaurant]` 等）。",
+      "让 Grok Bot 先检索邮箱小票、聊天上下文、日历或实时比价，并把方案或草稿展示给你。",
+      "人工确认无误后，再批准拨打电话、是否接受挽留折扣、发送消息、下单或预订。"
+    ],
+    "promptTemplate": "1. Check my email and accounts for subscriptions I’m still paying for that I barely use, show me the yearly cost, and call to cancel [company] for me. Check with me before accepting any retention offer.\n\n2. Join my [time] meeting about [topic] for me, take notes, and send me a short summary with anything that actually requires action from me.\n\n3. Read my recent Messages thread with [name]. They just tried to call me. Draft a short text answering whatever they were about to ask, starting with ‘saw I missed your call, figured I’d just text it over.’\n\n4. Find my recent order receipt from [store or restaurant] in my email. The order came wrong: [what went wrong]. Draft a polite message to support asking for a refund or replacement.\n\n5. Find [list of items] online, compare prices on shopping cards, and show me the fastest delivery option. Wait for my approval before ordering.\n\n6. Find an open table for [number] at [restaurant] on [date] around [time] and book it with a note that it is not a birthday. Then draft a short text to the group asking if we can skip the birthday song this year.",
+    "connectorsAndRoutines": "按所选场景按需连接：邮箱（Gmail / Outlook）、日历、Mac Messages / 手机短信联动、语音通话/会议加入及购物预订能力。作者：@TheZachSmet，https://x.com/TheZachSmet/status/2135545929000272114（长文 https://x.com/i/article/2135542151081582593）。本轮没有连接这些服务，也没有运行这 6 条提示词。"
+  },
+  "source": {
+    "authorHandle": "@TheZachSmet",
+    "authorName": "Zach Smet",
+    "postUrl": "https://x.com/TheZachSmet/status/2135545929000272114",
+    "postedAt": "2026-12-23T01:20:00.000Z",
+    "excerpt": "If you’ve ever kept a $19.99 subscription because canceling meant making a phone call, this one’s for you.\n\nSix copy-paste Grok Bot prompts inside."
+  },
+  "relatedPosts": [
+    {
+      "url": "https://x.com/i/article/2135542151081582593",
+      "label": {
+        "en": "Author's X Article, The Introvert’s Guide to Grok Bot, containing the 6 verbatim prompts.",
+        "zh": "作者的 X 长文《The Introvert’s Guide to Grok Bot》，内含 6 条逐字提示词。"
+      }
+    }
+  ]
+}

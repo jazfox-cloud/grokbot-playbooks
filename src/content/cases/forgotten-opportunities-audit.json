@@ -1,0 +1,61 @@
+{
+  "slug": "forgotten-opportunities-audit",
+  "publishedAt": "2026-12-24",
+  "order": 65,
+  "tags": [
+    "prompt",
+    "operations",
+    "email"
+  ],
+  "connectors": [
+    "Gmail",
+    "Outlook",
+    "Calendar"
+  ],
+  "en": {
+    "title": "Forgotten Opportunities Audit: scan a year of inbox, Sent emails, and calendar to surface up to 5 warm deals waiting on you — and draft 1 follow-up without sending",
+    "category": "Operations",
+    "summary": "Michael | AI + Agents (@Michael_Fenech_) asked Grok Bot how much money he had left sitting in his inbox this year: \"It uncovered 5 business opportunities worth revisiting, including a potential partnership that was waiting on ME.\" His top-ranked item was a partner's referral-program and co-hosted events proposal where he had replied on 13 November that he would sort out registration shortly, then never followed up. The 6-step prompt specifically checks the SENT folder for phrases like \"I'll get back to you\", excludes cold pitches and already-closed threads, reports exact coverage and gaps, and drafts one reply in the author's voice with \"Don't send anything.\" This is the author's account, not a site test. No inbox screenshots or full list of the 5 opportunities are attached. A follow-up quote post restates the 5 opportunities and that the first-ranked item was waiting on the author. This is not a product guarantee.",
+    "whyItWorks": "The reusable artifact is the author's 6-step Forgotten Opportunities Audit prompt. As written, the bot searches this year's inbox, SENT emails, and calendar for introductions, referrals, customer enquiries, partnership proposals, and conversations agreed to revisit later. It pays particular attention to SENT replies such as 'I'll get back to you', 'I'd love an introduction' and 'Let's pick this up after…', reads each promising conversation in full, and checks later emails and calendar entries for evidence of follow-through. It excludes anything already sorted, declined, expired or still progressing, leaves out cold pitches and people already chased several times without a reply, ranks up to 5 opportunities with a thread link, a reason to revisit, and what to check first, then drafts one follow-up in the author's voice and does not send anything. It must also report which accounts and dates were checked, what was only skimmed, and what could not be accessed. Those are the author's design choices, not independently measured results. The 5-opportunity count and the 13 November partnership story stay in the summary as the author's account. The promptTemplate is the curly-quoted prompt in the post, with the wrapping quotation marks omitted and the inner typography left unchanged. The Chinese page explains in Chinese and does not translate the English prompt. This review did not connect an inbox or calendar, run the audit, or send any email. Adjacent to other @Michael_Fenech_ cases on this site (read-only inbox review, Mac Messages follow-ups, sales quote follow-up, and life-admin), but this post is a year-end forgotten-opportunities audit with a different prompt.",
+    "workflowSteps": [
+      "Connect your email account(s) and calendar to your Grok Bot Chief of Staff (or main assistant).",
+      "Paste the complete 6-step Forgotten Opportunities Audit prompt below into chat.",
+      "Let the bot scan inbox, SENT emails (especially replies like \"I'll get back to you\", \"I'd love an introduction\", \"Let's pick this up after…\"), and calendar entries from this year, reading promising threads in full.",
+      "Review the ranked list of up to 5 opportunities (each with thread link, reason to revisit, and what to check first) plus the bot's coverage disclosure of accounts/dates checked or inaccessible.",
+      "Verify the #1 item yourself (for example, whether you already registered elsewhere), then edit and manually send the drafted follow-up email if appropriate."
+    ],
+    "promptTemplate": "Review my inbox, sent emails and calendar entries from this year to find business opportunities I may have let slip through the cracks.\n\n1 - Search for introductions, referrals, customer enquiries, partnership proposals and conversations we agreed to revisit later.\n\n2 - Pay particular attention to my SENT folder. Look for replies like ‘I’ll get back to you’, ‘I’d love an introduction’ and ‘Let’s pick this up after…’\n\n3 - Read each promising conversation in full. What was on offer? Who was supposed to make the next move? If we were waiting for something to happen, has it happened?\n\n4 - Check later emails and calendar entries for evidence we followed through. Exclude anything already sorted, declined, expired or still progressing. Leave out cold pitches I ignored and people I’ve already chased several times without a reply.\n\n5 - Rank up to 5 opportunities worth pursuing now. For each one, link to the original conversation, explain why it’s worth revisiting and tell me what to check before reaching out.\n\n6 - Pick the ONE you’d pursue first and draft a short email in my voice that picks up where we left off and suggests a clear next step.\n\nTell me which accounts and dates you checked, what you only skimmed and what you couldn’t access. Don’t send anything.",
+    "connectorsAndRoutines": "Connected Email (Gmail / Outlook, inbox + Sent) and Calendar; manual on-demand run (no routine required). Author: @Michael_Fenech_, https://x.com/Michael_Fenech_/status/2133167505812451630. This review did not connect email or calendar, run the prompt, or send any follow-up."
+  },
+  "zh": {
+    "title": "年终遗漏商机审计：扫描全年收件箱、已发送邮件与日历，挖出最多 5 条卡在你手里的温热合作并起草 1 封跟进草稿（不自动发送）",
+    "category": "运营",
+    "summary": "作者 Michael | AI + Agents（@Michael_Fenech_）让 Grok Bot 排查今年留在邮箱里的商机：「它挖出了 5 个值得重启的商业机会，排名第一的潜在合作竟然正等着我自己回复。」那条机会是合作方发来的推荐计划、注册链接与明年合办活动提议，作者在 11 月 13 日回复「很快处理注册」后便没了下文。这套 6 步提示词重点扫查「已发送」文件夹里带「I'll get back to you」等措辞的邮件，排除冷推销和已结束对话，汇报实际检查范围与盲区，并按本人语气起草 1 封跟进草稿且明确禁止发送。以上为作者自述，非本站实测。原帖无邮箱截图，也未列出全部 5 个机会。作者后续引用帖再次提到这 5 个商机，以及排名第一项正等着作者本人。这不是产品保证。",
+    "whyItWorks": "可复用的是作者的 6 步「遗漏商机审计」提示词。按原文，Bot 检索今年的收件箱、已发送邮件和日历，查找介绍、推荐、客户询问、合作提议以及约定稍后再谈的对话。它特别关注已发送里类似 ‘I’ll get back to you’、‘I’d love an introduction’ 和 ‘Let’s pick this up after…’ 的回复，完整阅读有潜力的往来，并核对后续邮件和日历是否已经跟进。它排除已处理、已拒绝、已过期或仍在推进的事项，去掉被忽略的冷推销和已多次催促仍无回复的人，排出最多 5 条商机（含原对话链接、重启理由和联系前核对项），再按作者语气起草 1 封跟进邮件且不发送。它还必须汇报查了哪些账号和日期、哪些只是略读、哪些无法访问。这些是作者的设计选择，不是经过独立测量的效果。5 个商机和 11 月 13 日合作案例只作为作者自述写在摘要里。promptTemplate 取自帖中弯引号包裹的提示词，外层引号已去掉，内部排印保持不变。中文页用中文说明，不翻译英文 Prompt。本轮没有连接邮箱或日历，没有运行该审计，也没有发送任何邮件。与本站其他 @Michael_Fenech_ 案例（只读邮箱复盘、Mac Messages 跟进、销售报价跟进、生活事务）相邻，但本帖是年终遗漏商机审计，Prompt 不同。",
+    "workflowSteps": [
+      "在 Grok Bot 中连接你的邮箱（含收件箱与已发送）和日历。",
+      "将下方完整的 6 步「遗漏商机审计」原样提示词发给你的主助手或 Chief of Staff Bot。",
+      "让 Bot 检索今年的收件箱、已发送邮件（重点关注「I'll get back to you」「I'd love an introduction」「Let's pick this up after…」等回复）及日历记录，完整阅读有潜力的往来线程并排除冷开发信与已收尾事项。",
+      "查看 Bot 输出的最多 5 条排序商机（含原邮件链接、重启理由及联系前核对项），同时核对它汇报的已查账号、时间范围和无法访问的盲区。",
+      "先自行核实排名第一的事项是否已通过其他渠道完成，再修改并手动发送它起草的跟进邮件。"
+    ],
+    "promptTemplate": "Review my inbox, sent emails and calendar entries from this year to find business opportunities I may have let slip through the cracks.\n\n1 - Search for introductions, referrals, customer enquiries, partnership proposals and conversations we agreed to revisit later.\n\n2 - Pay particular attention to my SENT folder. Look for replies like ‘I’ll get back to you’, ‘I’d love an introduction’ and ‘Let’s pick this up after…’\n\n3 - Read each promising conversation in full. What was on offer? Who was supposed to make the next move? If we were waiting for something to happen, has it happened?\n\n4 - Check later emails and calendar entries for evidence we followed through. Exclude anything already sorted, declined, expired or still progressing. Leave out cold pitches I ignored and people I’ve already chased several times without a reply.\n\n5 - Rank up to 5 opportunities worth pursuing now. For each one, link to the original conversation, explain why it’s worth revisiting and tell me what to check before reaching out.\n\n6 - Pick the ONE you’d pursue first and draft a short email in my voice that picks up where we left off and suggests a clear next step.\n\nTell me which accounts and dates you checked, what you only skimmed and what you couldn’t access. Don’t send anything.",
+    "connectorsAndRoutines": "需连接邮箱（Gmail / Outlook，含收件箱与已发送）与日历；按需手动运行即可。作者：@Michael_Fenech_，https://x.com/Michael_Fenech_/status/2133167505812451630。本轮没有连接邮箱或日历，没有运行该提示词，也没有发送任何跟进。"
+  },
+  "source": {
+    "authorHandle": "@Michael_Fenech_",
+    "authorName": "Michael | AI + Agents",
+    "postUrl": "https://x.com/Michael_Fenech_/status/2133167505812451630",
+    "postedAt": "2026-12-16T11:49:00.000Z",
+    "excerpt": "How much money have you left sitting in your inbox this year?\n\nI asked Grok Bot to investigate.\n\nIt uncovered 5 business opportunities worth revisiting, including a potential partnership that was waiting on ME."
+  },
+  "relatedPosts": [
+    {
+      "url": "https://x.com/Michael_Fenech_/status/2134526459737727191",
+      "label": {
+        "en": "Author follow-up quote post restating the 5 opportunities and that the first-ranked item was waiting on the author.",
+        "zh": "作者后续引用帖，再次提到 5 个商机，以及排名第一项正等着作者本人。"
+      }
+    }
+  ]
+}
