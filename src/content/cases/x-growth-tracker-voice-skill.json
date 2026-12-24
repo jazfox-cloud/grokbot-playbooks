@@ -1,0 +1,60 @@
+{
+  "slug": "x-growth-tracker-voice-skill",
+  "publishedAt": "2026-12-24",
+  "order": 67,
+  "tags": [
+    "prompt",
+    "productivity",
+    "x"
+  ],
+  "connectors": [
+    "X",
+    "Google Sheets"
+  ],
+  "en": {
+    "title": "One-bot X growth tracker & voice skill: build a 4-tab Google Sheet, learn your tone from real replies, and get a source-checked 21:00 daily review (zero auto-posting)",
+    "category": "Productivity",
+    "summary": "Based on Miguel Rovira's (@miguelrodrov) 3-week V2 case study (which he reports went from 67 to 3,163 followers and 500K verified impressions between 17 Nov and 8 Dec using one Grok Bot for tracking while writing every post and reply by hand), kuch. (@thekuchh) published a verbatim copy-paste setup prompt that recreates the system: a 4-tab Google Sheet (your posts & numbers, daily followers, strong-reply posts from peer-sized accounts, upcoming drafts), a voice skill trained on your real replies, a daily 21:00 review with `[number?]` placeholders for unverified metrics, and a strict no-posting / no-replying / no-following rule. This is the authors' account, not a site test. Both authors emphasize the bot did not create the growth on its own: @miguelrodrov wrote every word himself (up to 272 replies in a day), followed many accounts back, and is a Bot ambassador. Two images are attached to @thekuchh's post and are not included here as verified result screenshots. The author's attached screenshot shows their own bot named POST MORTEM running around 8:00 AM daily, differing from the 9:00 PM schedule written in the prompt. Adjacent to the published post-mortem-bot case, which is a different author and a different prompt. This is not a product guarantee.",
+    "whyItWorks": "The reusable artifact is @thekuchh's verbatim setup prompt. As written, the bot first asks who you are, what you are building, and how you talk; creates a 4-tab Google Sheet; builds a voice skill from real replies; sends a daily 21:00 review of the best post, what flopped, and angles for tomorrow; checks every number with the source and writes `[number?]` if it cannot find it; and never posts, replies, or follows. Those are the author's design choices, not independently measured results. The 500K verified impressions and 67 to 3,163 follower figures stay in the summary as @miguelrodrov's self-reported account. The promptTemplate is the quoted prompt in @thekuchh's post, wrapping quotation marks omitted, lowercase wording unchanged. The Chinese page explains in Chinese and does not translate the English prompt. This review did not create the bot, connect X or Google Sheets, or create a routine.",
+    "workflowSteps": [
+      "Create a new Grok Bot and connect it to X (read) and Google Sheets.",
+      "Paste the verbatim setup prompt below into chat and answer its opening questions about who you are, what you are building, and how you talk.",
+      "Let the bot create the 4-tab Google Sheet (posts & numbers, daily followers, peer-sized accounts' strong-reply posts, and drafts for the next days) and build a voice skill from your actual past replies.",
+      "Each night at 21:00, read its short report covering your best post, what flopped, and angles for tomorrow—checking that every metric is source-verified (missing figures appear as `[number?]`).",
+      "Write and post all replies and posts yourself; the bot stays strictly read-and-review only."
+    ],
+    "promptTemplate": "you do the routine for my x account\n\nfirst ask me who i am, what i'm building and how i talk\n\nmake a sheet with 4 tabs:\n1. my posts and their numbers\n2. my followers by day\n3. posts from accounts my size with strong replies\n4. my drafts for the next days\n\nbuild a voice skill from my real replies\n\nevery day at 21:00 send me my best post, what flopped and angles for tomorrow\n\ncheck every number with the source, can't find it = write [number?]\n\nnever post, reply or follow for me",
+    "connectorsAndRoutines": "X connector (read-only) + Google Sheets connector; daily 21:00 Routine. Author: @thekuchh, https://x.com/thekuchh/status/2135407585586979088. This review did not connect X or Google Sheets, create a routine, or post, reply, or follow."
+  },
+  "zh": {
+    "title": "单 Bot X 增长复盘与个人语气技能：自动建 4 页 Google Sheet、用真实回复训练语气，每晚 21:00 核对数据复盘（绝不代发代回）",
+    "category": "效率",
+    "summary": "围绕 Miguel Rovira（@miguelrodrov）12 月 21 日发布的 3 周 V2 复盘长文（其自述 11 月 17 日至 12 月 8 日从 67 涨到 3,163 粉并达成 50 万认证曝光，期间只用 1 个 Grok Bot 做数据与复盘、所有帖子和回复全靠手写），kuch.（@thekuchh）提炼并发布了一条可直接粘贴的完整设定提示词：建 4 个分页的 Google Sheet（本人帖文与数据、每日涨粉、同体量账号高回复帖、未来几天草稿），从真实回复里提炼个人语气 Skill，每晚 21:00 发当日最佳/遇冷帖与次日选题，所有数字必须回溯来源（查不到写 `[number?]`），且严禁代发帖、代回复或代关注。以上为作者自述，非本站实测。两位作者均明确提醒不要误以为 Bot 自动带来了增长：@miguelrodrov 全程亲手撰写每条内容与回复（单日最高 272 条回复）、有大量互关，且其本人为 Bot ambassador。@thekuchh 原帖附带的两张图未作为实测效果图引用。原帖附图显示作者自用 Bot 名称为 POST MORTEM、例行时间为每日约 8:00 AM，与 Prompt 中所写 21:00 不同。与已发布的 post-mortem-bot 案例相邻，但作者和 Prompt 都不同。这不是产品保证。",
+    "whyItWorks": "可复用的是 @thekuchh 的逐字设定提示词。按原文，Bot 先询问你是谁、在做什么、平时怎么说话；创建 4 个分页的 Google Sheet；用真实回复建立语气 Skill；每天 21:00 发送最佳帖、遇冷帖和次日角度；每个数字都要对照来源，找不到就写 `[number?]`；并且绝不代发帖、代回复或代关注。这些是作者的设计选择，不是经过独立测量的效果。50 万认证曝光以及从 67 到 3,163 粉的数字只作为 @miguelrodrov 的自述写在摘要里。promptTemplate 取自 @thekuchh 帖中引号内的提示词，外层引号已去掉，小写写法保持不变。中文页用中文说明，不翻译英文 Prompt。本轮没有创建该 Bot，没有连接 X 或 Google Sheets，也没有创建例行任务。",
+    "workflowSteps": [
+      "新建一个 Grok Bot，连接 X（只读）和 Google Sheets。",
+      "粘贴下方原样提示词，先回答 Bot 关于你是谁、在做什么以及平时怎么说话的开场问题。",
+      "让 Bot 创建包含 4 个标签页的 Google Sheet（本人帖文与数据、每日粉丝数、同体量账号高回复帖、未来几日草稿），并基于你的真实历史回复生成语气 Skill。",
+      "每晚 21:00 查收复盘：看当天表现最好的帖、遇冷原因及次日切入角度，核对每个数字是否有来源依据（缺失项会标 `[number?]`）。",
+      "所有发帖、回复与互动均由本人手动完成，Bot 仅负责记录、分析与建议。"
+    ],
+    "promptTemplate": "you do the routine for my x account\n\nfirst ask me who i am, what i'm building and how i talk\n\nmake a sheet with 4 tabs:\n1. my posts and their numbers\n2. my followers by day\n3. posts from accounts my size with strong replies\n4. my drafts for the next days\n\nbuild a voice skill from my real replies\n\nevery day at 21:00 send me my best post, what flopped and angles for tomorrow\n\ncheck every number with the source, can't find it = write [number?]\n\nnever post, reply or follow for me",
+    "connectorsAndRoutines": "需连接 X（只读）与 Google Sheets；每日 21:00 定时例行任务。作者：@thekuchh，https://x.com/thekuchh/status/2135407585586979088。本轮没有连接 X 或 Google Sheets，没有创建例行任务，也没有发帖、回复或关注。"
+  },
+  "source": {
+    "authorHandle": "@thekuchh",
+    "authorName": "kuch.",
+    "postUrl": "https://x.com/thekuchh/status/2135407585586979088",
+    "postedAt": "2026-12-22T16:10:17.000Z",
+    "excerpt": "this guy got 500K verified impressions in 3 weeks with one f**king grok bot\n\n99% will save this prompt and never paste it\n\nit builds you the same setup:"
+  },
+  "relatedPosts": [
+    {
+      "url": "https://x.com/miguelrodrov/status/2135082583671329260",
+      "label": {
+        "en": "Quoted X Article post by @miguelrodrov documenting the underlying 1-bot workflow. Author-reported figures, not a site test.",
+        "zh": "@miguelrodrov 被引用的 X 长文帖，记录底层的单 Bot 工作流。数字为作者自述，不是本站实测。"
+      }
+    }
+  ]
+}
