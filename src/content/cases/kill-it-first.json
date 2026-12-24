@@ -1,0 +1,46 @@
+{
+  "slug": "kill-it-first",
+  "publishedAt": "2026-12-24",
+  "order": 56,
+  "tags": [
+    "prompt",
+    "productivity",
+    "pre-mortem"
+  ],
+  "connectors": [],
+  "en": {
+    "title": "A \"Kill It First\" pre-mortem skill — in the author's test on 3 ideas, it talked him out of one, changed the plan on another, and flagged an ignored risk on the third",
+    "category": "Productivity",
+    "summary": "Michael | AI + Agents (@Michael_Fenech_) created a Grok Bot pre-mortem skill called kill-it-first that forces the bot to list the 3 most plausible reasons an idea could fail, the cheapest fix, and one of 4 verdicts (PROCEED, MODIFY, TEST FIRST, ABANDON). He says he tested it on 3 ideas he was considering pursuing: \"It talked me out of one of them,\" \"completely changed the plan it originally recommended\" on a second, and \"flagged a risk I’d been ignoring\" on the third. This is the author's account, not a site test. The post does not name the 3 ideas tested or show raw bot output screenshots. The author notes he added the 4 verdicts to the shared version of the prompt. No image is attached. This is not a product guarantee.",
+    "whyItWorks": "The reusable artifact is a saved skill the Chief of Staff is told to run before recommending a plan that could cost significant time or money. As written, the bot must state the objective, imagine the idea failed and name the 3 most plausible reasons, separate evidence from assumptions, name the earliest warning sign, propose the cheapest prevention or test, and only then recommend. It must choose one verdict — PROCEED, MODIFY, TEST FIRST, or ABANDON — and say what evidence would change that verdict. The prompt also says not to invent probabilities and not to manufacture objections just to fill the list. Those are the author's design choices, not independently measured results. The promptTemplate is the curly-quoted skill prompt in the post, with the wrapping quotation marks omitted and the inner typography left unchanged. After the skill is saved, the author says to return to an idea Grok Bot has already recommended and say “Use Kill It First on this idea.” The Chinese page explains in Chinese and does not translate the English prompt. This review did not create the skill or run it on any idea.",
+    "workflowSteps": [
+      "Send the verbatim prompt below to your Grok Bot Chief of Staff to create and save the kill-it-first skill.",
+      "Return to an idea or plan Grok Bot has already recommended and say: \"Use Kill It First on this idea.\"",
+      "Review the 3 failure modes, supporting evidence, earliest warning signs, and lowest-cost prevention or test.",
+      "Check the single verdict (PROCEED, MODIFY, TEST FIRST, or ABANDON) and what evidence would change it before committing time or money."
+    ],
+    "promptTemplate": "Create and save a skill called kill-it-first.\n\nUse it before recommending a plan or course of action where getting it wrong could cost me significant time or money.\n\n1 - THE OBJECTIVE\n\nState what I’m trying to achieve, how we’ll measure success and the constraints we need to work within. Ask me if anything essential is missing.\n\n2 - THE PRE-MORTEM\n\nImagine we went ahead and the idea failed. Work backwards and identify the 3 most plausible reasons why. Be specific about what went wrong and how it led to failure.\n\n3 - THE WARNING SIGNS\n\nFor each reason, explain what evidence supports the concern, what you’re assuming and the earliest warning sign I should look for. Don’t invent probabilities.\n\n4 - THE CHEAPEST FIX\n\nIdentify the simplest, lowest-cost way to prevent each problem or test the assumption behind it before I commit.\n\n5 - THE RECOMMENDATION\n\nOnly now, tell me what you recommend. Explain what you’d change and the biggest risk I’d still be taking.\n\n6 - THE VERDICT\n\nChoose ONE and explain why.\n\n🟢 PROCEED - The remaining risks are manageable.\n\n🟡 MODIFY - Make these specific changes before going ahead.\n\n🟠 TEST FIRST - Resolve the biggest unknown with a small test. Tell me what result would justify proceeding.\n\n🔴 ABANDON - The likely return doesn’t justify the time, money or risk involved.\n\nTell me what evidence would change your verdict. Don’t manufacture objections just to fill the list.",
+    "connectorsAndRoutines": "No external connectors required; saves as a reusable Grok Bot skill triggered on demand in chat. Author: @Michael_Fenech_, https://x.com/Michael_Fenech_/status/2133226897123557846. This review did not create the skill or run the prompt."
+  },
+  "zh": {
+    "title": "「先毙掉它（Kill It First）」事前验尸技能——作者称在 3 个想法上实测，劝退了 1 个、改写了 1 个方案、标出了第 3 个被忽视的风险",
+    "category": "效率",
+    "summary": "Michael | AI + Agents（@Michael_Fenech_）给 Grok Bot 写了一个名为 kill-it-first 的事前验尸技能，要求 Bot 在给出高成本计划前先找出 3 个最可能的失败原因、最低成本的预防/验证办法，并在 PROCEED、MODIFY、TEST FIRST、ABANDON 中给出唯一结论。作者称在自己正考虑推进的 3 个想法上实测：「劝退了其中一个」，「彻底改写了原本推荐的方案」，第三个虽仍建议推进但「标出了我一直忽视的风险」。这是作者自述，不是本站实测。原帖未公开被测试的 3 个具体想法，也未展示原始输出截图。作者说明公开版 Prompt 新加了 4 档结论。未附图片。这不是产品保证。",
+    "whyItWorks": "可复用的是一段保存下来的技能：Chief of Staff 在推荐可能耗费大量时间或金钱的计划之前，应先运行它。按原文，Bot 必须先写清目标，再假设想法已经失败并列出 3 个最可能的原因，区分证据与假设，指出最早的预警信号，给出成本最低的预防或验证办法，然后才给出建议。它必须在 PROCEED、MODIFY、TEST FIRST、ABANDON 中只选一个结论，并说明什么证据会改变该结论。提示词还要求不要编造概率，也不要为了凑数而制造反对理由。这些是作者的设计选择，不是经过独立测量的效果。promptTemplate 取自帖中弯引号包裹的技能提示词，外层引号已去掉，内部排印保持不变。作者说，技能保存后，回到 Grok Bot 已经推荐过的想法，再说 “Use Kill It First on this idea.” 中文页用中文说明，不翻译英文 Prompt。本轮没有创建该技能，也没有在任何想法上运行它。",
+    "workflowSteps": [
+      "把下方逐字 Prompt 发给你的 Grok Bot Chief of Staff，创建并保存 kill-it-first 技能。",
+      "回到 Grok Bot 之前推荐过的某个想法或计划，发一句：「Use Kill It First on this idea.」。",
+      "逐项查看 3 个最可能的失败原因、证据与假设、最早预警信号以及最低成本的预防或小测试。",
+      "对照唯一结论（PROCEED / MODIFY / TEST FIRST / ABANDON）及改变结论所需的证据，再决定是否投入时间或资金。"
+    ],
+    "promptTemplate": "Create and save a skill called kill-it-first.\n\nUse it before recommending a plan or course of action where getting it wrong could cost me significant time or money.\n\n1 - THE OBJECTIVE\n\nState what I’m trying to achieve, how we’ll measure success and the constraints we need to work within. Ask me if anything essential is missing.\n\n2 - THE PRE-MORTEM\n\nImagine we went ahead and the idea failed. Work backwards and identify the 3 most plausible reasons why. Be specific about what went wrong and how it led to failure.\n\n3 - THE WARNING SIGNS\n\nFor each reason, explain what evidence supports the concern, what you’re assuming and the earliest warning sign I should look for. Don’t invent probabilities.\n\n4 - THE CHEAPEST FIX\n\nIdentify the simplest, lowest-cost way to prevent each problem or test the assumption behind it before I commit.\n\n5 - THE RECOMMENDATION\n\nOnly now, tell me what you recommend. Explain what you’d change and the biggest risk I’d still be taking.\n\n6 - THE VERDICT\n\nChoose ONE and explain why.\n\n🟢 PROCEED - The remaining risks are manageable.\n\n🟡 MODIFY - Make these specific changes before going ahead.\n\n🟠 TEST FIRST - Resolve the biggest unknown with a small test. Tell me what result would justify proceeding.\n\n🔴 ABANDON - The likely return doesn’t justify the time, money or risk involved.\n\nTell me what evidence would change your verdict. Don’t manufacture objections just to fill the list.",
+    "connectorsAndRoutines": "无需外部连接器；保存为 Grok Bot 可复用技能，在聊天中按需调用。作者：@Michael_Fenech_，https://x.com/Michael_Fenech_/status/2133226897123557846。本轮没有创建该技能，也没有运行该提示词。"
+  },
+  "source": {
+    "authorHandle": "@Michael_Fenech_",
+    "authorName": "Michael | AI + Agents",
+    "postUrl": "https://x.com/Michael_Fenech_/status/2133226897123557846",
+    "postedAt": "2026-12-16T15:45:00.000Z",
+    "excerpt": "Before you spend 6 months finding out why your idea failed, give Grok Bot this skill.\n\nIt's called Kill It First.\n\nI tested it on 3 ideas I was considering pursuing.\n\nIt talked me out of one of them."
+  }
+}

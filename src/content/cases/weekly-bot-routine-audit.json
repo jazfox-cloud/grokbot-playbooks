@@ -1,0 +1,48 @@
+{
+  "slug": "weekly-bot-routine-audit",
+  "publishedAt": "2026-12-24",
+  "order": 58,
+  "tags": [
+    "prompt",
+    "productivity",
+    "audit"
+  ],
+  "connectors": [],
+  "en": {
+    "title": "A read-only weekly Bot & routine audit prompt — inspired after the author found forgotten routines still running, including one checker firing 48 times a day",
+    "category": "Productivity",
+    "summary": "Michael | AI + Agents (@Michael_Fenech_) expanded recommendation #20 from Grok University's Best Practices guide into a copy-paste weekly audit prompt for a Chief of Staff Bot. He notes he had \"previously discovered routines I thought I'd switched off were still running\" and \"even found one checker running 48 times a day.\" The prompt checks 7 waste areas, labels each bot or routine KEEP, TIGHTEN, MERGE, PAUSE, or DELETE with evidence, ranks the top 3 improvements, and changes nothing until you approve. This is the author's account, not a site test. The post does not show raw audit output or exact quota savings after cleanup. The prompt relies on what bots and routines your Chief of Staff can access, and asks you for the Usage & Billing breakdown if it cannot view Settings directly. No image is attached. This is not a product guarantee.",
+    "whyItWorks": "The reusable artifact is a read-only weekly audit prompt for a Chief of Staff Bot. As written, it inspects accessible bots and routines for seven waste or failure patterns, asks whether each item would be created again from scratch, and assigns one of five verdicts: KEEP, TIGHTEN, MERGE, PAUSE, or DELETE. It asks the bot to check Settings > Usage & Billing (By Bot) if accessible, otherwise to request the usage breakdown; to support each recommendation with evidence; to name anything it could not verify; and to finish with the top 3 improvements ranked by impact. The closing lines say not to change, pause, or delete anything yet, and to work through recommendations one at a time. Those are the author's design choices, not independently measured results. The promptTemplate is the curly-quoted WEEKLY BOT & ROUTINE AUDIT block in the post, with the wrapping quotation marks omitted and the inner typography left unchanged, including the trailing space after “if accessible. ”. The Chinese page explains in Chinese and does not translate the English prompt. This review did not run the audit.",
+    "workflowSteps": [
+      "Send the verbatim WEEKLY BOT & ROUTINE AUDIT prompt below to your Chief of Staff Bot.",
+      "Let it inspect every accessible bot and routine for failures, duplicates, high usage, stale projects, unnecessary bot-to-bot handoffs, and forgotten background jobs.",
+      "If it cannot read Settings > Usage & Billing (By Bot), provide your usage breakdown when it asks.",
+      "Review the evidence-backed verdicts (KEEP / TIGHTEN / MERGE / PAUSE / DELETE) and the top 3 impact-ranked fixes.",
+      "Work through approved changes one at a time; the prompt forbids pausing or deleting anything on its own."
+    ],
+    "promptTemplate": "WEEKLY BOT & ROUTINE AUDIT\n\nReview every Bot and routine you can access in my current setup.\n\nFind anything that is broken, duplicated, outdated or no longer earning its keep.\n\nLook specifically for:\n\n1 - Routines that have failed or repeatedly produced no useful results.\n\n2 - Routines that duplicate work another Bot or routine already performs.\n\n3 - Bots whose usage is disproportionately high relative to the value they deliver.\n\n4 - Bots or routines created for projects, priorities or responsibilities that are no longer relevant.\n\n5 - Unnecessary Bot-to-Bot conversations and handoffs that add steps without improving the outcome.\n\n6 - Instructions that have become unnecessarily complicated, outdated or contradictory.\n\n7 - Anything still running in the background that I may have forgotten about.\n\nFor every Bot and routine, answer one important question:\n\nIf I were building my entire setup from scratch today, would you recommend creating this again? Why?\n\nThen recommend one of these actions:\n\n🟢 KEEP - Still delivering meaningful value.\n\n🟡 TIGHTEN - Reduce unnecessary steps, usage or handoffs.\n\n🔵 MERGE - Combine overlapping responsibilities.\n\n🟠 PAUSE - Temporarily suspend the routine for reassessment.\n\n🔴 DELETE - No longer required and safe to remove after checking dependencies.\n\nCheck Settings > Usage & Billing (By Bot) if accessible. \n\nOtherwise, ask me for the usage breakdown.\n\nDon't mistake a monitoring routine that correctly found nothing for a useless routine.\n\nSupport each recommendation with evidence. Clearly identify anything you couldn't verify.\n\nFinish with your top 3 recommended improvements, ranked by potential impact.\n\nDon't change, pause or delete anything yet.\n\nWe'll work through your recommendations one at a time.",
+    "connectorsAndRoutines": "No external connectors required; run manually or weekly in chat with your Chief of Staff Bot (read-only audit). Author: @Michael_Fenech_, https://x.com/Michael_Fenech_/status/2132196860127277517. This review did not run the audit or change any bot or routine."
+  },
+  "zh": {
+    "title": "每周只读巡检 Bot 与例行任务的 Prompt——作者称此前曾查出以为关掉却仍在跑的任务，其中一个检查器每天跑 48 次",
+    "category": "效率",
+    "summary": "Michael | AI + Agents（@Michael_Fenech_）将 Grok University 最佳实践指南第 20 条建议扩写成一段可直接复制的每周巡检 Prompt。作者称自己此前「发现以为关掉的例行任务其实还在跑」，「甚至查出一个每天运行 48 次的检查器」。该 Prompt 从 7 个维度排查失效、重复、高耗额与遗忘任务，逐项给出 KEEP / TIGHTEN / MERGE / PAUSE / DELETE 五档建议及前 3 项高影响改进，且在用户确认前不改不删。这是作者自述，不是本站实测。原帖未展示巡检输出截图或清理后的具体额度节省数字；排查范围取决于主 Bot 实际可见的 Bot 与任务，若无法直接读取用量页需人工提供。未附图片。这不是产品保证。",
+    "whyItWorks": "可复用的是发给 Chief of Staff Bot 的一段只读每周巡检提示词。按原文，它检查可访问的 Bot 与例行任务中的 7 类浪费或失效情况，询问如果今天从零搭建是否还会再创建该项，并给出 KEEP、TIGHTEN、MERGE、PAUSE、DELETE 五档之一。它要求在能访问时查看 Settings > Usage & Billing (By Bot)，否则向你索取用量明细；每条建议都要有证据；无法核实的部分要明确标出；最后给出按影响排序的前 3 项改进。收束句写明先不要修改、暂停或删除任何项，再逐项处理建议。这些是作者的设计选择，不是经过独立测量的效果。promptTemplate 取自帖中弯引号包裹的 WEEKLY BOT & ROUTINE AUDIT 正文，外层引号已去掉，内部排印保持不变，包括 “if accessible. ” 后的行末空格。中文页用中文说明，不翻译英文 Prompt。本轮没有运行该巡检。",
+    "workflowSteps": [
+      "把下方逐字 WEEKLY BOT & ROUTINE AUDIT Prompt 发给你的 Chief of Staff Bot。",
+      "由它盘点所有可访问的 Bot 与例行任务，排查失败、重复、高耗额、过时项目、多余的 Bot 间转交和被遗忘的后台任务。",
+      "如果它看不到 Settings > Usage & Billing (By Bot)，按提示把用量明细发给它。",
+      "查看带证据的五档处置建议（KEEP / TIGHTEN / MERGE / PAUSE / DELETE）及按影响排序的前 3 项改进。",
+      "逐项确认后再执行修改；Prompt 明确要求在批准前不得修改、暂停或删除任何项。"
+    ],
+    "promptTemplate": "WEEKLY BOT & ROUTINE AUDIT\n\nReview every Bot and routine you can access in my current setup.\n\nFind anything that is broken, duplicated, outdated or no longer earning its keep.\n\nLook specifically for:\n\n1 - Routines that have failed or repeatedly produced no useful results.\n\n2 - Routines that duplicate work another Bot or routine already performs.\n\n3 - Bots whose usage is disproportionately high relative to the value they deliver.\n\n4 - Bots or routines created for projects, priorities or responsibilities that are no longer relevant.\n\n5 - Unnecessary Bot-to-Bot conversations and handoffs that add steps without improving the outcome.\n\n6 - Instructions that have become unnecessarily complicated, outdated or contradictory.\n\n7 - Anything still running in the background that I may have forgotten about.\n\nFor every Bot and routine, answer one important question:\n\nIf I were building my entire setup from scratch today, would you recommend creating this again? Why?\n\nThen recommend one of these actions:\n\n🟢 KEEP - Still delivering meaningful value.\n\n🟡 TIGHTEN - Reduce unnecessary steps, usage or handoffs.\n\n🔵 MERGE - Combine overlapping responsibilities.\n\n🟠 PAUSE - Temporarily suspend the routine for reassessment.\n\n🔴 DELETE - No longer required and safe to remove after checking dependencies.\n\nCheck Settings > Usage & Billing (By Bot) if accessible. \n\nOtherwise, ask me for the usage breakdown.\n\nDon't mistake a monitoring routine that correctly found nothing for a useless routine.\n\nSupport each recommendation with evidence. Clearly identify anything you couldn't verify.\n\nFinish with your top 3 recommended improvements, ranked by potential impact.\n\nDon't change, pause or delete anything yet.\n\nWe'll work through your recommendations one at a time.",
+    "connectorsAndRoutines": "无需外部连接器；在 Chief of Staff Bot 聊天中手动或每周运行（只读巡检）。作者：@Michael_Fenech_，https://x.com/Michael_Fenech_/status/2132196860127277517。本轮没有运行该巡检，也没有改动任何 Bot 或例行任务。"
+  },
+  "source": {
+    "authorHandle": "@Michael_Fenech_",
+    "authorName": "Michael | AI + Agents",
+    "postUrl": "https://x.com/Michael_Fenech_/status/2132196860127277517",
+    "postedAt": "2026-12-13T19:32:00.000Z",
+    "excerpt": "Grok Bot's own team recommends running this audit on your setup once a week.\n\nHaving previously discovered routines I thought I'd switched off were still running, I can understand why.\n\nI even found one checker running 48 times a day."
+  }
+}
