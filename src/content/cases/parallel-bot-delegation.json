@@ -1,0 +1,48 @@
+{
+  "slug": "parallel-bot-delegation",
+  "publishedAt": "2026-12-24",
+  "order": 57,
+  "tags": [
+    "prompt",
+    "productivity",
+    "delegation"
+  ],
+  "connectors": [],
+  "en": {
+    "title": "Parallel vs. sequential Bot delegation — in the author's 6-company research test, 3 Bots cut wait time ~27% (2m41s vs 3m40s) with 42% more combined bot work time",
+    "category": "Productivity",
+    "summary": "Michael | AI + Agents (@Michael_Fenech_) tested whether giving 1 Grok Bot 3 research jobs or 3 Grok Bots 1 job each works better, using 6 international shipping companies (6 facts each, 36 answers checked). He reports 3 Bots finished in 2m41s vs 3m40s for 1 Bot (~27% less wait time) with zero wrong facts (each had 1 unverifiable answer; 3 Bots cited the wrong source page twice), while spending 42% more combined bot work time. He then shares a standing delegation instruction so a Chief of Staff Bot decides when to parallelize vs stay sequential. This is the author's account, not a site test. Results vary by task and website; the author explicitly notes he could not accurately measure which approach used more weekly quota, and the 3-Bot team cited the wrong source page twice. No image is attached. This is not a product guarantee.",
+    "whyItWorks": "The reusable artifact is a standing delegation instruction for a Chief of Staff Bot. As written, it first separates independent tasks from steps that depend on earlier results, then asks whether running work at the same time would still save meaningful time after delegation, coordination, and consolidation. It also asks the bot to weigh usage, accuracy, and quality; to give each bot a clear responsibility and quality standard; to keep dependent work sequential with one bot consolidating and verifying; and to do simple work itself when delegation would add overhead. The instruction says to stay within existing permissions and to ask first if the assignment is likely to consume substantial additional usage. Those are the author's design choices, not independently measured results. The author's 6-company timings, the 36 checked answers, and the 42% combined bot work-time figure stay in the summary as the author's account of one experiment. The promptTemplate is the curly-quoted standing instruction in the post, with the wrapping quotation marks omitted. The Chinese page explains in Chinese and does not translate the English prompt. This review did not save the instruction or rerun the experiment.",
+    "workflowSteps": [
+      "Send the verbatim standing delegation instruction below to your Chief of Staff Bot.",
+      "Before any multi-task assignment, the bot separates independent tasks from dependent sequential steps.",
+      "It weighs whether parallel delegation saves meaningful time after coordination overhead, and checks usage and accuracy impact.",
+      "Independent tasks go to available bots with clear outcomes; dependent steps stay sequential with one bot consolidating and verifying.",
+      "If substantial extra usage is likely, the bot asks you before proceeding."
+    ],
+    "promptTemplate": "Before starting any substantial assignment involving multiple tasks, assess whether it would benefit from distributing the work across multiple Bots.\n\n1 - Identify which tasks can be completed independently and which depend on earlier results.\n\n2 - Assess whether completing tasks simultaneously is likely to save meaningful time after accounting for delegation, coordination and consolidation.\n\n3 - Consider the potential impact on usage, accuracy and quality.\n\n4 - Where simultaneous work makes sense, assign independent tasks to appropriate available Bots, including yourself.\n\n5 - Give each Bot a clearly defined responsibility, expected outcome and consistent quality standard. Avoid duplicated work.\n\n6 - Keep dependent tasks sequential and give one Bot responsibility for consolidating and verifying the final result.\n\n7 - For simple tasks where delegation would introduce unnecessary overhead, complete the work yourself.\n\nStay within existing permissions and approval requirements. Ask me first if the assignment is likely to consume substantial additional usage.\n\nSave this as a standing delegation instruction.",
+    "connectorsAndRoutines": "Multiple personal Grok Bots (e.g., a Chief of Staff plus worker bots) on the shared computer; saved as a standing delegation instruction. Author: @Michael_Fenech_, https://x.com/Michael_Fenech_/status/2132864509505126838. This review did not create extra bots or save the standing instruction."
+  },
+  "zh": {
+    "title": "并行还是串行派活？作者实测调研 6 家航运公司：3 个 Bot 等待时间少约 27%（2 分 41 秒 vs 3 分 40 秒），但 3 个 Bot 累计工作时长多 42%",
+    "category": "效率",
+    "summary": "Michael | AI + Agents（@Michael_Fenech_）对比了 1 个 Grok Bot 串行做 3 项调研与 3 个 Bot 并行各做 1 项的效果（共调研 6 家国际航运公司、每家核实 6 项信息，36 条答案逐一复核）。作者称 3 Bot 用时 2 分 41 秒，比 1 Bot 的 3 分 40 秒少等约 27%，两边均无事实错误（各有 1 条无法核实，3 Bot 组有 2 次引用错来源页），但 3 Bot 累计工作时长多出 42%。基于此他给出一条常驻派活指令，让主 Bot 按任务独立性决定并行或串行。这是作者自述，不是本站实测。不同任务与网站结果会不同；作者明确表示无法准确判断哪种方案更省每周额度，且 3 Bot 组有 2 次引用错来源页。未附图片。这不是产品保证。",
+    "whyItWorks": "可复用的是发给 Chief of Staff Bot 的一条常驻派活指令。按原文，它先区分可独立完成的任务和依赖前序结果的步骤，再判断扣除派活、协调与汇总成本后，同时开工是否仍能明显省时。它还要求权衡额度、准确度和质量；给每个 Bot 明确职责与质量标准；有依赖的工作保持串行，并由一个 Bot 汇总核验；若派活只会增加不必要的开销，就自己完成简单任务。指令要求遵守现有权限和批准要求，若预计会消耗较多额外额度，先征求同意。这些是作者的设计选择，不是经过独立测量的效果。作者关于 6 家公司的用时、36 条复核答案，以及 3 个 Bot 累计工作时长多 42% 的数字，只作为作者对单次实验的自述写在摘要里。promptTemplate 取自帖中弯引号包裹的常驻指令，外层引号已去掉。中文页用中文说明，不翻译英文 Prompt。本轮没有保存该指令，也没有重做这次实验。",
+    "workflowSteps": [
+      "把下方逐字指令发给你的 Chief of Staff Bot，保存为常驻派活规则。",
+      "每次开始包含多项子任务的较大工作前，由它先区分哪些可独立并行、哪些依赖前序结果。",
+      "评估扣除派活、协调与汇总成本后是否真能省时，并权衡额度消耗与准确度。",
+      "独立子任务分配给合适的可用 Bot 并明确标准；有依赖的步骤保持串行，由 1 个 Bot 统一汇总核验。",
+      "若预计会消耗较多额外额度，先征求你的同意再执行。"
+    ],
+    "promptTemplate": "Before starting any substantial assignment involving multiple tasks, assess whether it would benefit from distributing the work across multiple Bots.\n\n1 - Identify which tasks can be completed independently and which depend on earlier results.\n\n2 - Assess whether completing tasks simultaneously is likely to save meaningful time after accounting for delegation, coordination and consolidation.\n\n3 - Consider the potential impact on usage, accuracy and quality.\n\n4 - Where simultaneous work makes sense, assign independent tasks to appropriate available Bots, including yourself.\n\n5 - Give each Bot a clearly defined responsibility, expected outcome and consistent quality standard. Avoid duplicated work.\n\n6 - Keep dependent tasks sequential and give one Bot responsibility for consolidating and verifying the final result.\n\n7 - For simple tasks where delegation would introduce unnecessary overhead, complete the work yourself.\n\nStay within existing permissions and approval requirements. Ask me first if the assignment is likely to consume substantial additional usage.\n\nSave this as a standing delegation instruction.",
+    "connectorsAndRoutines": "多个个人 Grok Bot（主 Bot 与执行 Bot）协作；保存为常驻派活指令。作者：@Michael_Fenech_，https://x.com/Michael_Fenech_/status/2132864509505126838。本轮没有新建 Bot，也没有保存该常驻指令。"
+  },
+  "source": {
+    "authorHandle": "@Michael_Fenech_",
+    "authorName": "Michael | AI + Agents",
+    "postUrl": "https://x.com/Michael_Fenech_/status/2132864509505126838",
+    "postedAt": "2026-12-15T15:45:00.000Z",
+    "excerpt": "Is it better to give 1 Grok Bot 3 jobs or give 3 Grok Bots 1 job each?\n\nI ran an experiment to find out, and it's changed how I'll delegate work to my Bot team moving forward."
+  }
+}

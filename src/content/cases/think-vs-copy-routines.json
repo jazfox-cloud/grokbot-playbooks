@@ -1,0 +1,57 @@
+{
+  "slug": "think-vs-copy-routines",
+  "publishedAt": "2026-12-24",
+  "order": 59,
+  "tags": [
+    "prompt",
+    "productivity",
+    "usage"
+  ],
+  "connectors": [],
+  "en": {
+    "title": "Split daily routines into THINK vs. COPY steps — the author says a script now moves his 8am sales sheet numbers while Grok Bot only writes the one anomaly line",
+    "category": "Productivity",
+    "summary": "Fox (@0xMfox) says his Grok Bot had been re-figuring out how to copy the same 8am sales spreadsheet every morning since October, burning weekly quota on mechanical steps. After asking which part actually required thinking, \"it picked one line, the one where it tells me if something looks off,\" and wrote a script for the rest: \"Now a script moves the numbers and the bot only writes me that line. Same report every morning.\" His reply includes a verbatim prompt that audits routines, tags steps THINK or COPY, scripts the COPY steps only after approval, and diffs the first run against the old output. This is the author's account, not a site test. The post does not share exact before/after usage figures or the generated script. The attached ~15-second video is a side-by-side animated demo rather than a raw screen recording, and no image is attached. This is not a product guarantee.",
+    "whyItWorks": "The reusable artifact is the author's reply prompt. As written, the bot lists each routine's run frequency and usage, and must say so rather than guess if usage is unavailable. It then splits every routine into THINK steps that need judgment and COPY steps that stay the same every time, starts with the routine that spends the most, and shows which COPY steps could become one script. It must not change anything until you say yes, then run the new version once and compare it with the last old result. If the script ever fails, the bot is told to report the failure and not fill in the numbers itself. Those are the author's design choices, not independently measured results. The author's sales-sheet story — a script now moves the numbers and the bot only writes the anomaly line — stays in the summary as the author's account. The promptTemplate is the reply text after “Send this to your Grok Bot”, with the inner typography left unchanged. The Chinese page explains in Chinese and does not translate the English prompt. This review did not run the prompt or create a script.",
+    "workflowSteps": [
+      "Send the verbatim prompt from the author's reply (below) to your Grok Bot.",
+      "Let it list your routines with run frequency and usage (reporting honestly if usage is unavailable) and tag every step THINK or COPY.",
+      "Starting with the highest-usage routine, review which COPY steps can move into one script and which THINK steps stay with the bot.",
+      "Approve the proposal before any changes are made, then review the single comparison run against the last old result.",
+      "Keep the failure guard: if the script ever fails, the bot alerts you instead of filling in numbers itself."
+    ],
+    "promptTemplate": "Go through all my routines. For each one, show me how often it runs and how much usage it spends. If you can't see the usage, say so, don't guess.\n\nThen split every routine into steps and mark each step THINK or COPY. THINK means it needs judgment, like spotting what looks wrong or writing to a person. COPY means it's the same every time, like opening a file, moving numbers or filling a template.\n\nStart with the routine that spends the most. Show me which COPY steps you can turn into one script and which THINK steps stay with you.\n\nDon't change anything until I say yes. After that, run the new version once, compare it with the last old result and show me any difference. If the script ever fails, tell me. Don't fill in the numbers yourself.",
+    "connectorsAndRoutines": "Existing Grok Bot routines (and whatever spreadsheet or file sources those routines already use); run on demand in chat. Author: @0xMfox, https://x.com/0xMfox/status/2133291085388808552 (prompt in reply https://x.com/0xMfox/status/2133291088907808780). This review did not inspect routines or create a script."
+  },
+  "zh": {
+    "title": "把每日例行任务拆成 THINK 与 COPY 两类步骤——作者称现在脚本搬运早 8 点销售表数据，Grok Bot 只写 1 行异常判断",
+    "category": "效率",
+    "summary": "Fox（@0xMfox）称，自 10 月起他的 Grok Bot 每天早上 8 点都在重新摸索如何复制同一份销售表格，把每周额度花在机械搬运上。当他让 Bot 诚实区分真正需要思考的部分时，「它只挑出了一行——告诉我哪里看起来不对劲的那一行」，其余改由脚本完成：「现在脚本搬运数字，Bot 只写那一行，每天早上还是同一份报告。」他在首条回复中附上了完整逐字 Prompt，按 THINK / COPY 拆解步骤，经确认后再把 COPY 写成脚本并与旧结果比对。这是作者自述，不是本站实测。原帖未给出改造前后的具体额度数字或脚本代码；原帖附带约 15 秒左右对比演示动画（非原始运行录屏），未附图片。这不是产品保证。",
+    "whyItWorks": "可复用的是作者回复中的那段提示词。按原文，Bot 要列出每条例行任务的运行频率和用量；看不到用量时必须说明，不能猜。然后把每一步标成需要判断的 THINK，或每次都一样的 COPY，从最耗额度的任务开始，并说明哪些 COPY 步骤可以收成一个脚本。未经你说可以，不得改任何东西；改完后只试跑一次，并与上一次旧结果比对。脚本一旦失败，必须告知，不得由 Bot 自己补填数字。这些是作者的设计选择，不是经过独立测量的效果。作者关于销售表的经过——现在由脚本搬运数字，Bot 只写那一行异常判断——只作为作者自述写在摘要里。promptTemplate 取自回复中 “Send this to your Grok Bot” 之后的正文，内部排印保持不变。中文页用中文说明，不翻译英文 Prompt。本轮没有运行该提示词，也没有创建脚本。",
+    "workflowSteps": [
+      "把作者回复中的下方逐字 Prompt 发给你的 Grok Bot。",
+      "让它列出所有例行任务的运行频率与用量（看不到用量就直接说明、不猜），并把每一步标为 THINK 或 COPY。",
+      "从最耗额度的任务入手，查看哪些 COPY 步骤可合并为一个脚本、哪些 THINK 步骤留给 Bot。",
+      "确认方案后再允许改动，并核对新版本试跑一次与上一次旧结果的差异。",
+      "保留失败兜底规则：脚本一旦报错必须直接告知，禁止 Bot 自己补填数字。"
+    ],
+    "promptTemplate": "Go through all my routines. For each one, show me how often it runs and how much usage it spends. If you can't see the usage, say so, don't guess.\n\nThen split every routine into steps and mark each step THINK or COPY. THINK means it needs judgment, like spotting what looks wrong or writing to a person. COPY means it's the same every time, like opening a file, moving numbers or filling a template.\n\nStart with the routine that spends the most. Show me which COPY steps you can turn into one script and which THINK steps stay with you.\n\nDon't change anything until I say yes. After that, run the new version once, compare it with the last old result and show me any difference. If the script ever fails, tell me. Don't fill in the numbers yourself.",
+    "connectorsAndRoutines": "已有的 Grok Bot 例行任务及其所用的表格/数据源；在聊天中按需触发。作者：@0xMfox，https://x.com/0xMfox/status/2133291085388808552（Prompt 见作者回复 https://x.com/0xMfox/status/2133291088907808780）。本轮没有检查例行任务，也没有创建脚本。"
+  },
+  "source": {
+    "authorHandle": "@0xMfox",
+    "authorName": "Fox",
+    "postUrl": "https://x.com/0xMfox/status/2133291085388808552",
+    "postedAt": "2026-12-16T20:00:04.000Z",
+    "excerpt": "Since October my Grok Bot has been figuring out how to copy the same spreadsheet every single morning. I asked why, and it wrote a script to replace itself.\n\nIt's just my sales sheet. Every day at 8 the bot opened it like it had never seen it before, found the right columns and moved the numbers into my report."
+  },
+  "relatedPosts": [
+    {
+      "url": "https://x.com/0xMfox/status/2133291088907808780",
+      "label": {
+        "en": "Author's reply with the verbatim THINK vs COPY prompt used in promptTemplate.",
+        "zh": "作者回复，内含 promptTemplate 所用的 THINK / COPY 逐字提示词。"
+      }
+    }
+  ]
+}
