@@ -1,6 +1,5 @@
 ---
 import { siteConfig, type Locale, localePath } from '../config/site';
-import BrandMark from './BrandMark.astro';
 
 interface Props {
   locale: Locale;
@@ -9,21 +8,35 @@ interface Props {
 }
 
 const { locale, enPath, zhPath } = Astro.props;
-const tagline = siteConfig.tagline[locale];
+const playbooksHref = localePath(locale);
+const dictionaryLabel = locale === 'zh' ? '词典' : 'Dictionary';
+const playbooksLabel = 'Playbooks';
+const humanizerLabel = locale === 'zh' ? '改写' : 'Humanizer';
+const themeLabel = locale === 'zh' ? '切换颜色主题' : 'Switch color theme';
 ---
 
 <header class="site-header">
-  <div class="wrap site-header__inner">
-    <a class="brand" href={localePath(locale)}>
-      <BrandMark />
-      <span class="brand__copy">
-        <span class="brand__name">{siteConfig.name}</span>
-        <span class="brand__tag">{tagline}</span>
-      </span>
-    </a>
-    <nav class="lang-switch" aria-label={locale === 'zh' ? '语言' : 'Language'}>
-      <a href={enPath} aria-current={locale === 'en' ? 'page' : undefined} hreflang="en">EN</a>
-      <a href={zhPath} aria-current={locale === 'zh' ? 'page' : undefined} hreflang="zh-Hans">中文</a>
+  <a class="logo" href={siteConfig.parentUrl} aria-label={locale === 'zh' ? 'AI Slang 首页' : 'AI Slang home'}>
+    <span>AI</span> Slang
+  </a>
+  <div class="header-actions">
+    <nav class="tabs" aria-label={locale === 'zh' ? '主导航' : 'Primary'}>
+      <a class="tab" href={siteConfig.parentUrl}><span aria-hidden="true">⌂</span> {dictionaryLabel}</a>
+      <a class="tab is-active" href={playbooksHref} aria-current="page"
+        ><span aria-hidden="true">☰</span> {playbooksLabel}</a
+      >
+      <a class="tab" href={`${siteConfig.parentUrl}#humanizer`}
+        ><span aria-hidden="true">✎</span> {humanizerLabel}</a
+      >
     </nav>
+    <div class="header-tools">
+      <nav class="lang-switch" aria-label={locale === 'zh' ? '语言' : 'Language'}>
+        <a href={enPath} aria-current={locale === 'en' ? 'page' : undefined} hreflang="en">EN</a>
+        <a href={zhPath} aria-current={locale === 'zh' ? 'page' : undefined} hreflang="zh">中文</a>
+      </nav>
+      <button id="theme-toggle" class="theme-toggle" type="button" aria-label={themeLabel} aria-pressed="false">
+        <span class="theme-swatch" aria-hidden="true"></span>
+      </button>
+    </div>
   </div>
 </header>

@@ -67,7 +67,7 @@ test('built robots.txt includes the Sitemap line for the configured site', async
   const site =
     process.env.SITE_URL ||
     process.env.PUBLIC_SITE_URL ||
-    'https://grokbot-playbooks.pages.dev';
+    'https://playbooks.ai-slang.com';
   const { robotsTxt } = await import(
     pathToFileURL(path.join(root, 'src/pages/robots.txt.ts')).href
   );

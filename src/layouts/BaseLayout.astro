@@ -3,7 +3,15 @@ import '../styles/global.css';
 import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
 import { siteConfig, type Locale } from '../config/site';
-import { absoluteUrl, htmlLang, hreflangLinks, ogImageAlt, ogImagePath, pageTitle } from '../lib/seo';
+import {
+  absoluteUrl,
+  conciseDescription,
+  htmlLang,
+  hreflangLinks,
+  ogImageAlt,
+  ogImagePath,
+  pageTitle,
+} from '../lib/seo';
 
 interface Props {
   locale: Locale;
@@ -12,6 +20,8 @@ interface Props {
   enPath: string;
   zhPath: string;
   ogType?: string;
+  jsonLd?: unknown;
+  robots?: string;
 }
 
 const {
@@ -21,16 +31,35 @@ const {
   enPath,
   zhPath,
   ogType = 'website',
+  jsonLd,
+  robots,
 } = Astro.props;
 
-const site = Astro.site?.toString() ?? 'https://grokbot-playbooks.pages.dev';
+const site = Astro.site?.toString() ?? 'https://playbooks.ai-slang.com';
 const canonicalPath = locale === 'zh' ? zhPath : enPath;
 const canonical = absoluteUrl(canonicalPath, site);
 const fullTitle = pageTitle(title, locale);
+const metaDescription = conciseDescription(description);
 const alternates = hreflangLinks(site, enPath, zhPath);
 const lang = htmlLang(locale);
 const image = absoluteUrl(ogImagePath(locale), site);
 const imageAlt = ogImageAlt(locale);
+const consent =
+  locale === 'zh'
+    ? {
+        title: '分析选项',
+        body: 'GA4 用于统计汇总访问。只有在你接受分析后才会加载。',
+        reject: '拒绝',
+        accept: '接受分析',
+        label: '分析隐私选择',
+      }
+    : {
+        title: 'Analytics choices',
+        body: 'GA4 helps measure aggregate page visits. It loads only after you accept analytics.',
+        reject: 'Reject',
+        accept: 'Accept analytics',
+        label: 'Analytics privacy choices',
+      };
 ---
 
 <!doctype html>
@@ -38,16 +67,31 @@ const imageAlt = ogImageAlt(locale);
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <script is:inline>
+      (function () {
+        try {
+          var theme = localStorage.getItem('theme') || 'light';
+          document.documentElement.dataset.theme = theme;
+        } catch (err) {
+          document.documentElement.dataset.theme = 'light';
+        }
+      })();
+    </script>
+    <link rel="shortcut icon" href="/favicon.ico" type="image/x-icon" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/assets/brand/favicon-32.png" />
+    <link rel="icon" type="image/png" sizes="16x16" href="/assets/brand/favicon-16.png" />
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" sizes="32x32" href="/assets/brand/favicon-32.png" />
     <meta name="generator" content={Astro.generator} />
     <title>{fullTitle}</title>
-    <meta name="description" content={description} />
+    <meta name="description" content={metaDescription} />
+    {robots && <meta name="robots" content={robots} />}
     <link rel="canonical" href={canonical} />
     {alternates.map((a) => <link rel="alternate" hreflang={a.hreflang} href={a.href} />)}
     <meta property="og:type" content={ogType} />
     <meta property="og:site_name" content={siteConfig.name} />
     <meta property="og:title" content={fullTitle} />
-    <meta property="og:description" content={description} />
+    <meta property="og:description" content={metaDescription} />
     <meta property="og:url" content={canonical} />
     <meta property="og:image" content={image} />
     <meta property="og:image:alt" content={imageAlt} />
@@ -57,15 +101,11 @@ const imageAlt = ogImageAlt(locale);
     <meta property="og:locale:alternate" content={locale === 'zh' ? 'en_US' : 'zh_CN'} />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content={fullTitle} />
-    <meta name="twitter:description" content={description} />
+    <meta name="twitter:description" content={metaDescription} />
     <meta name="twitter:image" content={image} />
     <meta name="twitter:image:alt" content={imageAlt} />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;700&family=Fraunces:opsz,wght@9..144,550;9..144,700&display=swap"
-      rel="stylesheet"
-    />
+    {jsonLd && <script type="application/ld+json" set:html={JSON.stringify(jsonLd)} />}
+    <script type="module" src="/analytics.js"></script>
   </head>
   <body>
     <Header locale={locale} enPath={enPath} zhPath={zhPath} />
@@ -73,5 +113,35 @@ const imageAlt = ogImageAlt(locale);
       <slot />
     </main>
     <Footer locale={locale} />
+    <section class="consent-banner" data-consent-banner hidden aria-label={consent.label}>
+      <div>
+        <strong>{consent.title}</strong>
+        <p>{consent.body}</p>
+      </div>
+      <div class="consent-actions">
+        <button type="button" class="plain-button" data-consent-reject>{consent.reject}</button>
+        <button type="button" class="plain-button consent-primary" data-consent-accept>
+          {consent.accept}
+        </button>
+      </div>
+    </section>
+    <script is:inline>
+      (function () {
+        var themeToggle = document.querySelector('#theme-toggle');
+        var theme = document.documentElement.dataset.theme || 'light';
+        document.body.dataset.theme = theme;
+        if (!themeToggle) return;
+        themeToggle.setAttribute('aria-pressed', String(theme === 'dark'));
+        themeToggle.addEventListener('click', function () {
+          var nextTheme = document.documentElement.dataset.theme === 'light' ? 'dark' : 'light';
+          document.documentElement.dataset.theme = nextTheme;
+          document.body.dataset.theme = nextTheme;
+          themeToggle.setAttribute('aria-pressed', String(nextTheme === 'dark'));
+          try {
+            localStorage.setItem('theme', nextTheme);
+          } catch (err) {}
+        });
+      })();
+    </script>
   </body>
 </html>

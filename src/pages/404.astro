@@ -5,14 +5,23 @@ import { siteConfig } from '../config/site';
 const locale = 'en';
 ---
 
-<BaseLayout locale={locale} title="Not found" description="Page not found" enPath="/404/" zhPath="/zh/">
+<BaseLayout
+  locale={locale}
+  title="Page not found"
+  description="This playbook route does not exist. Return to the AI Slang Playbooks library or the AI Slang dictionary homepage."
+  enPath="/404/"
+  zhPath="/zh/"
+  robots="noindex, follow"
+>
   <div class="wrap not-found">
+    <p class="eyebrow">AI_SLANG_PLAYBOOKS</p>
     <h1>404</h1>
     <p>This playbook route does not exist.</p>
-    <p>
-      <a href="/">{siteConfig.name}</a>
-      {' · '}
-      <a href="/zh/">中文首页</a>
-    </p>
+    <p>这个 Playbook 页面不存在。</p>
+    <div class="not-found__links">
+      <a class="tab is-active" href="/">{siteConfig.name}</a>
+      <a class="tab" href="/zh/">中文首页</a>
+      <a class="tab" href={siteConfig.parentUrl}>AI Slang dictionary</a>
+    </div>
   </div>
 </BaseLayout>
