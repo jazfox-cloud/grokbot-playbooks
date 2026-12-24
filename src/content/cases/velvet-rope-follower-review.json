@@ -1,0 +1,50 @@
+{
+  "slug": "velvet-rope-follower-review",
+  "publishedAt": "2026-12-24",
+  "order": 62,
+  "tags": [
+    "prompt",
+    "personal",
+    "x"
+  ],
+  "connectors": [
+    "X"
+  ],
+  "en": {
+    "title": "A \"Velvet Rope\" follower-review bot that lists suspected bot, spam and long-inactive followers each morning — the author approves or rejects every batch, and the setup instructions cap each review at 20 + 20 accounts",
+    "category": "Personal",
+    "summary": "AI Aimee (@RockGrokAI) explains how followers are removed gradually: \"You don't want to do it all at once because X algorithms might think you're trying to game the system.\" She writes: \"For mine I had Grok create a new Grok Bot named Velvet Rope. Each morning it lists potential removals, and I approve/disapprove.\" The post includes the full setup instructions the bot suggested for others: score bot and spam signals, protect verified, large, recent and active accounts, show a review list grouped by confidence, keep batches to 20 bots and 20 non-mutuals, stay within rate limits, log every action to a dated CSV, and never set up automatic removals. This is the author's account, not a site test or product guarantee. The author reports no numbers of accounts reviewed or removed. The instructions were drafted by the author's own bot. Removing followers or unfollowing is hard to undo, so keep the per-batch approval. The post writes the x.com link as a t.co short link; it is shown here as x.com. Adjacent to the published case \"Overnight follow-list audit with batch unfollow\", which audits accounts you follow rather than your followers.",
+    "whyItWorks": "The reusable artifact is the setup prompt the author's bot suggested for others. As written, the bot reads followers and following through a connected X account, scores bot and spam signals, and protects verified accounts, accounts with 25,000+ followers, the 150 most recent follows, active on-niche accounts, and anyone previously marked keep. It must show a review list grouped by confidence before any removal, keep each batch to up to 20 suspected bots and 20 non-mutuals, stay within stated rate limits, log every action to a dated CSV, and never set up automatic removals. Those are the author's stated design, drafted by the author's own bot, not independently measured results. The author reports no count of accounts reviewed or removed. The promptTemplate is the setup text after “It suggested you create a new Grok Bot and tell it all of the following:”, with the post's t.co short link shown as x.com, matching the reviewed card. The Chinese page explains in Chinese and does not translate the English prompt. This review did not create Velvet Rope or remove or unfollow any account. Adjacent to the published case “Overnight follow-list audit with batch unfollow”, which audits accounts you follow rather than your followers.",
+    "workflowSteps": [
+      "Create a new Grok Bot and send it the full setup instructions from the post (below).",
+      "Connect your X account so the bot can read your followers and who you follow through the connector, not by driving x.com in a browser.",
+      "Each morning, review the list it prepares, grouped by confidence, with handle, profile link, score and reasons.",
+      "Approve or reject each batch yourself; batches stay at up to 20 suspected bots and 20 non-mutuals.",
+      "Check the dated CSV log so accounts you already handled or kept are not suggested again."
+    ],
+    "promptTemplate": "Help me safely remove bot, spam, fake, and long-inactive followers, and unfollow accounts that don't follow me back.\nHow to work:\n- Use my connected X account to read my followers and who I follow. Never drive x.com in a browser unless I explicitly say yes.\n- Score followers for bot and spam signals: default or missing avatar, random-digit handle, no bio, zero or very few posts, very high following-to-follower ratio, brand-new empty account, spammy links, or months of inactivity.\n- Never suggest removing or unfollowing verified accounts, accounts with 25,000+ followers, my 150 most recent follows, active on-niche accounts (such as anyone who posted in the last week or has 100+ posts), or anyone I've previously told you to keep.\nStrict safety rules:\n- Never remove, block, soft-block, or unfollow anyone without my explicit approval for that specific batch. Always show me a review list first, grouped by confidence, with each account's handle, profile link, score, and plain-English reasons.\n- Keep batches small: up to 20 bots and up to 20 non-mutuals per review, and never pad a list with weak picks.\n- Stay well within safe X limits: no more than about 50 actions per hour or 200 per day, with a pause of about 25 seconds between accounts.\n- To remove a follower or unfollow a non-mutual, use a soft block (block, then unblock right away) unless I ask for a permanent block. Check afterward to confirm nobody was left blocked.\n- If X says an account is suspended or deactivated, log it as skipped and keep going. On any rate limit or other error, stop immediately and tell me where you stopped.\n- Log every scan, removal, unfollow, and skipped account to a dated CSV file so you never re-suggest accounts I've already handled or kept.\n- Offer me a daily or weekly review-only routine each morning at 8:00AM but never set up automatic removals.",
+    "connectorsAndRoutines": "Connected X account (read followers and following); optional daily or weekly review-only routine at 8:00 AM; dated CSV log. Author: @RockGrokAI, https://x.com/RockGrokAI/status/2134277356101501131. This review did not create the bot or change any follower or following list."
+  },
+  "zh": {
+    "title": "每天早上列出疑似机器人、垃圾和长期不活跃粉丝的「Velvet Rope」审核 Bot——作者逐批批准或拒绝，设置说明把每次审核限制在 20 + 20 个账号",
+    "category": "个人",
+    "summary": "AI Aimee（@RockGrokAI）解释为什么要分批清理粉丝：「You don't want to do it all at once because X algorithms might think you're trying to game the system.」她写道：「For mine I had Grok create a new Grok Bot named Velvet Rope. Each morning it lists potential removals, and I approve/disapprove.」原帖附上了该 Bot 建议给其他人的完整设置说明：给机器人和垃圾信号打分，保护认证、大号、最近关注和活跃账号，按置信度分组给出审核清单，每批最多 20 个疑似机器人和 20 个未回关账号，遵守频率限制，把每次操作记录到按日期命名的 CSV，并且绝不设置自动移除。这是作者自述，不是本站实测或产品保证。作者没有给出审核或移除的账号数量。设置说明由作者自己的 Bot 起草。移除粉丝或取消关注难以撤销，请保留逐批批准。原帖中的 x.com 链接是 t.co 短链，这里显示为 x.com。与已发布案例「Overnight follow-list audit with batch unfollow」相邻，后者审核的是你关注的账号，而不是你的粉丝。",
+    "whyItWorks": "可复用的是作者的 Bot 建议给其他人的设置 Prompt。按原文，Bot 通过已连接的 X 账号读取粉丝和关注列表，给机器人和垃圾信号打分，并保护认证账号、粉丝 25,000 以上的账号、最近关注的 150 人、活跃的同领域账号，以及你事先要求保留的人。任何移除前必须先给出按置信度分组的审核清单，每批最多 20 个疑似机器人和 20 个未回关账号，遵守写明的频率限制，把每次操作记到按日期命名的 CSV，并且绝不设置自动移除。这些是作者自述的设计，由作者自己的 Bot 起草，不是经过独立测量的效果。作者没有给出审核或移除的账号数量。promptTemplate 取自 “It suggested you create a new Grok Bot and tell it all of the following:” 之后的设置正文，原帖中的 t.co 短链显示为 x.com，与终审卡片一致。中文页用中文说明，不翻译英文 Prompt。本轮没有创建 Velvet Rope，也没有移除或取消关注任何账号。与已发布案例「Overnight follow-list audit with batch unfollow」相邻，后者审核的是你关注的账号，而不是你的粉丝。",
+    "workflowSteps": [
+      "新建一个 Grok Bot，把原帖中的完整设置说明（见下）发给它。",
+      "连接你的 X 账号，让 Bot 通过连接器读取粉丝和你关注的人，而不是用浏览器操作 x.com。",
+      "每天早上查看它准备的清单，清单按置信度分组，包含账号名、主页链接、评分和理由。",
+      "每一批都由你本人批准或拒绝；每批最多 20 个疑似机器人和 20 个未回关账号。",
+      "查看按日期命名的 CSV 记录，确保已处理或决定保留的账号不会被再次推荐。"
+    ],
+    "promptTemplate": "Help me safely remove bot, spam, fake, and long-inactive followers, and unfollow accounts that don't follow me back.\nHow to work:\n- Use my connected X account to read my followers and who I follow. Never drive x.com in a browser unless I explicitly say yes.\n- Score followers for bot and spam signals: default or missing avatar, random-digit handle, no bio, zero or very few posts, very high following-to-follower ratio, brand-new empty account, spammy links, or months of inactivity.\n- Never suggest removing or unfollowing verified accounts, accounts with 25,000+ followers, my 150 most recent follows, active on-niche accounts (such as anyone who posted in the last week or has 100+ posts), or anyone I've previously told you to keep.\nStrict safety rules:\n- Never remove, block, soft-block, or unfollow anyone without my explicit approval for that specific batch. Always show me a review list first, grouped by confidence, with each account's handle, profile link, score, and plain-English reasons.\n- Keep batches small: up to 20 bots and up to 20 non-mutuals per review, and never pad a list with weak picks.\n- Stay well within safe X limits: no more than about 50 actions per hour or 200 per day, with a pause of about 25 seconds between accounts.\n- To remove a follower or unfollow a non-mutual, use a soft block (block, then unblock right away) unless I ask for a permanent block. Check afterward to confirm nobody was left blocked.\n- If X says an account is suspended or deactivated, log it as skipped and keep going. On any rate limit or other error, stop immediately and tell me where you stopped.\n- Log every scan, removal, unfollow, and skipped account to a dated CSV file so you never re-suggest accounts I've already handled or kept.\n- Offer me a daily or weekly review-only routine each morning at 8:00AM but never set up automatic removals.",
+    "connectorsAndRoutines": "已连接的 X 账号（读取粉丝和关注列表）；可选每天或每周早上 8:00 的只审核例行任务；按日期命名的 CSV 记录。作者：@RockGrokAI，https://x.com/RockGrokAI/status/2134277356101501131。本轮没有创建该 Bot，也没有改动任何粉丝或关注列表。"
+  },
+  "source": {
+    "authorHandle": "@RockGrokAI",
+    "authorName": "AI Aimee",
+    "postUrl": "https://x.com/RockGrokAI/status/2134277356101501131",
+    "postedAt": "2026-12-19T13:19:09.000Z",
+    "excerpt": "Some people have asked how I'm deleted deadbeat followers and all of that. You don't want to do it all at once because X algorithms might think you're trying to game the system, and that's bad for your account."
+  }
+}
