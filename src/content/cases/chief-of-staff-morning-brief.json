@@ -1,0 +1,46 @@
+{
+  "slug": "chief-of-staff-morning-brief",
+  "publishedAt": "2026-12-24",
+  "order": 72,
+  "tags": [
+    "prompt",
+    "personal",
+    "brief"
+  ],
+  "connectors": [],
+  "en": {
+    "title": "Turn Grok Bot into a Personal Chief of Staff with a verbatim 7:30 AM morning-brief prompt covering decisions, meeting prep, drafted email replies, overdue follow-ups, and one task to drop",
+    "category": "Personal",
+    "summary": "Mr. Bot (@botskills101) shares a structured Personal Chief of Staff setup (27 likes, 49 bookmarks) built around one operating manual, an open-loops board, four approval guardrails, and a daily 7:30 AM briefing: \"Most people use Grok Bot for random tasks instead of giving it a permanent role.\" Instead of an unfiltered inbox summary, the verbatim morning-brief prompt forces five concrete outputs—decisions with recommendations, today's meeting prep, important emails with ready-to-review reply drafts, overdue follow-ups, and one item to drop or delegate—while linking every source and forbidding any unapproved send or calendar accept. Why it's useful: gives a tight, scannable daily brief format that connects email, calendar, and an open-loops tracker under a strict no-auto-send rule. Author's shared setup, not a site test. Author's published setup and prompt, not a site test. The original X post includes 5 conceptual setup diagrams rather than live morning-brief output screenshots, so treat them as architecture references, not verified runtime output. Review the board-update step on your first few runs to ensure it matches your task tracker format. The post text calls it \"A daily 7:30 AM briefing\"; the fifth diagram places the 07:30 \"Daily brief\" on Monday through Friday and says \"Keep it daily and weekly.\" This is not a product guarantee.",
+    "whyItWorks": "The reusable artifact is the author's quoted morning-brief prompt. As written, the bot reads the operating manual, open-loops board, today's calendar and unread emails, then prepares a morning brief with five parts: decisions to make with recommendations, today's meetings and what to prepare, important emails with drafted replies, pending tasks and overdue follow-ups, and one thing to drop or delegate. It links every source, updates the board, and never sends or accepts anything without approval. Those are the author's design choices, not independently measured results. The 5 attached images are setup diagrams, not live brief output. The promptTemplate is the quoted prompt in the post, with the wrapping quotation marks omitted. The Chinese page explains in Chinese and does not translate the English prompt. This review did not run the prompt, connect email or calendar, or create a routine.",
+    "workflowSteps": [
+      "Create two lightweight workspace files (or Notion/Drive docs) for your bot: a short Operating Manual (your priorities, tone, and four approval guardrails) and an Open-Loops Board tracking unfinished tasks.",
+      "Connect your Email and Calendar connectors to Grok Bot.",
+      "Paste the verbatim morning-brief prompt below to run a manual dry run first and verify that every bullet cites a real source link and drafts replies without sending anything.",
+      "Once the format fits your mornings, schedule it as a daily 7:30 AM Routine."
+    ],
+    "promptTemplate": "Read my operating manual, open-loops board, today's calendar and unread emails.\n\nPrepare my morning brief:\n\n1. Decisions I need to make, with recommendations.\n\n2. Today's meetings and what I need to prepare.\n\n3. Important emails with drafted replies.\n\n4. Pending tasks and overdue follow-ups.\n\n5. One thing I should drop or delegate.\n\nLink every source and update my board. Never send or accept anything without my approval.",
+    "connectorsAndRoutines": "Email (Gmail / Outlook), Calendar, and a workspace document/board (e.g., Notion, Google Docs, or local workspace file); designed for a daily 7:30 AM scheduled Routine. Author: @botskills101, https://x.com/botskills101/status/2136145182446039296. This review did not connect email or calendar, create a routine, or run the prompt."
+  },
+  "zh": {
+    "title": "用一条逐字晨报 Prompt 把 Grok Bot 变成个人 Chief of Staff：每天 7:30 输出待决策项、会议准备、邮件草稿、逾期跟进与一项可放弃任务",
+    "category": "个人",
+    "summary": "Mr. Bot（@botskills101）分享了一套个人首席助理（Chief of Staff）配置（采集时 27 赞、49 收藏），用 1 份操作手册、1 张未闭环任务看板、4 道审批护栏和每日 7:30 晨报把零散对话变成固定岗位。作者原话：\"Most people use Grok Bot for random tasks instead of giving it a permanent role.\" 这条逐字晨报 Prompt 明确要求 5 项结构化产出——带建议的待决策事项、当日会议与会前准备、重要邮件与待审草稿、待办与逾期跟进、以及 1 件建议放弃或委派的事，并强制每条附来源链接、未经批准严禁发送邮件或接受日程。为什么有用：把「刷邮箱+看日历+翻待办」压缩成一份可追来源的行动清单。本文为作者公开配置，非本站实测。 本文为作者公开分享的配置与 Prompt，非本站实测。原帖附带 5 张架构示意图而非真实运行晨报截图，因此不作为实测效果图展示；前几次试跑时请先核对「update my board」对你的看板格式是否友好。 帖子正文写的是「A daily 7:30 AM briefing」（每天 7:30 晨报）；第 5 张示意图把 07:30 的「Daily brief」排在周一至周五，并写着「Keep it daily and weekly.」。这不是产品保证。",
+    "whyItWorks": "可复用的是作者引号内的晨报提示词。按原文，Bot 读取操作手册、未闭环任务看板、当天日历和未读邮件，然后准备一份包含五部分的晨报：带建议的待决策事项、当天会议及需要准备的内容、重要邮件及回复草稿、待办与逾期跟进，以及一件应放弃或委派的事。它为每条附上来源链接、更新看板，并且未经批准绝不发送或接受任何内容。这些是作者的设计选择，不是经过独立测量的效果。原帖附带的 5 张图是配置示意图，不是真实晨报输出。promptTemplate 为原帖引号内的提示词，去掉了外层引号。中文页用中文说明，不翻译英文 Prompt。本轮没有运行该提示词，没有连接邮箱或日历，也没有创建例行任务。",
+    "workflowSteps": [
+      "先在工作区（或 Notion / Google Docs）建两份轻文档：一份简短的 Operating Manual（优先级、语气与审批护栏）和一份记录未完成事项的 Open-Loops Board。",
+      "为 Grok Bot 连接邮箱与日历。",
+      "先手动粘贴下方逐字 Prompt 试跑一次，核对每条是否附真实来源链接、邮件只拟草稿未发送、日历未自动接受。",
+      "确认输出节奏合适后，再保存为每天早上 7:30 的定时 Routine。"
+    ],
+    "promptTemplate": "Read my operating manual, open-loops board, today's calendar and unread emails.\n\nPrepare my morning brief:\n\n1. Decisions I need to make, with recommendations.\n\n2. Today's meetings and what I need to prepare.\n\n3. Important emails with drafted replies.\n\n4. Pending tasks and overdue follow-ups.\n\n5. One thing I should drop or delegate.\n\nLink every source and update my board. Never send or accept anything without my approval.",
+    "connectorsAndRoutines": "需连接邮箱（Gmail / Outlook）、日历及一份工作区文档/看板（Notion、Google Docs 或本地文件）；建议配置为每日 7:30 定时 Routine。 作者：@botskills101，https://x.com/botskills101/status/2136145182446039296。本轮没有连接邮箱或日历，没有创建例行任务，也没有运行该提示词。"
+  },
+  "source": {
+    "authorHandle": "@botskills101",
+    "authorName": "Mr. Bot",
+    "postUrl": "https://x.com/botskills101/status/2136145182446039296",
+    "postedAt": "2026-12-24T17:01:13.000Z",
+    "excerpt": "STEAL this F*CKING Grok Bot setup if you're tired of managing emails, meetings and endless follow-ups.\n\nMost people use Grok Bot for random tasks instead of giving it a permanent role."
+  }
+}

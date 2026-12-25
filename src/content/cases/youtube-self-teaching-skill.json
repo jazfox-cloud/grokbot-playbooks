@@ -1,0 +1,46 @@
+{
+  "slug": "youtube-self-teaching-skill",
+  "publishedAt": "2026-12-24",
+  "order": 69,
+  "tags": [
+    "prompt",
+    "productivity",
+    "skills"
+  ],
+  "connectors": [],
+  "en": {
+    "title": "Send Grok Bot to YouTube to teach itself any skill: study 3 tutorial transcripts, redo a recent task before-and-after, and save what worked as a reusable skill",
+    "category": "Productivity",
+    "summary": "Michael (@Michael_Fenech_) shares a widely bookmarked workflow (360 likes, 811 bookmarks) for upgrading a Grok Bot without hand-picking tutorials yourself: \"I tell my Bot what I want it to get better at and it goes looking for the best people to learn from.\" Instead of just summarizing videos, the prompt forces the bot to link the 3 tutorials it studied, flag anything it could not verify from transcripts, redo a real piece of its recent work showing before-and-after changes, and only save a reusable skill after you approve the result. Why it's useful: it turns passive video research into an audited, before-and-after skill upgrade you can verify before locking in. Author's shared prompt, not a site test. Author's published prompt, not a site test; no before-and-after output screenshots are attached in the original post. Transcript access can vary by video (some YouTube videos disable or auto-generate noisy captions), which is why step 2 explicitly asks the bot to link sources and flag unverified details. The attached image is a decorative cover (a graduation-cap character with the YouTube logo), not a before-and-after result. This is not a product guarantee.",
+    "whyItWorks": "The reusable artifact is the author's quoted 5-step prompt. As written, the bot searches YouTube for people who are particularly good at the named skill and finds 3 tutorials where they demonstrate how they do it, studies the transcripts it can access, links the videos it used and flags anything it couldn't verify from the transcript, picks the techniques that would make the biggest difference to the work it does for you, redoes a recent example of its own work (asking you for one if needed), then shows the before and after, explains what it changed and why, and waits for your feedback. Only once you are happy with the result does it turn what worked into a reusable skill. Those are the author's design choices, not independently measured results. The promptTemplate is the quoted prompt in the post, with the wrapping quotation marks omitted. The Chinese page explains in Chinese and does not translate the English prompt. This review did not run the prompt, watch any tutorial, or create a skill.",
+    "workflowSteps": [
+      "Pick one concrete skill where you want your Grok Bot's output to improve (e.g., landing-page copy, SQL debugging, or slide structure) and paste the verbatim prompt below with `[skill]` replaced.",
+      "Let Grok Bot find 3 YouTube tutorials from strong practitioners, study accessible transcripts, link every video used, and explicitly flag any claims it could not verify from the transcript.",
+      "Provide a recent example of the bot's own work if it asks, then review the side-by-side before-and-after redo and its explanation of what changed and why.",
+      "Give feedback; only once you are satisfied, let the bot package the proven techniques into a reusable skill."
+    ],
+    "promptTemplate": "I want you to teach yourself how to [skill].\n\n1 - Search YouTube for people who are particularly good at this. Find 3 tutorials where they demonstrate how they do it.\n\n2 - Study the transcripts you can access. Link to the videos you used and flag anything you couldn’t verify from the transcript.\n\n3 - Pick the techniques that would make the biggest difference to the work you do for me.\n\n4 - Take a recent example of your work and redo it using what you’ve learnt. If you need an example, ask me for one.\n\n5 - Show me the before and after, explain what you changed and why, then wait for my feedback.\n\nOnce I’m happy with the result, turn what worked into a reusable skill.",
+    "connectorsAndRoutines": "Web search / YouTube transcript access and Grok Bot Skills (manual on-demand prompt, no scheduled routine required). Author: @Michael_Fenech_, https://x.com/Michael_Fenech_/status/2135338058241180006. This review did not run the prompt or create a skill."
+  },
+  "zh": {
+    "title": "让 Grok Bot 自己去 YouTube 学新技能：研读 3 个教程字幕、拿近期作业做前后对比重做，验收后再存成可复用 Skill",
+    "category": "效率",
+    "summary": "Michael（@Michael_Fenech_）分享了一条高收藏实战 Prompt（采集时 360 赞、811 收藏），解决「想提升 Bot 某项能力却没时间自己挑教程、写规范」的痛点。作者原话：\"I tell my Bot what I want it to get better at and it goes looking for the best people to learn from.\" 这套 Prompt 不止让 Bot 总结视频，而是要求它附视频原链、标出字幕里无法核实的细节、拿自己最近做过的一份任务做 Before/After 重做并解释改动原因，等你满意后再固化成可复用 Skill。为什么有用：把「看教程」变成「可验收的真实作品前后对比」，避免空泛总结直接污染指令。本文为作者公开分享的 Prompt，非本站实测。 原帖为作者公开 Prompt 分享，未附实际 Before/After 运行截图，也非本站实测。不同 YouTube 视频的字幕开放情况与自动字幕准确度不一，因此第 2 步要求标出无法核实项很关键。 原帖配图是装饰封面（戴学士帽的角色与 YouTube 标志），不是前后对比结果图。这不是产品保证。",
+    "whyItWorks": "可复用的是作者引号内的 5 步提示词。按原文，Bot 会在 YouTube 上寻找特别擅长该技能的人，找出 3 个演示做法的教程；研读能获取的字幕，附上所用视频链接，并标出无法从字幕核实的内容；挑出对它为你所做工作影响最大的技巧；拿自己最近的一份工作用所学重做（需要样本时会向你要）；然后展示前后对比、解释改了什么以及原因，并等待你的反馈。只有在你对结果满意后，它才把有效做法变成可复用 Skill。这些是作者的设计选择，不是经过独立测量的效果。promptTemplate 为原帖引号内的提示词，去掉了外层引号。中文页用中文说明，不翻译英文 Prompt。本轮没有运行该提示词、观看教程或创建 Skill。",
+    "workflowSteps": [
+      "选定一个你想提升的具体技能（如着陆页文案、SQL 排障、简报结构等），替换下方逐字 Prompt 中的 `[skill]` 后发给 Grok Bot。",
+      "让 Bot 自行检索 3 个实操演示型 YouTube 教程并研读可获取的字幕，要求它附上视频链接并标出无法从字幕核实的部分。",
+      "按需提供一份该 Bot 最近完成的真实作品作为样本，审阅它输出的 Before/After 对比版及修改理由。",
+      "给出反馈，只在你确认改后效果真正更好时，再让 Bot 把有效方法保存为可复用 Skill。"
+    ],
+    "promptTemplate": "I want you to teach yourself how to [skill].\n\n1 - Search YouTube for people who are particularly good at this. Find 3 tutorials where they demonstrate how they do it.\n\n2 - Study the transcripts you can access. Link to the videos you used and flag anything you couldn’t verify from the transcript.\n\n3 - Pick the techniques that would make the biggest difference to the work you do for me.\n\n4 - Take a recent example of your work and redo it using what you’ve learnt. If you need an example, ask me for one.\n\n5 - Show me the before and after, explain what you changed and why, then wait for my feedback.\n\nOnce I’m happy with the result, turn what worked into a reusable skill.",
+    "connectorsAndRoutines": "需具备网页检索 / YouTube 字幕读取能力与 Grok Bot Skill 能力（手动按需触发，无需定时 Routine）。 作者：@Michael_Fenech_，https://x.com/Michael_Fenech_/status/2135338058241180006。本轮没有运行该提示词，也没有创建 Skill。"
+  },
+  "source": {
+    "authorHandle": "@Michael_Fenech_",
+    "authorName": "Michael | AI + Agents",
+    "postUrl": "https://x.com/Michael_Fenech_/status/2135338058241180006",
+    "postedAt": "2026-12-22T11:34:00.000Z",
+    "excerpt": "Want to make your Grok Bot better at practically anything? \n\nSend it to YouTube.\n\nI don’t even pick the videos.\n\nI tell my Bot what I want it to get better at and it goes looking for the best people to learn from."
+  }
+}
