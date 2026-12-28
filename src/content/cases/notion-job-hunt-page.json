@@ -1,0 +1,46 @@
+{
+  "slug": "notion-job-hunt-page",
+  "publishedAt": "2026-12-27",
+  "order": 75,
+  "tags": [
+    "prompt",
+    "productivity",
+    "notion"
+  ],
+  "connectors": [],
+  "en": {
+    "title": "Turn your Notion job tracker into a weekday 7 AM Grok Bot Page with stale-application alerts and 3 draft follow-ups",
+    "category": "Productivity",
+    "summary": "Jami (@jamisafari) shows how job seekers can turn a static Notion application tracker into an auto-refreshing Grok Bot Page (`job hunt this week`) that puts today's actions at the top: roles grouped by stage, applications with no reply after 7+ days, 3 follow-up drafts to send today (strictly drafts only), and a button to trigger a job search routine. As the author highlights: \"the part of this video i'd steal is leaving a comment on one chart and it changes only that chart.\" Why it's useful: surfaces overdue follow-ups every weekday morning at 7 AM and lets you tweak individual sections via inline Page comments instead of rewriting the whole dashboard. Author's self-reported setup, not a site test. Author's self-reported prompt, not a site test; no live Page screenshots are attached. Your Notion database must contain stage and applied-date properties for the 7+ day no-reply filter to work accurately, and the button requires an existing or newly defined job search routine. The post ends with “my tracker lives in notion, so that's what mine would read”, which is hypothetical wording; this card does not claim the setup was run. This is not a product guarantee.",
+    "whyItWorks": "The reusable artifact is the author's quoted prompt. As written, the bot makes a page called job hunt this week, puts what to do today at the top, reads the job tracker in Notion, shows roles by stage, anyone applied to 7+ days ago who hasn't replied, and 3 follow-ups to send today, adds a button that runs the job search routine, refreshes it every weekday at 7 am, and keeps follow-ups as drafts only, never sending anything. The author also points out that leaving a comment on one chart changes only that chart. Those are the author's design choices, not independently measured results. The promptTemplate is the quoted prompt in the post, with the wrapping quotation marks omitted. The Chinese page explains in Chinese and does not translate the English prompt. This review did not connect Notion, create a Page, or run the prompt.",
+    "workflowSteps": [
+      "Connect Notion to Grok Bot and make sure your job-tracker database includes role stage and application date fields.",
+      "Paste the verbatim prompt below so Grok Bot builds the `job hunt this week` Page with today's priorities at the top and a weekday 7 AM refresh.",
+      "Review the 3 generated follow-up drafts yourself before sending anything (`drafts only, never send anything`).",
+      "If any chart or section looks off, leave a comment directly on that block on the Page to edit only that section."
+    ],
+    "promptTemplate": "make me a page called job hunt this week. it's for me, so put what to do today at the top. read my job tracker in notion. show roles by stage, anyone i applied to 7+ days ago who hasn't replied, and 3 follow-ups to send today. add a button that runs my job search routine. refresh it every weekday at 7 am. drafts only, never send anything.",
+    "connectorsAndRoutines": "Notion connector + Grok Bot Pages. Scheduled trigger: refreshes every weekday at 7:00 AM, plus on-page action button. Author: @jamisafari, https://x.com/jamisafari/status/2131964830664061145. This review did not connect Notion, create a Page, or run the prompt."
+  },
+  "zh": {
+    "title": "把 Notion 求职表变成工作日早 7 点自动刷新的 Grok Bot 页面：超 7 天未回提醒 + 3 封跟进草稿",
+    "category": "效率",
+    "summary": "作者 Jami（@jamisafari）分享了把 Notion 求职进度表升级成 Grok Bot 交互页面（`job hunt this week`）的完整做法：顶部直接置顶今日待办，按阶段展示岗位、筛出投递超过 7 天未回复的公司、生成今日 3 封跟进邮件草稿（严格仅草稿不自动发送），并配一个触发求职例行的按钮，每个工作日早 7 点自动刷新。作者特别指出亮点在于局部批注修改（原话：\"leaving a comment on one chart and it changes only that chart\"）。为什么有用：求职者不必每天手动筛表，哪里展示不满意直接在页面对应区块评论即可局部调整。注：为作者自述配置，非本站实测。 本案例为作者自述 Prompt，非本站实测，原帖未附实机页面截图。Notion 表中需有准确的阶段与投递日期字段才能正确筛选「超 7 天未回复」；页面上的按钮需对应已有或新建的 job search routine。 原帖结尾写 “my tracker lives in notion, so that's what mine would read”，是设想语气；本案例未声称该配置已实际跑通。这不是产品保证。",
+    "whyItWorks": "可复用的是作者引号内的提示词。按原文，Bot 创建一个名为 job hunt this week 的页面，把今天要做的事放在顶部，读取 Notion 中的求职跟踪表，按阶段展示岗位、列出投递 7 天以上仍未回复的对象以及今天要发的 3 封跟进，添加一个运行求职例行任务的按钮，每个工作日早 7 点刷新，并且跟进内容只保留为草稿、绝不发送任何东西。作者还特别提到，在某一个图表上留言只会改动那一个图表。这些是作者的设计选择，不是经过独立测量的效果。promptTemplate 为原帖引号内的提示词，去掉了外层引号。中文页用中文说明，不翻译英文 Prompt。本轮没有连接 Notion、创建页面或运行该提示词。",
+    "workflowSteps": [
+      "将 Notion 连接到 Grok Bot，确保你的求职跟踪数据库包含岗位阶段（stage）和投递日期字段。",
+      "粘贴下方逐字 Prompt，让 Grok Bot 创建 `job hunt this week` 页面并配置工作日早 7 点自动刷新。",
+      "每天人工审核生成的 3 封跟进草稿后再决定是否发送（保持 `drafts only, never send anything` 约束）。",
+      "若某个图表或板块不符合预期，直接在页面对应板块上留评论指明修改点，仅更新该区块。"
+    ],
+    "promptTemplate": "make me a page called job hunt this week. it's for me, so put what to do today at the top. read my job tracker in notion. show roles by stage, anyone i applied to 7+ days ago who hasn't replied, and 3 follow-ups to send today. add a button that runs my job search routine. refresh it every weekday at 7 am. drafts only, never send anything.",
+    "connectorsAndRoutines": "Notion 连接器 + Grok Bot Pages。定时触发：每个工作日早 7:00 自动刷新，外加页面内手动触发按钮。 作者：@jamisafari，https://x.com/jamisafari/status/2131964830664061145。 本轮没有连接 Notion、创建页面或运行该提示词。"
+  },
+  "source": {
+    "authorHandle": "@jamisafari",
+    "authorName": "Jami Safari",
+    "postUrl": "https://x.com/jamisafari/status/2131964830664061145",
+    "postedAt": "2026-12-13T04:10:00.000Z",
+    "excerpt": "if you're job hunting, here's the exact prompt to turn your tracker into a page grok bot updates every morning\n\nthe part of this video i'd steal is leaving a comment on one chart and it changes only that chart. grok's docs say it works that way too"
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "slug": "obsidian-para-second-brain",
+  "publishedAt": "2026-12-27",
+  "order": 74,
+  "tags": [
+    "prompt",
+    "productivity",
+    "knowledge-base"
+  ],
+  "connectors": [],
+  "en": {
+    "title": "Connect Grok Bot to your Obsidian vault for daily PARA inbox triage, [[wiki links]], and Sunday recaps",
+    "category": "Productivity",
+    "summary": "AI Edge (@aiedge_) shares a ready-to-paste Obsidian second-brain prompt for users whose Inbox folder fills up with raw notes: every morning Grok Bot reads new Inbox notes, summarizes each in 2–3 plain-English bullets, adds tags and `[[wiki links]]` to related notes, and files them into `Projects`, `Areas`, `Resources`, or `Archive`; every Sunday it sends a weekly recap highlighting the top 3 ideas and any notes tied to active projects. Why it's useful: automates repetitive note hygiene while baking in strict guardrails (`Never delete a note`, `Ask me before moving anything you're unsure about`). Author's self-reported prompt, not a site test. Author's self-reported prompt, not a site test; no live vault screenshots are attached. Always back up your Obsidian vault before granting write/move access, and verify folder names (`Inbox`, `Projects`, `Areas`, `Resources`, `Archive`) match your vault structure. The original post attaches 1 decorative image (the Obsidian logo surrounded by other product logos), not a vault screenshot, so no image is included. This is not a product guarantee.",
+    "whyItWorks": "The reusable artifact is the author's prompt, which follows “Steal this prompt:” in the post. As written, every morning the bot checks the Inbox folder for new notes, summarises each note in 2-3 bullet points, adds relevant tags and links it to related notes using [[wiki links]], and moves each note into Projects, Areas, Resources or Archive. Every Sunday it sends a weekly recap of everything saved, highlights the 3 most important ideas from the week, and flags notes connected to active projects. Its rules: never delete a note, ask before moving anything it is unsure about, and keep summaries short and in plain English. Those are the author's design choices, not independently measured results. The promptTemplate is the prompt as posted, which has no wrapping quotation marks. The Chinese page explains in Chinese and does not translate the English prompt. This review did not connect an Obsidian vault or run the prompt.",
+    "workflowSteps": [
+      "Connect Grok Bot to your Obsidian vault (via Obsidian connector/local vault access or synced vault) and back up your vault first.",
+      "Confirm your vault has an `Inbox` folder and PARA target folders (`Projects`, `Areas`, `Resources`, `Archive`), or rename them in the prompt to match yours.",
+      "Paste the verbatim prompt below into Grok Bot and run a manual test on a few sample Inbox notes to verify tagging and `[[wiki links]]`.",
+      "Enable the morning triage and Sunday weekly recap schedule while keeping the no-delete and ask-before-uncertain-move rules active."
+    ],
+    "promptTemplate": "You have access to my Obsidian vault. Act as my second brain.\n\nEvery morning:\n- Check my Inbox folder for new notes\n- Summarise each note in 2-3 bullet points\n- Add relevant tags and link it to related notes using [[wiki links]]\n- Move each note into the right folder (Projects, Areas, Resources or Archive)\n\nEvery Sunday:\n- Send me a weekly recap of everything I saved\n- Highlight my 3 most important ideas from the week\n- Flag any notes connected to my active projects\n\nRules:\n- Never delete a note\n- Ask me before moving anything you're unsure about\n- Keep summaries short and in plain English",
+    "connectorsAndRoutines": "Obsidian vault access (Obsidian integration / local or synced vault). Scheduled routine: every morning (Inbox triage) + every Sunday (weekly recap). Author: @aiedge_, https://x.com/aiedge_/status/2133744070883426439. This review did not connect an Obsidian vault or create a routine."
+  },
+  "zh": {
+    "title": "把 Grok Bot 接入 Obsidian 笔记库：每日自动整理 Inbox、补 [[双链]] 与 PARA 归档，周日发复盘",
+    "category": "效率",
+    "summary": "作者 AI Edge（@aiedge_）给 Obsidian 用户分享了一套可直接复制的「第二大脑」提示词：每天早上自动检查 `Inbox` 新笔记，每条浓缩为 2–3 点摘要，补齐标签和相关笔记的 `[[wiki links]]` 双链，再按 PARA 结构移入 `Projects`、`Areas`、`Resources` 或 `Archive`；每周日自动发送一周复盘，挑出 3 个最重要想法并标出与当前活跃项目相关的笔记。为什么有用：把繁琐的笔记整理交给定时例行，同时内置硬规则（绝不删笔记、不确定归类先问人）。注：为作者自述提示词，非本站实测。 本案例为作者自述 Prompt，非本站实测，原帖未附带实机运行效果截图。授予笔记库读写/移动权限前请务必先做好备份，并核对目录名与个人 Vault 结构一致。 原帖附带 1 张装饰图（Obsidian 标志与其他产品标志），不是笔记库运行截图，因此未附图。这不是产品保证。",
+    "whyItWorks": "可复用的是作者在原帖 “Steal this prompt:” 之后给出的提示词。按原文，Bot 每天早上检查 Inbox 文件夹中的新笔记，把每条笔记概括为 2–3 个要点，添加相关标签并用 [[wiki links]] 链接到相关笔记，再把每条笔记移入 Projects、Areas、Resources 或 Archive；每周日发送一周保存内容的复盘，挑出本周 3 个最重要的想法，并标出与活跃项目相关的笔记。它的规则是：绝不删除笔记、移动任何不确定的内容前先询问、摘要保持简短并用平实英文。这些是作者的设计选择，不是经过独立测量的效果。promptTemplate 为原帖发布的提示词，原文没有外层引号。中文页用中文说明，不翻译英文 Prompt。本轮没有连接 Obsidian 笔记库，也没有运行该提示词。",
+    "workflowSteps": [
+      "先备份 Obsidian 笔记库，再将 Grok Bot 连接到你的 Obsidian Vault（通过 Obsidian 集成/本地或同步库）。",
+      "确认库内已有 `Inbox` 与 `Projects` / `Areas` / `Resources` / `Archive` 目录，或按自己的目录名微调 Prompt。",
+      "粘贴下方逐字 Prompt，先用少量 Inbox 笔记手动试跑一次，确认摘要风格、标签和 `[[wiki links]]` 准确。",
+      "确认无误后开启每日早间整理与每周日复盘定时任务，保留「不删笔记、不确定先询问」的安全约束。"
+    ],
+    "promptTemplate": "You have access to my Obsidian vault. Act as my second brain.\n\nEvery morning:\n- Check my Inbox folder for new notes\n- Summarise each note in 2-3 bullet points\n- Add relevant tags and link it to related notes using [[wiki links]]\n- Move each note into the right folder (Projects, Areas, Resources or Archive)\n\nEvery Sunday:\n- Send me a weekly recap of everything I saved\n- Highlight my 3 most important ideas from the week\n- Flag any notes connected to my active projects\n\nRules:\n- Never delete a note\n- Ask me before moving anything you're unsure about\n- Keep summaries short and in plain English",
+    "connectorsAndRoutines": "Obsidian 笔记库连接（本地/同步 Vault）。定时触发：每天早上整理 Inbox + 每周日输出周度复盘。 作者：@aiedge_，https://x.com/aiedge_/status/2133744070883426439。 本轮没有连接 Obsidian 笔记库，也没有创建例行任务。"
+  },
+  "source": {
+    "authorHandle": "@aiedge_",
+    "authorName": "AI Edge",
+    "postUrl": "https://x.com/aiedge_/status/2133744070883426439",
+    "postedAt": "2026-12-18T02:00:04.000Z",
+    "excerpt": "99% of Grok Bot users MISSED this...\n\nYou can now connect Grok Bot directly to your entire Obsidian database.\n\nSteal this prompt:"
+  }
+}

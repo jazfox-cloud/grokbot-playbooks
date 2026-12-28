@@ -1,0 +1,46 @@
+{
+  "slug": "morning-breakout-topic-scout",
+  "publishedAt": "2026-12-27",
+  "order": 77,
+  "tags": [
+    "prompt",
+    "productivity",
+    "x-creator"
+  ],
+  "connectors": [],
+  "en": {
+    "title": "Spot early niche breakouts on X and YouTube every morning—filtering out mainstream news to surface small-account outliers",
+    "category": "Productivity",
+    "summary": "Tara Whitlock (@tarawhitlock_) explains why she stopped only replying to already-viral posts on X: \"Replying does work. But it’s slow, and you’re always late to whatever’s blowing up. So now i have a grok bot look for trends before they get big.\" Her morning prompt scans X and YouTube for 5 fast-growing topics or formats—specifically prioritizing small accounts getting far more views than usual, skipping big news everyone already covered—and returns a 1-line takeaway plus a short table with why people care and one angle to try in your own voice. Why it's useful: gives solo creators and growth marketers a crisp daily radar for early formats before saturation. Author's self-reported workflow, not a site test. Author's self-reported workflow, not a site test; no runtime output screenshots or engagement metrics are attached. Always click through to verify view counts and context on surfaced X/YouTube posts before publishing commentary. The original post has no attached image. This is not a product guarantee.",
+    "whyItWorks": "The reusable artifact is the author's quoted prompt. As written, the bot finds posts about the niche on X and YouTube that are starting to take off, and every morning sends 5 topics or formats growing fast, mostly from small accounts getting way more views than they usually do, why people care about each one right now, and one easy way to try it in your own words. It skips big news and anything everyone has already posted about, and gives a one line takeaway, then a short table. Those are the author's design choices, not independently measured results. The promptTemplate is the quoted prompt in the post, with the wrapping quotation marks omitted. The Chinese page explains in Chinese and does not translate the English prompt. This review did not run the prompt or search X or YouTube.",
+    "workflowSteps": [
+      "Open a dedicated Grok Bot for daily trend scouting (no paid third-party trend tool required).",
+      "Paste the verbatim prompt below and replace `[your niche]` with your specific topic or industry.",
+      "Set it as a daily morning routine so you receive the 1-line takeaway and short breakout table before planning posts.",
+      "Verify the surfaced posts/videos directly and adapt one angle in your own words rather than copying."
+    ],
+    "promptTemplate": "Find posts about [your niche] on x and youtube that are starting to take off.\n\nEvery morning, send me:\n\n- 5 topics or formats growing fast, mostly from small accounts getting way more views than they usually do\n- why people care about each one right now\n- one easy way i could try it in my own words\n\nSkip big news and anything everyone has already posted about.\n\nGive me a one line takeaway, then a short table.",
+    "connectorsAndRoutines": "Public X search & web/YouTube search (built-in Grok Bot capabilities, no personal X posting required). Scheduled trigger: every morning. Author: @tarawhitlock_, https://x.com/tarawhitlock_/status/2136263925847273726. This review did not run the prompt or search X or YouTube."
+  },
+  "zh": {
+    "title": "每天早上自动挖掘 X 与 YouTube 早期破圈选题：跳过大新闻，专抓小号异常高播放样本",
+    "category": "效率",
+    "summary": "作者 Tara Whitlock（@tarawhitlock_）指出只靠每天在 X 上评论大号起号太慢、总踩晚热点（原话：\"Replying does work. But it’s slow, and you’re always late to whatever’s blowing up. So now i have a grok bot look for trends before they get big.\"）。她用一条早间例行 Prompt 扫描 X 和 YouTube：专找 5 个正在起量的话题或内容格式，重点看「小账号却拿到远超平时播放量」的异常样本，跳过人人都在发的大新闻，输出一句话核心结论 + 简短表格（大众关心原因 + 用自己口吻试拍/试写的切入点）。为什么有用：给创作者和增长运营一个轻量的早间选题雷达，抢在选题饱和前入场。注：为作者自述工作流，非本站实测。 本案例为作者自述工作流，非本站实测，原帖未附运行结果截图或涨粉数据。实际使用时请点开原帖/视频复核真实数据与背景，避免直接照搬他人内容。 原帖未附图。这不是产品保证。",
+    "whyItWorks": "可复用的是作者引号内的提示词。按原文，Bot 在 X 和 YouTube 上寻找与该领域相关、正在开始起势的帖子，每天早上发送 5 个快速增长的话题或内容形式（主要来自播放量远高于平时的小账号）、人们当下关注每一个的原因，以及一个可以用自己的话尝试的简单方法。它跳过大新闻和人人都已发过的内容，先给出一句话结论，再给出一个简短表格。这些是作者的设计选择，不是经过独立测量的效果。promptTemplate 为原帖引号内的提示词，去掉了外层引号。中文页用中文说明，不翻译英文 Prompt。本轮没有运行该提示词，也没有搜索 X 或 YouTube。",
+    "workflowSteps": [
+      "新建或打开一个专门用于选题侦察的 Grok Bot（无需额外购买第三方热点工具）。",
+      "粘贴下方逐字 Prompt，将 `[your niche]` 替换为你的具体赛道或行业关键词。",
+      "将其设为每日早间定时例行，每天发文前先看「一句话结论 + 简短的破圈选题表」。",
+      "点开原帖/原视频核实真实播放与语境后，挑 1 个切入点用自己的表达创作。"
+    ],
+    "promptTemplate": "Find posts about [your niche] on x and youtube that are starting to take off.\n\nEvery morning, send me:\n\n- 5 topics or formats growing fast, mostly from small accounts getting way more views than they usually do\n- why people care about each one right now\n- one easy way i could try it in my own words\n\nSkip big news and anything everyone has already posted about.\n\nGive me a one line takeaway, then a short table.",
+    "connectorsAndRoutines": "公开 X 搜索与网页/YouTube 搜索（Grok Bot 内置能力，无需个人 X 账号发帖授权）。定时触发：每天早上。 作者：@tarawhitlock_，https://x.com/tarawhitlock_/status/2136263925847273726。 本轮没有运行该提示词，也没有搜索 X 或 YouTube。"
+  },
+  "source": {
+    "authorHandle": "@tarawhitlock_",
+    "authorName": "Tara Whitlock",
+    "postUrl": "https://x.com/tarawhitlock_/status/2136263925847273726",
+    "postedAt": "2026-12-25T00:53:04.000Z",
+    "excerpt": "If you work in growth, please steal this\n\nI’m new on x and everyone told me to just reply to people all day\n\nReplying does work. But it’s slow, and you’re always late to whatever’s blowing up"
+  }
+}
