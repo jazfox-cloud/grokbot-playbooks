@@ -1,0 +1,46 @@
+{
+  "slug": "x-bookmarks-nightly-digest",
+  "publishedAt": "2026-12-27",
+  "order": 73,
+  "tags": [
+    "prompt",
+    "personal",
+    "x-bookmarks"
+  ],
+  "connectors": [],
+  "en": {
+    "title": "Turn your X bookmarks graveyard into a nightly categorized queue and Sunday Top-3 action digest",
+    "category": "Personal",
+    "summary": "Miles Deutscher (@milesdeutscher) tackles the common problem of saving useful X posts and never revisiting them: \"If your X bookmarks have turned into a graveyard, here's how to automate them so you actually use them. I've started doing this myself, and it's been a massive life upgrade.\" His routine scans new X bookmarks every night, sorts each into 5 buckets (AI Workflows, Business Ideas, Content Inspo, Tools & Prompts, Life & Finance) with a 1-line summary, status tag, and next step, then sends a Sunday digest of the top 3 worth acting on. Why it's useful: replaces manual bookmark cleanup with a 60-second setup that turns passive saving into 3 concrete weekly actions. Author's self-reported workflow, not a site test. Author's self-reported workflow (\"takes ~60 seconds to set up\"), not a site test or guaranteed outcome. Requires connecting your X account to Grok Bot so it has permission to read your bookmarks; clarify where you want the sorted list stored (e.g., a Grok Bot Page, Notion, or weekly message) if you want a persistent archive. The original post attaches 1 image, an author-made workflow diagram rather than a runtime screenshot, so no image is included. This is not a product guarantee.",
+    "whyItWorks": "The reusable artifact is the author's quoted prompt. As written, every night the bot scans new X bookmarks, sorts each one into AI Workflows, Business Ideas, Content Inspo, Tools & Prompts or Life & Finance, and gives each a 1-line summary, a status (To Try, For Video, High Priority) and a next step; every Sunday it sends the top 3 bookmarks to actually use that week. Those are the author's design choices, not independently measured results. The promptTemplate is the quoted prompt in the post, with the wrapping quotation marks omitted. The Chinese page explains in Chinese and does not translate the English prompt. This review did not connect X, read any bookmarks, or create a routine.",
+    "workflowSteps": [
+      "Connect your X account to Grok Bot so it can read your saved bookmarks.",
+      "Paste the verbatim prompt below (adjusting the 5 category buckets or status tags to fit your own work if needed).",
+      "Let the nightly routine classify new bookmarks with a 1-line summary, status (To Try, For Video, High Priority), and concrete next step.",
+      "Review the Sunday Top-3 digest and act on the highest-leverage items without scrolling through hundreds of old saves."
+    ],
+    "promptTemplate": "Every night, scan my new X bookmarks. Sort each one into AI Workflows, Business Ideas, Content Inspo, Tools & Prompts or Life & Finance. Give each a 1-line summary, a status (To Try, For Video, High Priority) and a next step. Every Sunday, send me the top 3 bookmarks I should actually use this week.",
+    "connectorsAndRoutines": "X connector (bookmarks read access). Scheduled routine: nightly scan of new bookmarks + Sunday weekly Top-3 summary. Author: @milesdeutscher, https://x.com/milesdeutscher/status/2136522416650334615. This review did not connect X, read any bookmarks, or create a routine."
+  },
+  "zh": {
+    "title": "盘活 X 收藏夹：每晚自动分类摘要，每周日只推最值得立刻用的 Top 3",
+    "category": "个人",
+    "summary": "作者 Miles Deutscher（@milesdeutscher）针对「收藏了一堆 X 帖子却从不回看」的痛点，分享了一套自用定时例行（原话：\"If your X bookmarks have turned into a graveyard, here's how to automate them so you actually use them.\"）。该工作流每晚自动扫描新增 X 收藏，分入 AI Workflows、Business Ideas、Content Inspo、Tools & Prompts、Life & Finance 五个类别，为每条补上一句话摘要、状态标签（To Try / For Video / High Priority）和下一步动作，并在每周日推送最值得本周立刻用的 Top 3。为什么有用：把低效的「收藏吃灰」变成每周 3 条可执行清单，减少回翻收藏夹的负担。注：为作者自述工作流，非本站实测或效果保证。 本案例为作者自述配置（作者称约 60 秒可配好），非本站实测。需要连接个人 X 账号并开放书签读取权限；若希望把每晚分类结果长期沉淀成表格，建议在指令中补充目标存储位置（如 Grok Bot Page 或 Notion）。 原帖附带 1 张作者自制的流程图，不是运行结果截图，因此未附图。这不是产品保证。",
+    "whyItWorks": "可复用的是作者引号内的提示词。按原文，Bot 每晚扫描新增的 X 收藏，把每条分入 AI Workflows、Business Ideas、Content Inspo、Tools & Prompts 或 Life & Finance，并为每条给出一句话摘要、状态（To Try、For Video、High Priority）和下一步；每周日发送本周真正值得用的 Top 3 收藏。这些是作者的设计选择，不是经过独立测量的效果。promptTemplate 为原帖引号内的提示词，去掉了外层引号。中文页用中文说明，不翻译英文 Prompt。本轮没有连接 X、读取任何收藏或创建例行任务。",
+    "workflowSteps": [
+      "在 Grok Bot 中连接个人 X 账号，授予读取书签（Bookmarks）的权限。",
+      "直接粘贴下方逐字 Prompt（可按个人习惯替换 5 个分类桶和状态标签）。",
+      "让每晚定时 Routine 自动扫描新增收藏，输出一句话摘要、状态标签和下一步动作。",
+      "每周日查看 Bot 汇总的 Top 3 清单，优先执行最有价值的 3 条，无需手动翻找历史收藏。"
+    ],
+    "promptTemplate": "Every night, scan my new X bookmarks. Sort each one into AI Workflows, Business Ideas, Content Inspo, Tools & Prompts or Life & Finance. Give each a 1-line summary, a status (To Try, For Video, High Priority) and a next step. Every Sunday, send me the top 3 bookmarks I should actually use this week.",
+    "connectorsAndRoutines": "X 连接器（书签读取权限）。定时触发：每晚扫描新增收藏 + 每周日推送 Top 3 摘要。 作者：@milesdeutscher，https://x.com/milesdeutscher/status/2136522416650334615。 本轮没有连接 X、读取任何收藏或创建例行任务。"
+  },
+  "source": {
+    "authorHandle": "@milesdeutscher",
+    "authorName": "Miles Deutscher",
+    "postUrl": "https://x.com/milesdeutscher/status/2136522416650334615",
+    "postedAt": "2026-12-25T18:00:13.000Z",
+    "excerpt": "If your X bookmarks have turned into a graveyard, here's how to automate them so you actually use them.\n\nI've started doing this myself, and it's been a massive life upgrade."
+  }
+}
