@@ -1,0 +1,46 @@
+{
+  "slug": "leftover-credits-pre-reset-research",
+  "publishedAt": "2026-12-30",
+  "order": 79,
+  "tags": [
+    "prompt",
+    "productivity",
+    "usage"
+  ],
+  "connectors": [],
+  "en": {
+    "title": "Turn leftover weekly Grok Bot credits into useful role research 1 hour before reset, designed to avoid paid overage",
+    "category": "Productivity",
+    "summary": "Medusa (@MedusaOnchain) writes: \"if you're lazy like me and don't always spend all your grok bot credits\" and \"copy-paste this prompt to use up the rest in the last hour before they reset\". The prompt creates a shared skill across the user's bots. One hour before the weekly reset, if at least 5% of included usage remains, each bot does useful role-specific research and scouting rather than filler, checks usage as it goes, and stops at about 3% left or 10 minutes before the reset. That stop rule is designed to avoid paid extra usage credits. The prompt also says not to send, post, publish, buy, or delete anything without asking first, then sets a weekly routine on every bot exactly 1 hour before reset. Why it's useful: leftover included credits can go into role research, with a usage stop and an ask-before-acting rule. Author's self-reported workflow, not a site test. Running every bot at once in that last hour can still burn through the remaining included usage quickly if the roster is large. If you want to trial this on only 1–3 bots, narrow the participating bots before pasting; a narrowed prompt is no longer the original verbatim text. Verify the exact reset timestamp, keep the stop threshold, and keep the ask-first rule for sending, posting, publishing, buying, or deleting. The original post attaches 1 author screenshot of the setup confirmation, not a research result, so no image is included. This is not a product guarantee.",
+    "whyItWorks": "The reusable artifact is the author's quoted prompt. As written, it creates a shared skill for all bots: within 1 hour of the weekly usage limit reset, if at least 5% of included usage is left, each bot does useful research and scouting for its role, not filler; checks usage as it goes and stops at about 3% left or 10 minutes before the reset, so the run is designed not to dip into paid extra usage credits; does not send, post, publish, buy, or delete anything without asking first; then sets up a weekly routine on every bot to run this skill together, exactly 1 hour before reset. Those are the author's design choices, not independently measured results. The promptTemplate is the quoted prompt in the post, with the wrapping quotation marks omitted. The Chinese page explains in Chinese and does not translate the English prompt. This review did not create a shared skill, check usage, or schedule a routine.",
+    "workflowSteps": [
+      "Open a Grok Bot chat with access to shared skills and the weekly usage check.",
+      "If you want to trial this on only 1–3 bots, narrow the participating bots in the prompt before pasting. Otherwise paste the verbatim prompt below so Grok Bot creates the shared skill and schedules a weekly routine 1 hour before the weekly usage reset.",
+      "Review the scheduled reset time and confirm which bots will participate.",
+      "After the first reset window, inspect the research notes each bot produced and tighten the role-scouting scope if needed."
+    ],
+    "promptTemplate": "create a shared skill for all my bots. within 1 hour of my weekly usage limit reset, if at least 5% of my included usage is left, do useful research and scouting for your role, not filler. check my usage as you go and stop at about 3% left or 10 minutes before the reset, so you never dip into paid extra usage credits. don't send, post, publish, buy, or delete anything without asking me first. then set up a weekly routine on every one of my bots to run this skill together, exactly 1 hour before my reset.",
+    "connectorsAndRoutines": "Built-in Grok Bot shared skills, usage-check tool, and scheduled routines (no third-party connectors required). Scheduled trigger: weekly, 1 hour before the weekly usage limit reset. Author: @MedusaOnchain, https://x.com/MedusaOnchain/status/2137878706500800681. This review did not create a shared skill, check usage, or schedule a routine."
+  },
+  "zh": {
+    "title": "每周重置前 1 小时把剩余 Grok Bot 额度变成角色调研，按停止规则避免触碰付费超额",
+    "category": "效率",
+    "summary": "作者 Medusa（@MedusaOnchain）写道：\"if you're lazy like me and don't always spend all your grok bot credits\"，并接着说 \"copy-paste this prompt to use up the rest in the last hour before they reset\"。这条 Prompt 会为所有 Bot 创建一个共享 Skill：在每周额度重置前 1 小时检查剩余包含额度，若还剩至少 5%，就按各自角色做真正有价值的调研与情报搜集，边跑边查额度，并在剩余约 3% 或重置前 10 分钟停手。这一停止规则旨在避免触碰付费超额额度。Prompt 还要求未经同意不得发消息、发帖、发布、购买或删除任何内容，然后在每个 Bot 上于重置前正好 1 小时挂上每周例行。为什么有用：把快过期的套餐内额度用于角色调研，并带上用量停止线和先询问再行动的规则。注：为作者自述工作流，非本站实测。如果同时有很多 Bot，在重置前 1 小时一起启动仍可能很快用完剩余包含额度。若只想先在 1–3 个 Bot 上试用，请在粘贴前缩小参与范围；改过范围后的文本不再是原样 Prompt。请先核准重置时间，并保留「剩余约 3% 或重置前 10 分钟停止」，以及未经询问不得发送、发帖、发布、购买或删除的规则。原帖附带 1 张作者设置完成后的确认截图，不是调研结果，因此未附图。这不是产品保证。",
+    "whyItWorks": "可复用的是作者引号内的提示词。按原文，它为所有 Bot 创建共享 Skill：在每周用量上限重置前 1 小时内，若套餐内用量还剩至少 5%，各 Bot 按角色做有用的调研与情报搜集而不是凑字数；边跑边查用量，并在剩余约 3% 或重置前 10 分钟停止，使这次运行按设计避免动用付费额外用量；未经询问不得发送、发帖、发布、购买或删除任何内容；然后在每个 Bot 上设置每周例行，于重置前正好 1 小时一起运行该 Skill。这些是作者的设计选择，不是经过独立测量的效果。promptTemplate 为原帖引号内的提示词，去掉了外层引号。中文页用中文说明，不翻译英文 Prompt。本轮没有创建共享 Skill、检查用量或安排例行任务。",
+    "workflowSteps": [
+      "打开具备共享 Skill 与用量查询权限的 Grok Bot 对话。",
+      "若只想先在 1–3 个 Bot 上试用，请在粘贴前缩小 Prompt 中的参与范围。否则粘贴下方逐字 Prompt，让系统创建共享 Skill 并在每周额度重置前 1 小时挂上定时例行。",
+      "核对实际每周重置时间，并确认哪些 Bot 会参与执行。",
+      "首个重置窗口结束后检查各 Bot 产出的调研记录，按需微调各角色的调研重点。"
+    ],
+    "promptTemplate": "create a shared skill for all my bots. within 1 hour of my weekly usage limit reset, if at least 5% of my included usage is left, do useful research and scouting for your role, not filler. check my usage as you go and stop at about 3% left or 10 minutes before the reset, so you never dip into paid extra usage credits. don't send, post, publish, buy, or delete anything without asking me first. then set up a weekly routine on every one of my bots to run this skill together, exactly 1 hour before my reset.",
+    "connectorsAndRoutines": "仅需 Grok Bot 内置共享 Skill、用量查询与定时例行功能（无需第三方连接器）。定时触发：每周在周额度重置时间前 1 小时运行。作者：@MedusaOnchain，https://x.com/MedusaOnchain/status/2137878706500800681。本轮没有创建共享 Skill、检查用量或安排例行任务。"
+  },
+  "source": {
+    "authorHandle": "@MedusaOnchain",
+    "authorName": "Medusa",
+    "postUrl": "https://x.com/MedusaOnchain/status/2137878706500800681",
+    "postedAt": "2026-12-29T11:49:38.000Z",
+    "excerpt": "if you're lazy like me and don't always spend all your grok bot credits\n\ncopy-paste this prompt to use up the rest in the last hour before they reset:"
+  }
+}
