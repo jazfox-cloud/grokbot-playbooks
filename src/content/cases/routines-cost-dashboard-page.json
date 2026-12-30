@@ -1,0 +1,55 @@
+{
+  "slug": "routines-cost-dashboard-page",
+  "publishedAt": "2026-12-30",
+  "order": 81,
+  "tags": [
+    "prompt",
+    "productivity",
+    "routines"
+  ],
+  "connectors": [],
+  "en": {
+    "title": "See every Grok Bot routine you're paying for on one Grok Bot Page, with 7-day usage, S–XL cost labels, and a paused toggle",
+    "category": "Productivity",
+    "summary": "Torsten Öhman (@torstenohman) writes: \"paste this prompt to see every grok bot routine you're paying for on one screen\" and \"hard to fix what you can't see!\" The author built a routines page inside Grok Bot and reports \"0 in XL, 6 in L\". The prompt generates an interactive Grok Bot Page that displays all bots' routines as phone home-screen app icons, pulls live routines plus 7-day usage, and adds bot color filters, views by frequency/bot/labels (cost, usage dial, timing, presence, skip), a paused toggle, tap-for-details, and a per-bot chart. Why it's useful: scattered multi-bot routine schedules become one visual page, so XL/L routines are easier to spot. Author's self-reported workflow, with a 39-second screen demo in the original post, not a site test. Building the page only visualizes routines and 7-day usage. Lowering frequency, switching to event triggers, or pausing a routine changes how existing bots run, so the user decides each change before adjusting or pausing anything. The author also points to fixes 9–14 in the quoted X Article for optional deeper S–XL tuning. The original post attaches a 39-second demo video, not an independently verified result, so no image is included. This is not a product guarantee.",
+    "whyItWorks": "The reusable artifact is the author's quoted prompt. As written, it builds a Grok Bot Page of all bots' routines as phone home-screen app icons, pulls live routines plus 7-day usage, and adds bot color filters, views by frequency, bot, or labels (cost, usage dial, timing, presence, skip), a paused toggle, tap-for-details, and a per-bot chart. The author says the labels are what make this work, and aims for nothing in XL while moving most L routines down to M. Those are the author's design choices, not independently measured results. The promptTemplate is the quoted prompt in the post, with the wrapping quotation marks omitted and the original line breaks kept. The Chinese page explains in Chinese and does not translate the English prompt. This review did not read any routines, check 7-day usage, or create a Grok Bot Page.",
+    "workflowSteps": [
+      "Open a Grok Bot chat that can read live routines and 7-day usage and create a Grok Bot Page.",
+      "Paste the verbatim prompt below unchanged to generate the interactive Routines Page.",
+      "Switch between views (by frequency, by bot, or by cost/usage labels) and toggle paused routines to audit what is actually running.",
+      "Use the author's heuristic as a review aid: aim for zero routines in XL and consider moving most L routines toward M. Decide each cadence, trigger, or pause change yourself before editing any routine."
+    ],
+    "promptTemplate": "Build a Grok Bot Page of all my bots' routines as phone\nhome-screen app icons. Pull live routines + 7-day usage.\nAdd bot color filters, views by frequency, bot, or\nlabels (cost, usage dial, timing, presence, skip), a\npaused toggle, tap-for-details, and a per-bot chart.",
+    "connectorsAndRoutines": "Built-in Grok Bot Pages + live routines and 7-day usage lookup (no external connectors required). Trigger: on-demand page build / refresh. Author: @torstenohman, https://x.com/torstenohman/status/2132142590812188840. This review did not read any routines, check 7-day usage, or create a Grok Bot Page."
+  },
+  "zh": {
+    "title": "一页看清所有正在消耗额度的 Grok Bot 例行任务：手机图标视图 + 7 天用量 + S–XL 成本分级",
+    "category": "效率",
+    "summary": "作者 Torsten Öhman（@torstenohman）写道：\"paste this prompt to see every grok bot routine you're paying for on one screen\"，以及 \"hard to fix what you can't see!\"。作者在 Grok Bot 内做了例行任务页面，并自述 \"0 in XL, 6 in L\"。这条 Prompt 会生成一个交互式 Grok Bot Page：把所有 Bot 的例行任务排成手机主屏图标，拉取实时例行列表与近 7 天用量，支持按 Bot 配色筛选，按频率/Bot/标签（成本、用量表盘、时机、存在感、可跳过项）切换视图，并提供暂停项开关、点开看详情及按 Bot 统计图表。为什么有用：把分散在多个 Bot 里的例行安排收成一页，方便看出 XL/L 级任务。注：为作者自述工作流（原帖附 39 秒录屏演示），非本站实测。该页面只负责可视化例行与近 7 天消耗。降低频率、改为事件触发或暂停例行，会改变现有 Bot 的运行，因此是否调整或暂停应由用户逐项决定。作者原帖另指向配套 X 长文中的第 9–14 项，供进阶参考 S–XL 分级。原帖附带 39 秒演示视频，不是经独立核验的结果，因此未附图。这不是产品保证。",
+    "whyItWorks": "可复用的是作者引号内的提示词。按原文，它把所有 Bot 的例行任务做成手机主屏应用图标式的 Grok Bot Page，拉取实时例行列表与近 7 天用量，并加入 Bot 配色筛选、按频率/Bot/标签（成本、用量表盘、时机、存在感、可跳过项）切换的视图、暂停项开关、点开看详情，以及按 Bot 统计的图表。作者认为标签是这套页面能用起来的关键，并希望 XL 为 0、多数 L 降到 M。这些是作者的设计选择，不是经过独立测量的效果。promptTemplate 为原帖引号内的提示词，去掉了外层引号，并保留原来的换行。中文页用中文说明，不翻译英文 Prompt。本轮没有读取任何例行任务、检查 7 天用量或创建 Grok Bot Page。",
+    "workflowSteps": [
+      "打开具备读取所有 Bot 例行任务、近 7 天用量并生成 Grok Bot Page 权限的对话。",
+      "直接粘贴下方逐字 Prompt，生成例行监控 Page。",
+      "在页面内按频率、按 Bot 或按成本/用量标签切换视图，并配合暂停开关盘点真正在跑的任务。",
+      "把作者的目标当作盘点参考：尽量做到 0 个 XL 级例行，并考虑把多数 L 级任务往 M 级调整。是否拉长周期、改事件触发或暂停，由你逐项决定后再改。"
+    ],
+    "promptTemplate": "Build a Grok Bot Page of all my bots' routines as phone\nhome-screen app icons. Pull live routines + 7-day usage.\nAdd bot color filters, views by frequency, bot, or\nlabels (cost, usage dial, timing, presence, skip), a\npaused toggle, tap-for-details, and a per-bot chart.",
+    "connectorsAndRoutines": "仅需 Grok Bot 内置 Pages 与实时例行/7 天用量查询（无需第三方连接器）。触发方式：按需手动生成或刷新页面。作者：@torstenohman，https://x.com/torstenohman/status/2132142590812188840。本轮没有读取任何例行任务、检查 7 天用量或创建 Grok Bot Page。"
+  },
+  "source": {
+    "authorHandle": "@torstenohman",
+    "authorName": "Torsten Öhman",
+    "postUrl": "https://x.com/torstenohman/status/2132142590812188840",
+    "postedAt": "2026-12-13T15:56:21.000Z",
+    "excerpt": "paste this prompt to see every grok bot routine you're paying for on one screen\n\nhard to fix what you can't see!\n\nso i built this routines page inside grok bot (0 in XL, 6 in L)."
+  },
+  "relatedPosts": [
+    {
+      "url": "https://x.com/torstenohman/status/2130744242880311495",
+      "label": {
+        "en": "Author's quoted X Article, 16 Ways to Cut Your Grok Bot Token Bill in Half (Steal My Prompts), including fixes 9–14 on routine cuts, S–XL labels, and usage dials.",
+        "zh": "作者引用的 X 长文《16 Ways to Cut Your Grok Bot Token Bill in Half (Steal My Prompts)》，其中第 9–14 项说明例行削减、S–XL 标签和用量表盘。"
+      }
+    }
+  ]
+}
