@@ -1,0 +1,55 @@
+{
+  "slug": "readonly-boss-performance-audit",
+  "publishedAt": "2027-01-01",
+  "order": 84,
+  "tags": [
+    "prompt",
+    "productivity",
+    "audit"
+  ],
+  "connectors": [],
+  "en": {
+    "title": "Run a read-only manager audit on yourself to separate bot errors from your own unclear handoffs",
+    "category": "Productivity",
+    "summary": "Michael | AI + Agents (@Michael_Fenech_) writes: \"Here's exactly what I did to uncover the mistakes I've been making as the manager of my Grok Bot team.\" He asked his Chief of Staff to review him as manager and reports: \"My score? 61/100. Of the 88 jobs my Chief of Staff reviewed, 14 were waiting on ME. Its verdict? 'Your yes is the team's slowest step.'\" The read-only prompt scores 10 management dimensions with examples from past chats, splits rework into inadequate instructions, bot errors, changed minds, and shared or insufficient evidence without double-counting, states what records it could and could not access, and asks for 5 specific changes for 2027. Why it's useful: it turns chat history into a read-only diagnostic of how you delegate. Author's self-reported workflow and score, not a site test. Transcript coverage depends on what history the bot can actually access. The original post attaches 1 promotional title graphic, not the score breakdown, so no image is included. This is not a product guarantee.",
+    "whyItWorks": "The reusable artifact is the author's quoted prompt. As written, it asks for an end-of-year performance review of the user as manager, covering conversations, instructions, delegated tasks, corrections, and completed projects from 2026 that the bot can access. It scores 10 areas out of 10 with examples, marks any category it cannot reliably assess, and asks for a quantitative rework breakdown that distinguishes verified numbers from estimates. It then asks for strengths, weaknesses, the biggest blind spot, examples where the user blamed the bot for the user's own fault, 5 changes for 2027, and an overall score out of 100. The closing lines say to be brutally honest, to state what information was accessible, and: \"Conduct this review in read-only mode. Do not change anything.\" Those are the author's design choices, not independently measured results. The 61/100 and 88-job figures stay in the summary as the author's claims. The promptTemplate is the quoted prompt, with the wrapping quotation marks omitted. The Chinese page explains in Chinese and does not translate the English prompt. This review did not run the audit.",
+    "workflowSteps": [
+      "Open your main Grok Bot or Chief of Staff bot that has access to your past conversations and delegated tasks.",
+      "Paste the verbatim prompt below (update the year if you want to audit a specific quarter or recent 30/90 days instead of all of 2026).",
+      "Read the evidence-backed breakdown—especially the rework attribution counts and the section listing what records the bot could and could not access.",
+      "Pick 1–2 concrete delegation habits from the bot's 5 recommendations to test over the next week."
+    ],
+    "promptTemplate": "Conduct a comprehensive end-of-year performance review of ME as your manager.\n\nReview as many of our conversations, instructions, delegated tasks, corrections and completed projects from 2026 as you can access.\n\nI want you to assess my performance across the following areas.\n\n1 - Communication and clarity.\n2 - Delegation.\n3 - Providing sufficient context.\n4 - Setting expectations.\n5 - Decision-making.\n6 - Consistency of instructions.\n7 - Providing feedback.\n8 - Accountability.\n9 - Micromanagement versus autonomy.\n10 - My ability to get the best out of you.\n\nFor each category, give me a score out of 10, explain your reasoning and provide actual examples from our interactions.\n\nMark any category you cannot reliably assess.\n\nI also want a quantitative breakdown of:\n\n1 - Total jobs reviewed.\n2 - Jobs completed satisfactorily on the first attempt.\n3 - Jobs requiring corrections or rework.\n4 - Rework caused by my inadequate instructions.\n5 - Rework caused by your failure to follow instructions.\n6 - Rework caused by me changing my mind.\n7 - Cases involving shared responsibility or insufficient evidence.\n\nAvoid double-counting and distinguish verified numbers from estimates.\n\nThen give me:\n\n1 - My five greatest strengths as a manager.\n2 - My five biggest weaknesses.\n3 - My biggest management blind spot.\n4 - Three actual examples where I blamed you for something that was my fault, if any exist.\n5 - Five specific changes I should make in 2027 to become a better manager.\n6 - An overall management performance score out of 100, explaining how you calculated it.\n\nBe brutally honest. Do not flatter me or manufacture criticism.\n\nTell me exactly what information you could access, what you couldn't access and how representative your findings are.\n\nConduct this review in read-only mode. Do not change anything.",
+    "connectorsAndRoutines": "No third-party connectors required; uses your Grok Bot's built-in conversation history and memory in read-only mode. Triggered on demand (quarterly or end-of-year). Author: @Michael_Fenech_, https://x.com/Michael_Fenech_/status/2137876031478579667. This review did not run the audit."
+  },
+  "zh": {
+    "title": "用只读「老板绩效复盘」Prompt 让 Grok Bot 拆解返工归因，找出你拖慢团队的最大盲区",
+    "category": "效率",
+    "summary": "作者 Michael | AI + Agents（@Michael_Fenech_）写道：\"Here's exactly what I did to uncover the mistakes I've been making as the manager of my Grok Bot team.\" 他让幕僚长 Bot 以管理者身份复盘自己，并自述：\"My score? 61/100. Of the 88 jobs my Chief of Staff reviewed, 14 were waiting on ME. Its verdict? 'Your yes is the team's slowest step.'\" 这条只读 Prompt 按 10 个管理维度给出带真实对话例证的评分，把返工拆成指令不充分、Bot 未按指令执行、临时改主意，以及共同责任或证据不足（避免重复计数），交代它能看到和看不到的记录范围，并给出 2027 年的 5 条具体改进建议。为什么有用：只读不改动，把历史聊天记录变成一份针对派活习惯的诊断。注：为作者自述案例与分数，非本站实测。统计覆盖度取决于 Bot 实际可读取的对话历史。原帖附图是标题宣传图，不是评分明细，因此未附图。这不是产品保证。",
+    "whyItWorks": "可复用的是作者引号内的提示词。按原文，它要求对用户作为管理者做年终绩效复盘，范围是 Bot 能访问的 2026 年对话、指令、派活、纠正和已完成项目。它按 10 个方面各打 10 分并举例，无法可靠评估的类别要标明，并要求给出区分核实数字与估计的返工量化拆分。随后要求列出优势、弱点、最大盲区、把本属自己的问题怪到 Bot 头上的例子、2027 年的 5 条改变，以及百分制总分。结尾要求直言不讳、说明可访问与不可访问的信息，并写明：\"Conduct this review in read-only mode. Do not change anything.\" 这些是作者的设计选择，不是经过独立测量的效果。61/100 与 88 项任务只作为作者自述写在摘要里。promptTemplate 为原帖引号内的提示词，去掉了外层引号。中文页用中文说明，不翻译英文 Prompt。本轮没有运行该复盘。",
+    "workflowSteps": [
+      "打开能访问你过往对话与派活记录的主 Grok Bot 或幕僚长 Bot。",
+      "粘贴下方逐字 Prompt（如需按季度或近 30/90 天复盘，可把文中的 2026/2027 替换为对应时间段）。",
+      "通读带真实案例引用的评分与返工归因表，重点核对 Bot 说明的「可访问/不可访问数据范围」。",
+      "从给出的 5 条改进建议中先挑 1–2 条，在接下来一周的派活中落地验证。"
+    ],
+    "promptTemplate": "Conduct a comprehensive end-of-year performance review of ME as your manager.\n\nReview as many of our conversations, instructions, delegated tasks, corrections and completed projects from 2026 as you can access.\n\nI want you to assess my performance across the following areas.\n\n1 - Communication and clarity.\n2 - Delegation.\n3 - Providing sufficient context.\n4 - Setting expectations.\n5 - Decision-making.\n6 - Consistency of instructions.\n7 - Providing feedback.\n8 - Accountability.\n9 - Micromanagement versus autonomy.\n10 - My ability to get the best out of you.\n\nFor each category, give me a score out of 10, explain your reasoning and provide actual examples from our interactions.\n\nMark any category you cannot reliably assess.\n\nI also want a quantitative breakdown of:\n\n1 - Total jobs reviewed.\n2 - Jobs completed satisfactorily on the first attempt.\n3 - Jobs requiring corrections or rework.\n4 - Rework caused by my inadequate instructions.\n5 - Rework caused by your failure to follow instructions.\n6 - Rework caused by me changing my mind.\n7 - Cases involving shared responsibility or insufficient evidence.\n\nAvoid double-counting and distinguish verified numbers from estimates.\n\nThen give me:\n\n1 - My five greatest strengths as a manager.\n2 - My five biggest weaknesses.\n3 - My biggest management blind spot.\n4 - Three actual examples where I blamed you for something that was my fault, if any exist.\n5 - Five specific changes I should make in 2027 to become a better manager.\n6 - An overall management performance score out of 100, explaining how you calculated it.\n\nBe brutally honest. Do not flatter me or manufacture criticism.\n\nTell me exactly what information you could access, what you couldn't access and how representative your findings are.\n\nConduct this review in read-only mode. Do not change anything.",
+    "connectorsAndRoutines": "无需第三方连接器，仅使用 Grok Bot 内置历史对话与记忆读取能力（只读模式）。按需手动触发（季度或年底复盘）。作者：@Michael_Fenech_，https://x.com/Michael_Fenech_/status/2137876031478579667。本轮没有运行该复盘。"
+  },
+  "source": {
+    "authorHandle": "@Michael_Fenech_",
+    "authorName": "Michael | AI + Agents",
+    "postUrl": "https://x.com/Michael_Fenech_/status/2137876031478579667",
+    "postedAt": "2026-12-29T11:39:00.000Z",
+    "excerpt": "Here's exactly what I did to uncover the mistakes I've been making as the manager of my Grok Bot team.\n\nRun this end-of-year audit to uncover your biggest blind spot as a manager and get 5 specific ways to improve in 2027.\n\nHere's the exact prompt I gave my Chief of Staff.👇🏻"
+  },
+  "relatedPosts": [
+    {
+      "url": "https://x.com/Michael_Fenech_/status/2138787789802004976",
+      "label": {
+        "en": "Author follow-up quote post restating the 61/100 score. Author-reported result, not a site test.",
+        "zh": "作者后续引用帖，再次提到 61/100 分。分数为作者自述，不是本站实测。"
+      }
+    }
+  ]
+}

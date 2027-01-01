@@ -1,0 +1,46 @@
+{
+  "slug": "export-ai-memory-handover-doc",
+  "publishedAt": "2027-01-01",
+  "order": 86,
+  "tags": [
+    "prompt",
+    "productivity",
+    "knowledge-base"
+  ],
+  "connectors": [],
+  "en": {
+    "title": "Export a Markdown AI handover doc designed to exclude secrets, as a portable backup of the context your Grok Bot has stored",
+    "category": "Productivity",
+    "summary": "真宏🌦️ (@Jicv0208) writes that after switching phones, months of Muse context were gone, and adds: \"建议大家提前给 AI 做一份记忆备份。不管你用的是 Muse、Grok Bot 还是 ChatGPT Dot，都可以试试这个方法\"。 The copy-paste prompt asks Grok Bot to compile a structured Markdown handover covering long-term goals, habits, writing style, aesthetic preferences, active projects, tools, workflows, and caveats, to separate confirmed facts from inferences, and to exclude passwords, tokens, and other sensitive information. Why it's useful: you get a portable backup you can store privately and reuse in another bot or tool. Author's self-reported workflow, not a site test. Always inspect the generated Markdown before saving or pasting it elsewhere. The original post says to save the file privately to local storage or a cloud drive; monthly refresh and encrypted cloud backup are editorial suggestions, not steps from the post. The post also links mem0 and Letta as further reading. No image is attached. This is not a product guarantee.",
+    "whyItWorks": "The reusable artifact is the author's Chinese prompt. As written, it asks the bot to generate a personal AI handover document in Markdown from what it currently knows about the user, covering long-term goals, work habits, writing style, aesthetic preferences, project progress, common tools, workflows, and caveats; to distinguish confirmed information from inference; and to exclude passwords, tokens, and other sensitive information so the file can be reused in other AI tools. Those are the author's instructions, not independently measured results. The prompt asks the bot to exclude secrets; it does not prove the file is free of private details, so a human review is still required. The promptTemplate is the quoted prompt in the post, with the wrapping 「」 omitted, matching the reviewed card so EN and ZH stay identical. The Chinese page explains in Chinese; the prompt itself is already in Chinese. This review did not run the prompt or export any memory.",
+    "workflowSteps": [
+      "Open your main Grok Bot (or any long-running specialized bot whose context you want to preserve).",
+      "Paste the verbatim prompt below to generate a structured Markdown handover document.",
+      "Review the output carefully: verify the confirmed-vs-inferred split and double-check that no passwords, API keys, tokens, or private personal details slipped in.",
+      "Save the Markdown file privately. The original post says to store it locally or on a cloud drive. Refreshing it monthly, or keeping an extra copy in encrypted cloud storage, are editorial suggestions."
+    ],
+    "promptTemplate": "根据你目前掌握的关于我的信息，生成一份个人 AI 交接文档（Markdown 格式）。包含我的长期目标、做事习惯、写作风格、审美偏好、项目进度、常用工具、工作流程及注意事项。区分已确认的信息和推测，排除密码、Token 等敏感信息，方便我以后在其他 AI 工具中继续使用。",
+    "connectorsAndRoutines": "No third-party connectors required; uses your Grok Bot's built-in memory and conversation context. Triggered on demand. A monthly backup habit is an editorial suggestion, not a routine from the source post. Author: @Jicv0208, https://x.com/Jicv0208/status/2138796596875931825. This review did not run the prompt or export any memory."
+  },
+  "zh": {
+    "title": "导出一份旨在排除敏感信息的 Markdown 个人 AI 交接文档，作为可迁移的上下文备份",
+    "category": "效率",
+    "summary": "作者 真宏🌦️（@Jicv0208）写道，养了几个月的 Muse 换手机后失忆，并建议：\"建议大家提前给 AI 做一份记忆备份。不管你用的是 Muse、Grok Bot 还是 ChatGPT Dot，都可以试试这个方法\"。把下方逐字提示词发给 Grok Bot，即可请它生成一份结构化 Markdown 交接文档，涵盖长期目标、做事习惯、写作风格、审美偏好、项目进度、常用工具、工作流程与注意事项，并区分「已确认信息」和「推测」，要求排除密码、Token 等敏感内容。为什么有用：得到一份可私下保存、换 Bot 或换工具时可以接着用的便携备份。注：为作者自述工作流，非本站实测。保存或导入其他工具前，仍请人工检查生成的 Markdown。原帖只说生成后私下保存到本地或网盘；按月更新和加密网盘是编辑补充建议，不是原帖步骤。原帖还附了 mem0 与 Letta 两个延伸阅读链接。原帖未附图。这不是产品保证。",
+    "whyItWorks": "可复用的是作者的中文提示词。按原文，它请 Bot 根据目前掌握的关于用户的信息，生成一份个人 AI 交接文档（Markdown 格式），包含长期目标、做事习惯、写作风格、审美偏好、项目进度、常用工具、工作流程及注意事项；区分已确认的信息和推测；排除密码、Token 等敏感信息，方便以后在其他 AI 工具中继续使用。这些是作者的操作说明，不是经过独立测量的效果。提示词要求排除敏感信息，并不能证明文件里一定没有隐私细节，因此仍需人工检查。promptTemplate 为原帖「」内的提示词，去掉了外层引号，与复核后的卡片一致，因此中英文 Prompt 相同。中文页用中文说明，提示词本身已是中文。本轮没有运行该提示词，也没有导出任何记忆。",
+    "workflowSteps": [
+      "打开你长期使用的主 Grok Bot（或希望备份上下文的专职 Bot）。",
+      "粘贴下方逐字提示词，让它输出一份结构化 Markdown 个人 AI 交接文档。",
+      "人工通读并核对「已确认 vs 推测」两栏，确认没有夹带密码、API Key、Token 或不宜外泄的隐私细节。",
+      "将 Markdown 文件私下保存。原帖说的是保存到本地或网盘。按月更新，或另存一份到加密网盘，属于编辑建议。"
+    ],
+    "promptTemplate": "根据你目前掌握的关于我的信息，生成一份个人 AI 交接文档（Markdown 格式）。包含我的长期目标、做事习惯、写作风格、审美偏好、项目进度、常用工具、工作流程及注意事项。区分已确认的信息和推测，排除密码、Token 等敏感信息，方便我以后在其他 AI 工具中继续使用。",
+    "connectorsAndRoutines": "无需第三方连接器，仅使用 Grok Bot 内置记忆与上下文能力。按需手动触发。按月备份是编辑建议，不是原帖给出的例行任务。作者：@Jicv0208，https://x.com/Jicv0208/status/2138796596875931825。本轮没有运行该提示词，也没有导出任何记忆。"
+  },
+  "source": {
+    "authorHandle": "@Jicv0208",
+    "authorName": "真宏🌦️",
+    "postUrl": "https://x.com/Jicv0208/status/2138796596875931825",
+    "postedAt": "2027-01-01T00:37:00.000Z",
+    "excerpt": "我艹了！养了几个月的 Muse，换了个手机直接失忆了，之前花的时间全白费了！！😭\n\n建议大家提前给 AI 做一份记忆备份。\n\n不管你用的是 Muse、Grok Bot 还是 ChatGPT Dot，都可以试试这个方法。"
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "slug": "single-bot-x-growth-loop",
+  "publishedAt": "2027-01-01",
+  "order": 85,
+  "tags": [
+    "prompt",
+    "productivity",
+    "x-creator"
+  ],
+  "connectors": [],
+  "en": {
+    "title": "Run a single-bot X growth loop—daily reply scouting, drafts, 7 PM scorecard, and format tests—while keeping every publish human-approved",
+    "category": "Productivity",
+    "summary": "Gregg Applefield (@GreggApplefield) writes: \"Someone asked for the exact Grok Bot setup I use to grow on X.\" He reports: \"36 to 349 verified followers in 27 days. Total followers more than doubled.\" A later post in the same thread adds: \"My first roll call: 12.4K views, 79 replies, and a public X List of 188 locals.\" The setup packages the cadence into one Grok Bot with 5 copy-paste prompts—Find, Engage, Post, Review + learn, and Experiment—plus guardrails (`Never post or reply for me`, `Schedule it in Buffer after I approve`) and a public Grok Bot template (`https://x.ai/bot/3dW50qM6r6EdW0Mm3-dYE`). Why it's useful: one bot can draft a daily and weekly X rhythm while you still confirm every publish. Author's self-reported workflow and metrics, not a site test or growth guarantee. The 7 AM and 7 PM times in the prompts do not name a timezone; confirm them in your own timezone. The template page is a third-party user-created Bot; open it and read the instructions before adding it. No image is attached to the source posts. This is not a product guarantee.",
+    "whyItWorks": "The reusable artifact is the author's 5 paste-ready prompts. As written, Find looks for 10 recent posts to reply to; Engage drafts replies and quote ideas and says never to post or reply for the user; Post drafts one original post for 7 AM and schedules it in Buffer only after approval; Review + learn checks tomorrow's post at 7 PM, counts replies against a goal of 20, and sends a Sunday scorecard; Experiment tests formats used by top accounts in the niche. Those are the author's design choices, not independently measured results. The follower and roll-call figures stay in the summary as the author's claims. Human confirmation before any publish is required: the Engage prompt says never to post or reply for the user, and the Post prompt schedules in Buffer only after approval. The promptTemplate concatenates the 5 prompt bodies in thread order under shortened section titles (`Find:`, `Engage:`, `Post:`, `Review + learn:`, `Experiment:`), matching the reviewed card, with wrapping quotation marks omitted. The Chinese page explains in Chinese and does not translate the English prompts. This review did not create the bot, add the public template, connect X or Buffer, or publish anything.",
+    "workflowSteps": [
+      "Create a dedicated Grok Bot for X growth (or open the author's public template at `https://x.ai/bot/3dW50qM6r6EdW0Mm3-dYE`, confirm it is a third-party user-created Bot, and swap in your own niche, favorite accounts, and schedule times).",
+      "Paste the 5 verbatim prompts below (Find, Engage, Post, Review + learn, Experiment) into your bot, replacing `[your niche]` and `[favorite accounts]` with your real targets. Confirm the 7 AM and 7 PM times in your own timezone.",
+      "Keep the explicit safety rules intact (`Never post or reply for me` and Buffer scheduling only after your approval). Confirm every post, reply, and quote yourself before it goes out, and push back on early drafts so the bot learns your voice.",
+      "Use the 7 PM daily check to close your reply gap and the Sunday scorecard to choose next week's format experiment."
+    ],
+    "promptTemplate": "Find:\nEvery morning and at lunch, find 10 posts from the last 2 hours to reply to. Verified real people under 5K followers in [your niche] who actually reply to others. Mix in 2–3 regulars, the rest new faces. Draft a short reply for each.\n\nEngage:\nAlert me when [favorite accounts] post, with a reply draft. Suggest 1–2 posts a day worth quoting with my own take. Vet my new verified followers and give me one-tap follow-back links. Never post or reply for me.\n\nPost:\nDraft one original post for 7 AM daily, with a set theme for each day of the week. Schedule it in Buffer after I approve. Push me to use my own photos and videos, not generated ones.\n\nReview + learn:\nAt 7 PM, make sure tomorrow's post is ready, count my replies vs a goal of 20, and flag replies I missed. Every Sunday, give me a scorecard and the themes top accounts in my niche post about so we can test them.\n\nExperiment:\nLet's test formats top accounts in my niche use: X Articles, roll calls, public lists, threads, polls. Help me make my first one, then we debrief on what worked.",
+    "connectorsAndRoutines": "Public X search/read tools (and optional X plugin for follower/reply tracking) + optional Buffer connector; scheduled routines at morning, lunch, 7 AM, 7 PM daily, and Sunday weekly scorecard. Confirm those clock times in your own timezone. Also available as a live public Grok Bot template created by a third-party user: `https://x.ai/bot/3dW50qM6r6EdW0Mm3-dYE`. Author: @GreggApplefield, https://x.com/GreggApplefield/status/2138789167442153542. This review did not create the bot, add the template, connect X or Buffer, or publish anything."
+  },
+  "zh": {
+    "title": "用一个 Grok Bot 跑通 X 日常增长闭环（找帖互动、起草发帖、晚 7 点复盘与形式实验），全程保留人工确认发布",
+    "category": "效率",
+    "summary": "作者 Gregg Applefield（@GreggApplefield）写道：\"Someone asked for the exact Grok Bot setup I use to grow on X.\" 他自述：\"36 to 349 verified followers in 27 days. Total followers more than doubled.\" 同一帖串后续还写：\"My first roll call: 12.4K views, 79 replies, and a public X List of 188 locals.\" 这套方案把节奏收进单个 Grok Bot，提供 5 段可复制 Prompt（Find 找帖、Engage 互动、Post 发帖、Review + learn 复盘、Experiment 形式实验），并写明「绝不替我发帖或回复」「经我批准后再排进 Buffer」，另附公开 Grok Bot 模板（`https://x.ai/bot/3dW50qM6r6EdW0Mm3-dYE`）。为什么有用：一个 Bot 覆盖早午晚与周日复盘，每条发布仍由你确认。注：为作者自述工作流与涨粉数据，非本站实测或效果保证。Prompt 里的 7 AM、7 PM 没有写时区，请按你自己的时区确认。模板页是第三方用户创建的 Bot，添加前请先打开并阅读说明。原帖未附图。这不是产品保证。",
+    "whyItWorks": "可复用的是作者的 5 段可粘贴提示词。按原文，Find 寻找 10 条可回复的近帖；Engage 起草回复和引用建议，并写明 Never post or reply for me；Post 为每天 7 AM 起草一条原创，并在批准后才排进 Buffer；Review + learn 在 7 PM 检查次日帖、对照 20 条回复目标，并在周日给成绩单；Experiment 测试该领域头部账号使用的内容形式。这些是作者的设计选择，不是经过独立测量的效果。涨粉和 roll call 数字只作为作者自述写在摘要里。任何发布前都需要人工确认：Engage 写明不代发帖或代回复，Post 写明批准后才排期。promptTemplate 按帖串顺序拼接 5 段提示词正文，小节标题与复核后的卡片一致（`Find:`、`Engage:`、`Post:`、`Review + learn:`、`Experiment:`），并去掉外层引号。中文页用中文说明，不翻译英文 Prompt。本轮没有创建该 Bot、添加公开模板、连接 X 或 Buffer，也没有发布任何内容。",
+    "workflowSteps": [
+      "新建一个专门负责 X 增长的 Grok Bot（或打开作者公开模板 `https://x.ai/bot/3dW50qM6r6EdW0Mm3-dYE`，先确认这是第三方用户创建的 Bot，再替换为你自己的领域、关注名单与时间）。",
+      "粘贴下方 5 段逐字 Prompt（Find / Engage / Post / Review + learn / Experiment），将 `[your niche]` 与 `[favorite accounts]` 替换为你的真实垂直领域与关注名单。请按你自己的时区确认 7 AM 与 7 PM。",
+      "务必保留「Never post or reply for me」与「经批准后再排期」的硬边界。每条帖子、回复和引用都由你确认后再发出，并对前几版草稿多给反馈，让它贴合你的口吻。",
+      "每天晚 7 点核对回复数与次日草稿，每周日看成绩单并挑选下周要测试的新内容形式。"
+    ],
+    "promptTemplate": "Find:\nEvery morning and at lunch, find 10 posts from the last 2 hours to reply to. Verified real people under 5K followers in [your niche] who actually reply to others. Mix in 2–3 regulars, the rest new faces. Draft a short reply for each.\n\nEngage:\nAlert me when [favorite accounts] post, with a reply draft. Suggest 1–2 posts a day worth quoting with my own take. Vet my new verified followers and give me one-tap follow-back links. Never post or reply for me.\n\nPost:\nDraft one original post for 7 AM daily, with a set theme for each day of the week. Schedule it in Buffer after I approve. Push me to use my own photos and videos, not generated ones.\n\nReview + learn:\nAt 7 PM, make sure tomorrow's post is ready, count my replies vs a goal of 20, and flag replies I missed. Every Sunday, give me a scorecard and the themes top accounts in my niche post about so we can test them.\n\nExperiment:\nLet's test formats top accounts in my niche use: X Articles, roll calls, public lists, threads, polls. Help me make my first one, then we debrief on what worked.",
+    "connectorsAndRoutines": "X 公开检索/阅读能力（如需核查关注者与回复可配 X 插件）及可选 Buffer 连接器；定时例行覆盖早/午找帖、早 7 点原创、晚 7 点复盘与每周日成绩单。这些钟点请按你自己的时区确认。公开模板入口（第三方用户创建）：`https://x.ai/bot/3dW50qM6r6EdW0Mm3-dYE`。作者：@GreggApplefield，https://x.com/GreggApplefield/status/2138789167442153542。本轮没有创建该 Bot、添加模板、连接 X 或 Buffer，也没有发布任何内容。"
+  },
+  "source": {
+    "authorHandle": "@GreggApplefield",
+    "authorName": "Gregg Applefield",
+    "postUrl": "https://x.com/GreggApplefield/status/2138789167442153542",
+    "postedAt": "2027-01-01T00:07:28.000Z",
+    "excerpt": "Someone asked for the exact Grok Bot setup I use to grow on X.\n\n36 to 349 verified followers in 27 days. Total followers more than doubled.\n\nAll ONE bot. Every section below is a prompt you can paste into yours 🧵"
+  },
+  "relatedPosts": [
+    {
+      "url": "https://x.com/GreggApplefield/status/2138789172471050295",
+      "label": {
+        "en": "Author thread post with the Experiment prompt and the self-reported first roll-call figures.",
+        "zh": "作者帖串中的 Experiment 提示词，以及作者自述的首次 roll call 数据。"
+      }
+    },
+    {
+      "url": "https://x.com/GreggApplefield/status/2138789175058907465",
+      "label": {
+        "en": "Author reply sharing the public Grok Bot template. Third-party user-created Bot; verify the page before adding it.",
+        "zh": "作者回复中分享的公开 Grok Bot 模板。为第三方用户创建的 Bot，添加前请自行核对页面。"
+      }
+    }
+  ]
+}
