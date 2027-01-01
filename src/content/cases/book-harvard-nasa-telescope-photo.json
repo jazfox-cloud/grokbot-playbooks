@@ -1,0 +1,45 @@
+{
+  "slug": "book-harvard-nasa-telescope-photo",
+  "publishedAt": "2027-01-01",
+  "order": 83,
+  "tags": [
+    "prompt",
+    "personal"
+  ],
+  "connectors": [],
+  "en": {
+    "title": "Book a free Harvard & NASA MicroObservatory deep-space photo in minutes and get the confirmation screenshot back",
+    "category": "Personal",
+    "summary": "Dzy (@j4kcdq) writes that Harvard and NASA telescopes can be used for a free sky photo, and that you only need to copy the link to Grok Bot or Muse, name the celestial target and the delivery email, and the bot can finish the request in a few minutes. The official form is `https://mo-www.cfa.harvard.edu/cgi-bin/OWN/Own.pl`. Send that URL with the verbatim prompt below; as the author describes it, Grok Bot fills recommended settings and color filters for the chosen target (such as Andromeda Galaxy, Orion Nebula, or Rosette Nebula), enters the delivery email, submits the free reservation, and returns the confirmation screenshot. Why it's useful: a technical astronomy form becomes a one-message request with no extra connector. Author's self-reported workflow, not a site test. Before the form is submitted, double-check the target object and your email address. Availability and delivery depend on MicroObservatory's live schedule and weather. The original post attaches 1 author screenshot of a submitted Orion Nebula request; it shows a confirmation page, not a delivered image, and includes part of an email address, so no image is included. This is not a product guarantee.",
+    "whyItWorks": "The reusable artifact is the author's Chinese prompt, sent together with the official MicroObservatory URL. As written, it asks the bot to book a free telescope photo of a named target, fill the recommended parameters and color filters for that object, enter the delivery email, and send back the confirmation screenshot after submit. Those are the author's instructions, not independently measured results. The promptTemplate keeps the expanded Harvard URL on the first line, then the author's original Chinese prompt, matching the reviewed card so EN and ZH stay identical. The Chinese page explains in Chinese; the prompt itself is already in Chinese. This review did not open the form, submit a reservation, or receive an image.",
+    "workflowSteps": [
+      "Open a Grok Bot chat with browser/computer-use capability enabled (no external connector needed).",
+      "Send the official Harvard MicroObservatory URL (`https://mo-www.cfa.harvard.edu/cgi-bin/OWN/Own.pl`) together with the verbatim prompt below, replacing the celestial target and delivery email with your own.",
+      "Before the form is submitted, double-check the target object and your email address. Then confirm the submission screenshot Grok Bot sends back showing the target, filter settings, and email.",
+      "Wait for MicroObservatory to capture the observation and email your image files (actual delivery depends on weather and telescope queue)."
+    ],
+    "promptTemplate": "https://mo-www.cfa.harvard.edu/cgi-bin/OWN/Own.pl\n帮我免费预约一张【仙女座星系 / 猎户座大星云 / 玫瑰星云，可自换】的天文望远镜照片，按最适合该天体的推荐参数和彩色滤镜填，收件邮箱填【你的邮箱】，提交后把确认截图发我。",
+    "connectorsAndRoutines": "No third-party connectors required; uses Grok Bot's built-in browser/computer-use capability on the public Harvard MicroObservatory form (`https://mo-www.cfa.harvard.edu/cgi-bin/OWN/Own.pl`). Triggered on demand. Author: @j4kcdq, https://x.com/j4kcdq/status/2138772221283676232. This review did not open the form, submit a reservation, or receive an image."
+  },
+  "zh": {
+    "title": "一句话让 Grok Bot 免费预约哈佛与 NASA 天文望远镜拍星空照，并回传提交确认截图",
+    "category": "个人",
+    "summary": "作者 Dzy（@j4kcdq）写道，可以免费调用哈佛和 NASA 的天文望远镜拍星空照；全程不需要自己操作，只需要复制链接发给 Grok Bot 或者 Muse，告诉他你想要的天体和接收邮箱，他就能几分钟帮你申请完成。官网表单是 `https://mo-www.cfa.harvard.edu/cgi-bin/OWN/Own.pl`。把该链接和下方逐字提示词发给 Grok Bot 后，按作者描述，它会按该天体的推荐参数与彩色滤镜填表（如仙女座星系、猎户座大星云、玫瑰星云等），填好收件邮箱，提交免费预约并回传确认截图。为什么有用：不用另配连接器，把偏专业的天文表单收成一条消息。注：为作者自述工作流，非本站实测。提交表单前，请先核对目标天体和收件邮箱。可拍目标和出图时间受 MicroObservatory 实时排期与天气影响。原帖附带 1 张作者预约猎户座大星云的提交截图，证明的是申请已提交，不是已收到成片，且含部分邮箱信息，因此未附图。这不是产品保证。",
+    "whyItWorks": "可复用的是作者的中文提示词，并与哈佛 MicroObservatory 官方链接一起发送。按原文，它请 Bot 免费预约一张指定天体的望远镜照片，按最适合该天体的推荐参数和彩色滤镜填写，填入收件邮箱，提交后把确认截图发回。这些是作者的操作说明，不是经过独立测量的效果。promptTemplate 第一行保留展开后的哈佛链接，下一行是作者原中文提示词，与复核后的卡片一致，因此中英文 Prompt 相同。中文页用中文说明，提示词本身已是中文。本轮没有打开表单、提交预约或收取图片。",
+    "workflowSteps": [
+      "打开具备网页操作/浏览器能力的 Grok Bot 对话（无需安装第三方连接器）。",
+      "把哈佛 MicroObservatory 官方链接（`https://mo-www.cfa.harvard.edu/cgi-bin/OWN/Own.pl`）与下方逐字提示词一起发送，把括号里的天体名称和收件邮箱替换成你自己的信息。",
+      "提交表单前，先核对目标天体和收件邮箱。然后再查看 Grok Bot 回传的提交确认截图，确认天体、滤镜参数与收件邮箱。",
+      "等待望远镜排期拍摄并发送到你的邮箱（实际出图时间视天气与台站队列而定）。"
+    ],
+    "promptTemplate": "https://mo-www.cfa.harvard.edu/cgi-bin/OWN/Own.pl\n帮我免费预约一张【仙女座星系 / 猎户座大星云 / 玫瑰星云，可自换】的天文望远镜照片，按最适合该天体的推荐参数和彩色滤镜填，收件邮箱填【你的邮箱】，提交后把确认截图发我。",
+    "connectorsAndRoutines": "无需第三方连接器，直接通过 Grok Bot 内置浏览器能力访问公开网页表单（`https://mo-www.cfa.harvard.edu/cgi-bin/OWN/Own.pl`）。按需手动触发。作者：@j4kcdq，https://x.com/j4kcdq/status/2138772221283676232。本轮没有打开表单、提交预约或收取图片。"
+  },
+  "source": {
+    "authorHandle": "@j4kcdq",
+    "authorName": "Dzy",
+    "postUrl": "https://x.com/j4kcdq/status/2138772221283676232",
+    "postedAt": "2026-12-31T23:00:08.000Z",
+    "excerpt": "2027年最浪漫的新年礼物诞生了!\n\n可以免费调用哈佛和 NASA 的天文望远镜，给自己拍一张浪漫的星空照!\n\n全程不需要自己操作，只需要复制链接发给你的Grok bot或者Muse\n\n告诉他你想要的天体和接收邮箱，他就能几分钟帮你申请完成!"
+  }
+}
